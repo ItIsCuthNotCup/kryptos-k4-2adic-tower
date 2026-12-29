@@ -1,0 +1,6 @@
+=== WAVE 16A: 2-ADIC SLOPE (C_i +/- b*i) x COLUMNAR (W=2..6) & RAIL FENCE (R=2..12) ===
+[M10 Control 16A] 2-Adic Slope (b=7) + Columnar W=5 + KA-Vig P=7: PASS
+  -> Wave 16A Summary: 888 perms (Columnar W=2..6, Rail R=2..12, Berlin-Clock 1-4-4-11-4 reversals, Antipodes Rev) x 26 slopes x (AZ/KA P=1..12): hits=0
+
+=== WAVE 16B: K1-K3 CT/PT & MORSE CROSS-PANEL RUNNING KEYS x ARBITRARY 26! SUBSTITUTION ===
+  -> Wave 16B Summary: 139880 K1-K3 CT/PT (fwd+rev, ALL d=0..25) x Arbitrary-26! checks: hits=0

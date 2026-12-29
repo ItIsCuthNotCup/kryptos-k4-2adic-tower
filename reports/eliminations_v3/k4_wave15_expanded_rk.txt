@@ -1,0 +1,27 @@
+=== WAVE 10A: HOWARD CARTER (VOLS 1-3 + GRIFFITH DIARIES) & KRYPTOS/EGYPT RUNNING-KEY SCAN ===
+[M10 Control 10A] Shift-Invariant KA Running-Key (d=7, 2 OCR errors): PASS (22/24, d=7)
+  Scanned gutenberg_39_steps             letters=  180834 best_so_far=10/24 (NEW BEST)
+  Scanned gutenberg_alice_wonderland     letters=  123393 best_so_far=10/24
+  Scanned gutenberg_antony_cleopatra     letters=  130804 best_so_far=10/24
+  Scanned gutenberg_art_of_war           letters=  255505 best_so_far=10/24
+  Scanned gutenberg_breasted_egypt       letters=  145532 best_so_far=10/24
+  Scanned gutenberg_budge_gods_egypt     letters=  566923 best_so_far=10/24
+  Scanned gutenberg_caesar_cleopatra     letters=  176878 best_so_far=10/24
+  Scanned gutenberg_egypt_maspero_v2     letters=  481629 best_so_far=10/24
+  [10A RK CANDIDATE] src=gutenberg_egypt_maspero_v3 off=52692 alph=AZ mode=3 d=12 match=12/24 qg=-7.840 KEY=ISTORYOFKINGMIDASANDTHETALKING... PT=SVLJDCDVYZHXBOXDOJAKZCZETNORKVRASTIZLNWPVLSARXLXOMEBLPPEYWSOJRJBZHLICVLOVNAAXRBMUBVXOQKCZBGCANYBJ
+  Scanned gutenberg_egypt_maspero_v3     letters=  444658 best_so_far=12/24 (NEW BEST)
+  Scanned gutenberg_herodotus_book2_egypt letters=  700967 best_so_far=12/24
+  Scanned gutenberg_maspero_egypt        letters=  543178 best_so_far=12/24
+  Scanned gutenberg_petrie_egypt         letters=   58824 best_so_far=12/24
+  Scanned gutenberg_riddle_of_sands      letters=  482867 best_so_far=12/24
+  Scanned gutenberg_secret_agent         letters=  423375 best_so_far=12/24
+  Scanned gutenberg_treasure_island      letters=  291182 best_so_far=12/24
+  Scanned wiki_Alexanderplatz            letters=   22183 best_so_far=12/24
+  Scanned wiki_Berlin_Wall               letters=   51314 best_so_far=12/24
+  Scanned wiki_Fall_of_the_Berlin_Wall   letters=   21704 best_so_far=12/24
+  Scanned wiki_Great_Pyramid_of_Giza     letters=   56359 best_so_far=12/24
+  Scanned wiki_Howard_Carter             letters=   16373 best_so_far=12/24
+  Scanned wiki_Mengenlehreuhr            letters=    1391 best_so_far=12/24
+  Scanned wiki_Tutankhamun               letters=   55660 best_so_far=12/24
+  -> Wave 10A Summary: 22 corpus files + 4 sculpture texts (5234029 letters, 2176317728 shift-aligned running-key checks, fwd+rev): global_best=12/24, candidates(>=12/24)=1
+

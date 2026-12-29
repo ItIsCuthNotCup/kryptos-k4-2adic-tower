@@ -1,0 +1,19 @@
+=== WAVE 14A: MENGENLEHREUHR (2,880 STATES) & WELTZEITUHR (ALEXANDERPLATZ 24-FACET WORLD CLOCK) ===
+[M10 Control 14A] Mengenlehreuhr 18:53 lamp mask (+5) + KA-Vig P=7: PASS
+  -> Mengenlehreuhr (all 2,880 states + historical phases + row counts, 154350 checks): hits=0
+  -> Weltzeituhr (Alexanderplatz 24-hour ring + city-ring keys, 72528 checks): hits=0
+
+=== WAVE 14B: 28x31 COPPER-PLATE COORDINATE PLANES (676x26!), COMPASS/LODESTONE & K0 MORSE MASKS ===
+[M10 Control 14B] Physical 28x31 Coordinate Plane (3r+11c) + Arbitrary 26!: PASS (IC=0.07796)
+  -> 28x31 Copper-Plate Linear & Quadratic Planes (2700 exact 26! checks): hits=0
+  -> Compass/Lodestone/Langley/Berlin/Egypt Bearing Steps (696 exact 26! checks): hits=0
+  -> K0 Granite Morse Dot/Dash Masks (12900 exact 26! checks): hits=0
+
+=== WAVE 14C: BIT-PLANE, SPLIT-ALPHABET, LINEAR-STATEFUL (17,576) & TABLEAU DIAGONAL RUNS ===
+[M10 Control 14C] Linear-Stateful k_i = 7*C_{i-1} + 11*i + 3 (+26!): PASS (IC=0.07968)
+  -> Bit-Plane XOR & Split-Alphabet Conditional Masks (202 checks): hits=0
+  -> Linear-Stateful Feedback a*C_{i-1}+b*i+c mod 26 (ALL 675x26! = 1350 exact checks): hits=0
+
+=== WAVE 14D: ALL 96x97 = 9,312 AFFINE DECIMATIONS MOD PRIME 97 x (POLY P=1..14 + EXACT 26! Q1/Q2 + CTAK) ===
+[M10 Control 14D] Affine Decimation (17i+41 mod 97) -> KA-Vig P=7: PASS
+  -> Wave 14D Summary: 9312 unique affine mod-97 decimations x (AZ/KA Poly P=1..12 + Exact 26! P=2..5 + CTAK L=1..6): poly_hits=0, exact26!_P<=5_hits=0, ctak_hits=0

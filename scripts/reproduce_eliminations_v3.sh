@@ -79,6 +79,14 @@ grep -q "poly_hits=0, exact26!_hits=0" "$TMPDIR_WORK/k4_wave13.txt"
 grep -q "hits=0" "$TMPDIR_WORK/k4_wave13.txt"
 echo "  PASS: k4_wave13 (Exact Semi-Arbitrary 26! Q4, 4x31 Sculpture Panel, Chaocipher, Portax, 2x13 Bifid, Double Autokey, 3-Stage MITM) verified."
 
+"$TMPDIR_WORK/k4_wave14_weltzeituhr_berlinclock_compass_morse_masks" > "$TMPDIR_WORK/k4_wave14.txt"
+diff -u "$REPO_ROOT/reports/eliminations_v3/k4_wave14.txt" "$TMPDIR_WORK/k4_wave14.txt"
+echo "  PASS: k4_wave14.txt (Mengenlehreuhr, Weltzeituhr, 28x31 planes, compass, Morse, linear-stateful, mod-97 decimations) reproduced byte-for-byte."
+
+"$TMPDIR_WORK/k4_wave16_slope_transp_and_k123_26fact" > "$TMPDIR_WORK/k4_wave16.txt"
+diff -u "$REPO_ROOT/reports/eliminations_v3/k4_wave16.txt" "$TMPDIR_WORK/k4_wave16.txt"
+echo "  PASS: k4_wave16.txt (2-adic slope x transp, Berlin-Clock chunk reversals, K1-K3 26! cross-panel) reproduced byte-for-byte."
+
 if [[ "$FAST_MODE" -eq 0 ]]; then
   "$TMPDIR_WORK/k4_wave7_nulls_interrupted_progressive" "$TMPDIR_WORK/quadgrams.bin" "$TMPDIR_WORK/kw_alphabets.txt" > "$TMPDIR_WORK/k4_wave7.txt"
   grep -q "M10 Control 7A.*PASS" "$TMPDIR_WORK/k4_wave7.txt"
