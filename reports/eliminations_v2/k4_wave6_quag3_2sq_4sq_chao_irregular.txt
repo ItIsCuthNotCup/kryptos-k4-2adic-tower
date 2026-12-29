@@ -1,0 +1,20 @@
+=== 1. EXACT ALGEBRAIC FEASIBILITY: QUAGMIRE I (Ac=AZ, ANY 26! Ap) & QUAGMIRE II (Ap=AZ, ANY 26! Ac) ===
+  Quagmire I (Ac=AZ, arbitrary 26! Ap) feasible periods (P=2..25): 13 16 18 19 20 23 24 25 
+  Quagmire II (Ap=AZ, arbitrary 26! Ac) feasible periods (P=2..25): 13 16 19 20 23 24 
+
+=== 2. TRUE QUAGMIRE III (ARBITRARY 26! ALPHABET A) ANNEALER AT P=8, 11, 12, 13 ===
+  M10 Random-26! Quagmire III P=8 Control: err=1, qg=-9.000 -> CHECK
+  REAL K4 Quagmire III (26!) P= 8 mode=Vig : min_crib_err=2, best_qg=-9.000
+  REAL K4 Quagmire III (26!) P= 8 mode=Beau: min_crib_err=3, best_qg=-9.000
+  REAL K4 Quagmire III (26!) P=11 mode=Vig : min_crib_err=3, best_qg=-9.000
+  REAL K4 Quagmire III (26!) P=11 mode=Beau: min_crib_err=3, best_qg=-9.000
+  REAL K4 Quagmire III (26!) P=12 mode=Vig : min_crib_err=3, best_qg=-9.000
+  REAL K4 Quagmire III (26!) P=12 mode=Beau: min_crib_err=2, best_qg=-9.000
+  REAL K4 Quagmire III (26!) P=13 mode=Vig : min_crib_err=2, best_qg=-9.000
+  REAL K4 Quagmire III (26!) P=13 mode=Beau: min_crib_err=2, best_qg=-9.000
+
+=== 3. TWO-SQUARE (H & V) & FOUR-SQUARE ACROSS 130,403 KEYWORDS ===
+  Two-Square (H&V) hits=0, Four-Square ({AZ,KA} x 130,403 KWs) hits=0
+
+=== 4. CHAOCIPHER (BYRNE 1918) OVER KRYPTOS KEYWORD WHEEL PAIRS ===
+  Tested 900 Chaocipher wheel pairs -> hits(>=8/24)=0

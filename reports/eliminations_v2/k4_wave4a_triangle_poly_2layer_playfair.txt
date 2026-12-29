@@ -1,0 +1,15 @@
+=== 1. TRIANGLE / PING-PONG WAVES K_i = base[i%P] +/- a * tri_M(i + ph) (ARBITRARY 26! f) ===
+  Tested=101184, injective hits(ch>=3)=0, max IC97=0.00000
+
+=== 2. REVERSE NON-COMMUTATIVE 2-LAYER (LAYER1=AZ Vig/Beau + LAYER2=KA MASK) ===
+  Reverse Non-Commutative (AZ -> KA) hits: 0
+
+=== 3. LAYER1=130,403-KW QUAGMIRE (P1=2..14) + LAYER2=AZ SAWTOOTH (i-s)%8 & LINEAR (a*i) ===
+  Total KW-Quagmire + AZ-2adic-mask hits: 0
+
+=== 4. PORTA, PLAYFAIR, TWO-SQUARE, AND FOUR-SQUARE CHECKS ===
+  Porta half-alphabet violations on cribs: 16/24 -> ALGEBRAICALLY IMPOSSIBLE
+  Playfair across 130,403 keywords (both pair parities): 0
+
+=== 5. 98-CHAR (? + K4) 7x14 / 14x7 & 96-CHAR (DROP 1) MATRIX TRANSPOSITIONS ===
+  98-char (? + K4) 7x14/14x7/2x49 matrix + Vig/Beau hits: 0

@@ -1,0 +1,8 @@
+WAVE 1A: Loaded 130403 keyword alphabets.
+M10 Positive Control (CTAK L=8, KA/BERLIN/KA, d=7): PASS
+
+=== 1. EXHAUSTIVE INDICATOR-INVARIANT (d=0..25) CTAK SWEEP (L=1..30, ALL 4 MODES) ===
+CTAK Summary: tested=237856032 (x26 d-values=6184256832), exact=0, near(<=2 err)=0
+
+=== 2. EXHAUSTIVE INDICATOR-INVARIANT (d=0..25) PTAK SWEEP (L=1..10, ALL 4 MODES) ===
+PTAK Summary (L=1..8): tested=79285024 (x26 d-values=2061410624), exact=0

@@ -1,0 +1,21 @@
+WAVE 1B: 2-Adic-Guided & Arbitrary-f Structural Cryptanalysis (11 f-free eqs)
+
+=== 1. ARBITRARY-f SAWTOOTH + PERIODIC KEY: K_i = base[i%P] +/- ((a*i + s) % M) ===
+  Tested=261888, injective hits (checks>=2)=16, max IC97=0.04446
+
+=== 2. ARBITRARY-f 2-KEY ADDITIVE: K_i = K1[i%P1] + K2[i%P2] (2 <= P1 < P2 <= 16) ===
+  [2-KEY FEASIBLE] P1=2, P2=13 (sum=15): injective=0 (distinct_f=2/13), IC97=0.00000
+  [2-KEY FEASIBLE] P1=3, P2=13 (sum=16): injective=1 (distinct_f=13/13), IC97=0.03909
+  [2-KEY FEASIBLE] P1=4, P2=10 (sum=14): injective=0 (distinct_f=9/13), IC97=0.00000
+  [2-KEY FEASIBLE] P1=5, P2=8 (sum=13): injective=0 (distinct_f=9/13), IC97=0.00000
+  [2-KEY FEASIBLE] P1=5, P2=11 (sum=16): injective=0 (distinct_f=2/13), IC97=0.00000
+  [2-KEY FEASIBLE] P1=6, P2=8 (sum=14): injective=0 (distinct_f=2/13), IC97=0.00000
+  [2-KEY FEASIBLE] P1=6, P2=10 (sum=16): injective=0 (distinct_f=4/13), IC97=0.00000
+  [2-KEY FEASIBLE] P1=7, P2=8 (sum=15): injective=0 (distinct_f=2/13), IC97=0.00000
+  Total feasible 2-key pairs (P1+P2<=16): 8
+
+=== 3. TRIGGER-RESET STEPPED KEYS (resets counter at trigger letter in C or P, or row) ===
+  Trigger-reset arbitrary-f hits (checks>=5): 0
+
+=== 4. PHYSICAL KRYPTOS 31-COL COPPER PLATE (row, col) KEY SCHEDULES ===
+  Physical 31-col linear arbitrary-f hits: 0

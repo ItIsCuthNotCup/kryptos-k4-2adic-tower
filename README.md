@@ -40,19 +40,36 @@ This repository contains the complete byte-identical C++20/Python certification 
 
 ---
 
+## Waves 1–6 Eliminations & Exact Arbitrary-`26!` Proofs (v2 Addendum)
+
+Following the 2-adic tower discovery, we executed a 6-wave, M10-controlled C++20 cryptanalytic assault ([`ELIMINATIONS_V2.md`](ELIMINATIONS_V2.md)) spanning **>15 billion configurations** plus exact algebraic proofs over all `26!` (`4 × 10²⁶`) possible cipher alphabets. **Zero genuine 97-character English decryptions were recovered** (`UNK-001` remains open):
+
+| Wave | Scope Permanently Crossed Off | Result |
+| :--- | :--- | :--- |
+| **Wave 1A** | **Indicator-invariant (`ALL d = 0..25`) CTAK (`L = 1..24`, `<=2` err) & PTAK (`L = 1..8`)**: `130,403` KWs × 19 `{KW, AZ, KA}` triples × 4 modes (**`8.24 billion`** configs; M10 `PASS`) | **0 hits** |
+| **Wave 1B** | **Arbitrary-`26!` `f`-free stepping keys**: Sawtooth+Periodic (`261,888`), 2-Key Additive CRT, trigger-reset stepped, 31-col copper-plate linear | **0 hits** (max `IC97 = 0.0445`) |
+| **Wave 2** | Arbitrary-`26!` Hebern rotor; Hill / Affine-Hill / Stepped-Hill (`2×2..4×4`); Non-comm `KA + AZ` mask (M10 `PASS`); **all `409,113` Columnar (`W = 2..9`)** × Vig/Beau (`P = 1..14`, both orders) | **0 hits** |
+| **Wave 3A–3B** | `5,372` K3 rotations, `6,844` rail/snake/block, `45,407` `W = 10..24` KW columnar; Bifid/Trifid (`130,405` squares); K1–K3 running keys; **Arbitrary-`26!` Gromark / 2-tap LFSRs** (`B = 8, 10, 16, 26`, M10 `PASS`); Mod-`M` folding; direct `r16` bigram PMI control (`z = -0.0945, p = 0.5605`) | **0 hits** |
+| **Wave 4A–4B** | `101,184` Triangle/Ping-Pong waves (`26!`); Reverse Non-Comm (`AZ → KA`); `130,403`-KW Quagmire + `AZ` masks; Porta (`16/24` impossible); Playfair (`130,403` KWs); 98-char (`? + K4`) grids; **`58.1M` book running-key checks** (Poe, U.S. Constitution, KJV Bible, Sherlock; *Howard Carter IA URLs returned 401/503 — logged open*) | **0 hits** |
+| **Wave 5–6 & Exact Proofs** | **Exact arbitrary-`26!` Quagmire I (`Ac = AZ`, `P = 2..25`)**: algebraically impossible for `{2..12, 14, 15, 17, 18, 20, 21, 22, 25}` and exhaustively eliminated by IC for `P = 13` (`0.0374`) & `P = 16` (`0.0498`); **Exact arbitrary-`26!` Quagmire II `P = 13`** (`0/676`); Periodic Affine (`P = 1..14`); `51,604` Transp × `d=0..25` CTAK; Vig/Beau + linear slope; Two/Four-Square (`130,403` KWs); Chaocipher (`900`); Reflector Enigma (`K@73 → K` impossible); heuristic Q3/Q4 SA probes (non-exhaustive) | **0 hits** |
+
+---
+
 ## One-Command Byte-for-Byte Reproduction
 
 Requires `g++` (C++20), `python3`, `gzip`, `sha256sum`, and `diff` (zero third-party libraries for verification):
 
 ```bash
-# Full byte-for-byte reproduction (~90s including all 1,000,000 shuffles):
+# v1 Core 2-Adic Tower & M10 Verification (~90s full incl. 1M shuffles; ~15s with --fast):
 ./scripts/reproduce_all.sh
-
-# Fast deterministic check (~15s: SHA-256 checks + C++20 build + Python controls + M10 classical sweeps):
 ./scripts/reproduce_all.sh --fast
+
+# v2 Waves 1-6 Eliminations & Exact 26! Proofs (~5s --fast; ~90s full across all 11 standalone binaries):
+./scripts/reproduce_eliminations_v2.sh --fast
+./scripts/reproduce_eliminations_v2.sh
 ```
 
-All temporary binaries and decompressed wordlists are staged in an ephemeral `mktemp -d` directory and removed automatically on exit, leaving zero untracked artifacts in the working tree.
+All temporary binaries and decompressed wordlists/quadgram tables are staged in an ephemeral `mktemp -d` directory and removed automatically on exit, leaving zero untracked artifacts in the working tree.
 
 To regenerate the visual exhibit PNG (requires `matplotlib`, `numpy`, and `pillow`; strictly zero `scipy`):
 
@@ -65,16 +82,14 @@ uv run --offline --with matplotlib --with numpy --with pillow python3 src/genera
 ## Repository Contents
 
 - [`DOSSIER.md`](DOSSIER.md) — Authoritative M16-audited forensic dossier & full 10-mystery triage table
+- [`ELIMINATIONS_V2.md`](ELIMINATIONS_V2.md) — Complete v2 Waves 1–6 elimination matrix, exact `26!` proofs & surviving open space
 - [`PRIOR_ART.md`](PRIOR_ART.md) — Timestamped prior-art audit (29 Dec 2026) crediting Bean (2021), Patrick (2026), and material gaps
-- [`scripts/reproduce_all.sh`](scripts/reproduce_all.sh) — One-command byte-for-byte verification harness (`--fast` and full 1M-shuffle modes)
-- [`src/k4_2adic_certify_v2.cpp`](src/k4_2adic_certify_v2.cpp) — Zero-warning C++20 1M-shuffle certifier (`EVID-002`, byte-identical)
-- [`src/k4_controls_and_segments.py`](src/k4_controls_and_segments.py) — Zero-dependency Python exact rational controls, segments & `SYNTH A–E` (`EVID-004`, byte-identical)
-- [`src/k4_open_p22_and_m10.cpp`](src/k4_open_p22_and_m10.cpp) — Zero-warning C++20 M10 positive controls & Quagmire/CTAK/PTAK sweeps (`EVID-006`, byte-identical)
-- [`src/voynich_singulion_check.py`](src/voynich_singulion_check.py) — Reproducible Voynich `ZL3b` singulion audit (stdlib + NumPy only; pass external `ZL.txt` path as `argv[1]`)
-- [`src/generate_k4_exhibit.py`](src/generate_k4_exhibit.py) — Reproducible 2-panel dark-slate Matplotlib exhibit generator
-- [`evidence/k4_ciphertext.txt`](evidence/k4_ciphertext.txt) — Canonical 97-character K4 ciphertext (`EVID-001`, byte-identical)
-- [`evidence/kw_alphabets.txt.gz`](evidence/kw_alphabets.txt.gz) — Gzipped `130,403` unique 26-letter keyword alphabets (`EVID-008`, decompressed SHA-256 verified)
-- [`reports/`](reports/) — Byte-identical verified stdout logs (`certify_v2_1M_output.txt`, `controls_and_segments_output.txt`, `open_p22_and_m10_output.txt`, `voynich_singulion_output.txt`)
+- [`scripts/reproduce_all.sh`](scripts/reproduce_all.sh) — One-command byte-for-byte v1 verification harness (`--fast` and full 1M-shuffle modes)
+- [`scripts/reproduce_eliminations_v2.sh`](scripts/reproduce_eliminations_v2.sh) — One-command byte-for-byte v2 Waves 1–6 verification harness
+- [`src/`](src/) — v1 certification sources (`k4_2adic_certify_v2.cpp`, `k4_controls_and_segments.py`, `k4_open_p22_and_m10.cpp`, `voynich_singulion_check.py`, `generate_k4_exhibit.py`)
+- [`src/eliminations_v2/`](src/eliminations_v2/) — 12 portable zero-warning C++20 Wave 1–6 elimination & exact arbitrary-`26!` proof engines
+- [`evidence/`](evidence/) — Canonical `k4_ciphertext.txt` (`EVID-001`), `kw_alphabets.txt.gz` (`130,403` keywords, `EVID-008`), and `quadgrams.bin.gz` (3.94M-letter English quadgram scorer)
+- [`reports/`](reports/) — Byte-identical verified v1 stdout logs and [`reports/eliminations_v2/`](reports/eliminations_v2/) verified Wave 1–6 logs
 - [`exhibits/kryptos_k4_2adic_exhibit.png`](exhibits/kryptos_k4_2adic_exhibit.png) — High-resolution 2-panel exhibit (`3000×1650`, 150 DPI)
 - [`audits/`](audits/) — `uncover` v4.0.0 Blood receipts (`ach_case.json`, `publication_manifest.json`, `evidence_ledger.ndjson`, `EVID-009..012`, `evidence_verify.json`, `report_check.json`) and [`M16_PEER_REVIEW.md`](audits/M16_PEER_REVIEW.md)
 - [`LICENSE`](LICENSE) — MIT License

@@ -1,0 +1,14 @@
+=== 1. K3-STYLE MATRIX ROTATIONS (SINGLE & DOUBLE) + VIG/BEAU (BOTH ORDERS) ===
+  Tested 5372 single/double matrix rotations -> hits=0
+
+=== 2. RAIL FENCE, ROUTE SNAKES, AND BLOCK PERMS (B=2..7) + VIG/BEAU ===
+  Tested 6844 rail/snake/block transpositions -> hits=0
+
+=== 3. KEYWORD COLUMNAR TRANSPOSITION (W=10..24, ENGLISH DICT) + VIG/BEAU ===
+  Tested 45407 W=10..24 keyword columnar transpositions -> hits=0
+
+=== 4. BIFID (P=3..25) & TRIFID (P=3..25) ACROSS 130,403 KEYWORD ALPHABETS ===
+  Tested 130405 alphabets x P=3..25 -> Bifid exact=0 (best=24), Trifid exact=0 (best=44)
+
+=== 5. RUNNING-KEY CHECK AGAINST K1+K2+K3 PLAINTEXTS (ALL 7 MODES, FWD & REV) ===
+  K1-K3 running-key hits (>=8/24): 0

@@ -1,0 +1,12 @@
+=== 1. GENERALIZED SINGLE STEPPING ROTOR / HEBERN WHEEL (ARBITRARY 26! ROTOR) ===
+  Total arbitrary-26! rotor hits: 0
+
+=== 2. HILL / AFFINE-HILL / STEPPED-HILL CIPHERS (B=2, 3, 4 mod 26, AZ & KA) ===
+  Total Hill / Affine-Hill / Stepped-Hill hits: 0
+
+=== 3. NON-COMMUTATIVE 2-LAYER SUBSTITUTION (LAYER1=KA-VIG/BEAU + LAYER2=AZ MASK) ===
+  M10 Non-Commutative Control (KA-Vig P1=10 + AZ sawtooth (i-1)%8): PASS (P=10, qg=-4.690)
+  Total Non-Commutative 2-Layer (KA + AZ) hits: 0
+
+=== 4. EXHAUSTIVE COLUMNAR TRANSPOSITION (W=2..9, ALL 409,113 PERMS) + VIG/BEAU (BOTH ORDERS) ===
+  Total Columnar(W=2..9) + Vig/Beau(P=1..14) hits (both orders, AZ & KA): 0

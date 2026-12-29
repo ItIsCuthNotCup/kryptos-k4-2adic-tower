@@ -1,0 +1,15 @@
+=== 1. PERIODIC AFFINE CIPHER C_i = (a[i%P]*P_i + b[i%P]) % 26 (P=1..14, AZ & KA) ===
+  Total Periodic Affine feasible periods (P=1..14, >=6 constrained cols): 0
+
+=== 2. COLUMNAR(W=2..8) & MATRIX ROTATIONS x INDICATOR-INVARIANT CTAK (L=1..14, ALL d=0..25) ===
+  Tested 51604 transpositions x 4 (order/alph) x 14 lags x 4 modes x 26 d -> hits=0
+
+=== 3. GENERAL QUAGMIRE IV (ARBITRARY 26! x 26!) ANNEALER AT P=8, 11, 12, 13 ===
+  M10 Random 26!x26! Quagmire IV P=8 Control: err=0, qg=-5.522 -> CHECK
+    Control PT: UAEYREOSOEEPRBBANUPNOEASTNORTHEASTEAROFSENBEDVLTHPEPLEG...
+  REAL K4 Quagmire IV (26! x 26!) P= 8: min_crib_err=0, best_qg=-5.977
+    Best PT: WOCCJBIPMPPYDVFVAWHOLEASTNORTHEASTDILUSFINGTWDLIUSYVUTTLASEUCERBERLINCLOCKEDADLEDVSQGAWHOMRMWDOUB
+  REAL K4 Quagmire IV (26! x 26!) P=11: min_crib_err=1, best_qg=-9.000
+  REAL K4 Quagmire IV (26! x 26!) P=12: min_crib_err=1, best_qg=-9.000
+  REAL K4 Quagmire IV (26! x 26!) P=13: min_crib_err=0, best_qg=-6.085
+    Best PT: KPRMLDBIBNDQVIKNONGEMEASTNORTHEASTSYOKNISYPASPWITNKADBOIFJUSULYBERLINCLOCKTWOTHFIEYQQFKSPLITMRLSR

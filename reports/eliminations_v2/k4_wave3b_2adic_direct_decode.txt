@@ -1,0 +1,16 @@
+=== 1. ARBITRARY-26!-ALPHABET GROMARK / 2-TAP LFSR SWEEP (OUTER=AZ & OUTER=KA) ===
+  M10 Random-26!-Alphabet Base-10 Gromark Control: PASS (IC97=0.07109)
+  Total Arbitrary-26!-Alphabet Gromark/LFSR hits (B=8,10,16,26; L=4..6; AZ & KA): 0
+
+=== 2. MOD-M FOLDING CIPHERS (M=27..32, F in {8,10,12,16,26}, ARBITRARY 26! f) ===
+  Total Mod-M linear folding arbitrary-f hits: 0
+
+=== 3. DIRECT (C+7i) mod 16 CONSTRAINED ENGLISH DECODING (REAL K4 vs 5 SHUFFLED CONTROLS) ===
+  REAL K4 best quadgram/char = -5.6225
+    Sample: DHERUVVNDOGETJUMEWNOS | EASTNORTHEAST | WESOGLYNICHAPSOFYDODDMUNWAYUL | BERLINCLOCK | WLFAPULQUEMKMANLOVEAMKV
+  SHUF #1 best quadgram/char = -6.1077  (GFULCLZSDFEDEALSLWMFG...)
+  SHUF #2 best quadgram/char = -6.1851  (LGGUPFXSEPUGDFPJUMPLM...)
+  SHUF #3 best quadgram/char = -6.2419  (KYAUDAFFESOMYSEDWWCYN...)
+  SHUF #4 best quadgram/char = -6.2146  (SQSNTMYPPWGGUKVSLSYLA...)
+  SHUF #5 best quadgram/char = -6.2224  (KSYJDMWPTYCUSFASLUTEW...)
+  Real K4 (-5.6225) vs Null mean (-6.1943) delta = 0.5718

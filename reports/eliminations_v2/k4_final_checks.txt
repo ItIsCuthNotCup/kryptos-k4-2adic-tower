@@ -1,0 +1,13 @@
+=== 1. C_i = (f(P_i) + a*i + K[i % P]) % 26 FOR ALL a=0..25, P=1..25 ===
+  Plain Vig/Beau + linear slope hits (eq_hit>=2): 0
+  P=21 on (C_i - i) % 26 bijection contradictions: 0
+  Arbitrary-26! Q1 feasible periods for C_i - 1*i (P=2..25): 13 16 18 20 23 24 25 
+  Arbitrary-26! Q1 feasible periods for C_i - 25*i (P=2..25): 13 16 17 18 20 23 24 25 
+  Arbitrary-26! Q1 feasible periods for C_i - 7*i (P=2..25): 13 16 18 20 22 23 24 25 
+  Arbitrary-26! Q1 feasible periods for C_i - 19*i (P=2..25): 13 16 18 20 23 24 25 
+
+=== 2. EXACT ARBITRARY-26! QUAGMIRE II (Ap=AZ, ANY 26! Ac) AT P=13, 16, 19, 20 ===
+  P=13: crib_roots=3 (free=2) -> injective=0/676, max known-C IC=-99.00000
+  P=16: crib_roots=6 (free=5) (too many free roots)
+  P=19: crib_roots=6 (free=5) (too many free roots)
+  P=20: crib_roots=3 (free=2) -> injective=104/676, max known-C IC=0.05575

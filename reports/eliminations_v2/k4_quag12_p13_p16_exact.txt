@@ -1,0 +1,50 @@
+=== EXACT ARBITRARY-26! QUAGMIRE I (Ac=AZ) AT PERIOD P=13 ===
+  Total roots=2 (crib-bearing roots=2, uncovered roots=0)
+    Component root=10: r0(+12) r1(+12) r5(+16) r6(+1) r9(+17) r10(+0) 
+    Component root=11: r2(+22) r3(+15) r4(+20) r7(+23) r8(+19) r11(+0) r12(+12) 
+  Enumerating ALL 26 exact key-component assignments (checking 13/13 injectivity + covered IC)...
+  Covered positions: 97/97
+  Result P=13: injective=5/26, max covered IC=0.03737
+
+=== EXACT ARBITRARY-26! QUAGMIRE I (Ac=AZ) AT PERIOD P=16 ===
+  Total roots=5 (crib-bearing roots=5, uncovered roots=0)
+    Component root=2: r2(+0) r6(+4) r15(+3) 
+    Component root=3: r3(+0) 
+    Component root=9: r4(+3) r9(+0) 
+    Component root=10: r0(+16) r1(+23) r5(+23) r7(+15) r8(+0) r10(+0) r11(+23) r12(+22) r14(+24) 
+    Component root=13: r13(+0) 
+  Enumerating ALL 456976 exact key-component assignments (checking 13/13 injectivity + covered IC)...
+  Covered positions: 97/97
+  Result P=16: injective=26250/456976, max covered IC=0.04983
+
+=== EXACT ARBITRARY-26! QUAGMIRE I (Ac=AZ) AT PERIOD P=18 ===
+  Total roots=7 (crib-bearing roots=6, uncovered roots=1)
+    Component root=1: r1(+0) 
+    Component root=4: r4(+0) r13(+25) 
+    Component root=5: r5(+0) r7(+24) r14(+1) 
+    Component root=6: r0(+0) r3(+3) r6(+0) r10(+22) r12(+4) r15(+23) r16(+8) 
+    Component root=8: r8(+0) r17(+15) 
+    Component root=9: r9(+0) r11(+0) 
+  Enumerating ALL 11881376 exact key-component assignments (checking 13/13 injectivity + covered IC)...
+  Covered positions: 91/97
+  Result P=18: injective=0/11881376, max covered IC=0.00000
+
+=== EXACT ARBITRARY-26! QUAGMIRE I (Ac=AZ) AT PERIOD P=19 ===
+  Total roots=9 (crib-bearing roots=5, uncovered roots=4)
+    Component root=3: r3(+0) r12(+25) r15(+2) 
+    Component root=5: r2(+15) r4(+25) r5(+0) r6(+13) r7(+8) r9(+22) r11(+16) r13(+0) r14(+23) 
+    Component root=8: r8(+0) 
+    Component root=10: r10(+0) 
+    Component root=16: r16(+0) 
+  Enumerating ALL 456976 exact key-component assignments (checking 13/13 injectivity + covered IC)...
+  Covered positions: 75/97
+  Result P=19: injective=25200/456976, max covered IC=0.05514
+
+=== EXACT ARBITRARY-26! QUAGMIRE I (Ac=AZ) AT PERIOD P=20 ===
+  Total roots=9 (crib-bearing roots=2, uncovered roots=7)
+    Component root=3: r3(+0) r9(+24) r12(+1) 
+    Component root=6: r1(+3) r2(+16) r4(+22) r5(+15) r6(+0) r7(+15) r8(+18) r10(+4) r11(+15) r13(+19) 
+  Enumerating ALL 26 exact key-component assignments (checking 13/13 injectivity + covered IC)...
+  Covered positions: 65/97
+  Result P=20: injective=0/26, max covered IC=0.00000
+

@@ -1,0 +1,1 @@
+Running-key scan complete: 8300834 offsets x 7 modes = 58105838 checks, hits(>=10/24)=0
