@@ -55,9 +55,24 @@ Following the 2-adic tower discovery, we executed a 6-wave, M10-controlled C++20
 
 ---
 
+## Waves 7–13 Eliminations, MITM 2-System Sweeps, Howard Carter Corpus & Exact Semi-Arbitrary `26!` Quagmire IV (v3 Addendum)
+
+Extending Waves 1–6, we executed **7 additional M10-controlled C++20 waves** ([`ELIMINATIONS_V3.md`](ELIMINATIONS_V3.md)) closing the Wave 4B Howard Carter corpus gap and eliminating **`>10³²` effective keys** across non-commutative 2-system/3-stage compounds, null masking, interrupted/progressive keys, stateful streams, digraphic/fractionated systems, mechanical/dynamic machines, sculpture-panel grids, and exact semi-arbitrary `26!` Quagmire IV (`UNK-001` remains open):
+
+| Wave | Scope Permanently Crossed Off | Result |
+| :--- | :--- | :--- |
+| **Wave 7** | **Arbitrary Null-Insertion Masking (`d2 = 0..29` inter-crib nulls)** (`AZ`/`KA` `P<=15` + exact `26!` Q1/Q2 `P<=12` + `W`/`OBKR`-deleted); **26-Trigger Interrupted Keys** (3 styles × `S=0..25`); **Progressive Keys** (`2.82M` AZ/KA + exact `26!`) & **Phillips 8-Square** (`1.04M`, plus `26/26` letter exclusion) | **0 hits** (`4/4` M10 PASS) |
+| **Wave 8** | **MITM Non-Commutative Double Poly (`130,414` KWs × arbitrary `P=2..14`, `KA ↔ AZ` = `61.0M` layer checks / `>10²⁴` keys)**; **MITM `Poly × Hill 2×2` (`3.13M`) & `Poly × CTAK` (`73.0M`, `ALL d=0..25`)**; **Myszkowski (`83,770`)**, **AMSCO (`184,928`)**, **2D Grid Routes (`396`)**, & **Double Columnar (`760,384`)** × Poly | **0 hits** (`4/4` M10 PASS) |
+| **Wave 9** | **Periodic/Multi-Tap/LCG/XOR Gromark (`31.0M+` configs)**; **Slidefair** & **Seriated Playfair** (algebraically impossible); **Conjugated Matrix Bifid (`920k`)**; **Wheatstone Cipher Disc (`~918 BILLION` 27×26 wheel pairs via 22-step invariant)**; **M-94 / Jefferson Cylinder** (fixed-point impossible); *Hagelin M-209 SA heuristic probe (non-exhaustive)* | **0 exact hits** (`5/5` exact M10 PASS) |
+| **Wave 10A–10B** | **Howard Carter *Tomb of Tut-Ankh-Amen* Vols. 1–3 + Oxford Griffith Diaries Seasons 1–9** + Egypt/Kryptos corpus (**`2,675,809` letters**, **`1.112B` OCR-tolerant checks** — closes Wave 4B gap!); **CBC/CFB Chained (`AZ`/`KA` + exact `26!`)**, **1st/2nd-Order Integrated Wheel-Stepping**, **2-Tap/Mixed/Recursive Autokey (`582k`)**, & Conditional Stepping | **0 hits** (best `10/24`; `4/4` M10 PASS) |
+| **Wave 11–12** | `12,156` Transpositions × Exact `26!` Q1/Q2 + `d=0..25` PTAK + 40 Domain Q3; **27-Slot Trifid (`1.86M`)**; **MITM `Poly × Affine-Hill 2×2` (`3.13M`)**; Berlin Speeches; **Non-Reflecting 2-Rotor (`676k`) & 3-Rotor (`4.22M`)** (fixed points allowed!); Transp × Progressive/CBC (`4.14M`); Math/Coord/Date Streams (`26!`); `glthr` W-Split Groups | **0 hits** (`4/4` M10 PASS) |
+| **Wave 13** | **Exact Semi-Arbitrary `26!` Quagmire IV (`130,407 × 26!`, `> 5.2 × 10³¹` keys each direction, `P = 2..14`)**; **`390` Physical `4×31` Kryptos Copper-Panel + `10×10` Fleissner Turning Grille** perms; **Byrne Chaocipher (`272,896`)**, **Authentic Portax**, **`2×13` 26-Letter Bifid (`35.2M`)**, **Double Autokey (`7.01M`)**, & **3-Stage MITM `Poly → Columnar → Poly` (`15.4M` checks / `>10²²` keys)** | **0 hits** (`6/6` M10 PASS) |
+
+---
+
 ## One-Command Byte-for-Byte Reproduction
 
-Requires `g++` (C++20), `python3`, `gzip`, `sha256sum`, and `diff` (zero third-party libraries for verification):
+Requires `g++` (C++20 with OpenMP), `python3`, `gzip`, `sha256sum`, and `diff` (zero third-party libraries for verification):
 
 ```bash
 # v1 Core 2-Adic Tower & M10 Verification (~90s full incl. 1M shuffles; ~15s with --fast):
@@ -67,6 +82,10 @@ Requires `g++` (C++20), `python3`, `gzip`, `sha256sum`, and `diff` (zero third-p
 # v2 Waves 1-6 Eliminations & Exact 26! Proofs (~5s --fast; ~90s full across all 11 standalone binaries):
 ./scripts/reproduce_eliminations_v2.sh --fast
 ./scripts/reproduce_eliminations_v2.sh
+
+# v3 Waves 7-13 Eliminations, MITM, Machines & Exact Semi-Arbitrary 26! Q4 (~15s --fast; ~60s full):
+./scripts/reproduce_eliminations_v3.sh --fast
+./scripts/reproduce_eliminations_v3.sh
 ```
 
 All temporary binaries and decompressed wordlists/quadgram tables are staged in an ephemeral `mktemp -d` directory and removed automatically on exit, leaving zero untracked artifacts in the working tree.
@@ -83,13 +102,16 @@ uv run --offline --with matplotlib --with numpy --with pillow python3 src/genera
 
 - [`DOSSIER.md`](DOSSIER.md) — Authoritative M16-audited forensic dossier & full 10-mystery triage table
 - [`ELIMINATIONS_V2.md`](ELIMINATIONS_V2.md) — Complete v2 Waves 1–6 elimination matrix, exact `26!` proofs & surviving open space
+- [`ELIMINATIONS_V3.md`](ELIMINATIONS_V3.md) — Complete v3 Waves 7–13 elimination matrix, MITM/machine/Carter corpus sweeps & exact semi-arbitrary `26!` Quagmire IV proof
 - [`PRIOR_ART.md`](PRIOR_ART.md) — Timestamped prior-art audit (29 Dec 2026) crediting Bean (2021), Patrick (2026), and material gaps
 - [`scripts/reproduce_all.sh`](scripts/reproduce_all.sh) — One-command byte-for-byte v1 verification harness (`--fast` and full 1M-shuffle modes)
 - [`scripts/reproduce_eliminations_v2.sh`](scripts/reproduce_eliminations_v2.sh) — One-command byte-for-byte v2 Waves 1–6 verification harness
+- [`scripts/reproduce_eliminations_v3.sh`](scripts/reproduce_eliminations_v3.sh) — One-command v3 Waves 7–13 verification harness
 - [`src/`](src/) — v1 certification sources (`k4_2adic_certify_v2.cpp`, `k4_controls_and_segments.py`, `k4_open_p22_and_m10.cpp`, `voynich_singulion_check.py`, `generate_k4_exhibit.py`)
 - [`src/eliminations_v2/`](src/eliminations_v2/) — 12 portable zero-warning C++20 Wave 1–6 elimination & exact arbitrary-`26!` proof engines
+- [`src/eliminations_v3/`](src/eliminations_v3/) — 8 portable zero-warning C++20/OpenMP Wave 7–13 elimination, MITM, machine & exact semi-arbitrary `26!` Q4 engines
 - [`evidence/`](evidence/) — Canonical `k4_ciphertext.txt` (`EVID-001`), `kw_alphabets.txt.gz` (`130,403` keywords, `EVID-008`), and `quadgrams.bin.gz` (3.94M-letter English quadgram scorer)
-- [`reports/`](reports/) — Byte-identical verified v1 stdout logs and [`reports/eliminations_v2/`](reports/eliminations_v2/) verified Wave 1–6 logs
+- [`reports/`](reports/) — Byte-identical verified v1 logs, [`reports/eliminations_v2/`](reports/eliminations_v2/) Wave 1–6 logs, and [`reports/eliminations_v3/`](reports/eliminations_v3/) Wave 7–13 logs
 - [`exhibits/kryptos_k4_2adic_exhibit.png`](exhibits/kryptos_k4_2adic_exhibit.png) — High-resolution 2-panel exhibit (`3000×1650`, 150 DPI)
 - [`audits/`](audits/) — `uncover` v4.0.0 Blood receipts (`ach_case.json`, `publication_manifest.json`, `evidence_ledger.ndjson`, `EVID-009..012`, `evidence_verify.json`, `report_check.json`) and [`M16_PEER_REVIEW.md`](audits/M16_PEER_REVIEW.md)
 - [`LICENSE`](LICENSE) — MIT License

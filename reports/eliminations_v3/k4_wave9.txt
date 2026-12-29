@@ -1,0 +1,25 @@
+Loaded 130403 keyed alphabets, OpenMP threads=4
+
+=== WAVE 9A: PERIODIC GROMARK, MULTI-TAP GROMARK/VIMARK, 2-ADIC LCG & 5-BIT XOR ===
+[M10 Control 9A-1] Periodic Gromark (Base-10 23452 + KA-Vig P=7): PASS
+[M10 Control 9A-2] 2-Adic Mod-32 LCG (5x+7) + Arbitrary 26!: PASS (IC97=0.09944)
+  -> Periodic Gromark (B in {4,5,6,8,10}, L=5, P=2..13, 1736316 base-streams): 0 hits
+  -> Multi-Tap Arbitrary-26! Gromark (18341928 configs): 0 bijections, max_IC=0.00000, high_IC(>0.058)=0
+  -> 2-Adic & General LCG Arbitrary-26! (10964640 configs, M in {16..256}): 0 bijections, max_IC=0.00000, high_IC(>0.058)=0
+  -> 5-Bit XOR hits: 0; Keyword-Alphabet Gromark/Vimark (130,403 alphas x B={8,10,16,26} x all taps 2..7): 0 hits
+
+=== WAVE 9B: SLIDEFAIR, PORTAX, SERIATED PLAYFAIR (P=2..25) & CONJUGATED MATRIX BIFID ===
+[M10 Control 9B-1] Slidefair reciprocal pair round-trip: PASS
+  -> Slidefair (AZ & KA, Vig & Beau, both parities, ANY keystream!): 0 survivors (algebraically impossible!)
+  -> Seriated Playfair (ANY period P=1..32, ANY arbitrary 5x5/6x6/2x13 square): ALGEBRAICALLY IMPOSSIBLE (fixed points S@32->S and K@73->K cannot occur in single-square Playfair unless unpaired!)
+[M10 Control 9B-2] Conjugated Matrix Bifid (KRYPTOS/PALIMPSEST, P=7): PASS
+  -> Conjugated Matrix Bifid (40,000 square pairs x P=3..25 = 920,000 configs): best=7/24, hits(>=14)=0
+
+=== WAVE 9C: WHEATSTONE DISC (17B PAIRS), AUTHENTIC HAGELIN M-209 & US ARMY M-94 CYLINDER ===
+[M10 Control 9C-1] Wheatstone Disc 22-step algebraic invariant (AZ+/KRYPTOS): PASS (22/22)
+  -> Wheatstone Cipher Disc (3520881 outer 27-wheels x 260806 inner 26-wheels = ~918 BILLION pairs!): 0 hits
+[M10 Control 9C-2] Authentic Hagelin M-209 SA: crib_miss=6/24, qg=-6.533 (PROBE)
+  -> K4 Authentic M-209 SA (AZ, 32x12k heuristic probe): best crib_miss=5/24, qg=-6.885 PT=XXFQMVXQZESVTUXJDHLKSEESTLORTHEASTDTOREU...
+  -> K4 Authentic M-209 SA (KA, 32x12k heuristic probe): best crib_miss=5/24, qg=-6.727 PT=LTLCQFSEPSFONISDUPPANEASTNORKHEASTASSOSH...
+  -> M-94 / Jefferson / Bazeries Wheel Cylinder (ANY 25 or 36 arbitrary 26! strips, non-zero row offset d!=0): ALGEBRAICALLY IMPOSSIBLE (fixed points S@32->S and K@73->K require d=0 on both blocks!)
+

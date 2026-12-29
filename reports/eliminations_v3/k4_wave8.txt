@@ -1,0 +1,19 @@
+Loaded 130414 keywords, OpenMP threads=4
+
+=== WAVE 8A: MITM NON-COMMUTATIVE DOUBLE POLYALPHABETIC (130,403 KWs x Arbitrary P=2..14, KA <-> AZ) ===
+[M10 Control 8A] Non-Comm KA(random P=11) -> AZ-Beau(BERLIN, lcm=66): PASS
+  -> MITM Non-Comm Double Polyalphabetic (1564968 KW-layers x 39 arbitrary P2..14 models = 61033752 exact layer checks, >10^24 effective keys): 0 crib-consistent survivors, 0 English hits (qg > -5.1)
+
+=== WAVE 8B: MITM KEYWORD POLYALPHABETIC x HILL 2x2 (BAUER-LINK-MOLLE) & x CTAK (ALL d=0..25) ===
+[M10 Control 8B] Vigenere(PALIMPSEST, KA) -> Hill 2x2([[3,3],[2,5]], AZ): PASS
+  -> MITM Poly x Hill 2x2 (3129936 configs): 0 hits
+  -> MITM Poly x CTAK (L=1..14, ALL d=0..25, 73031840 indicator-invariant sweeps): 0 hits
+
+=== WAVE 8C: MYSZKOWSKI, AMSCO (W=2..8), 2D GRID ROUTES & DOUBLE COLUMNAR x POLYALPHABETIC ===
+[M10 Control 8C-1] KA-Vig(ABSCISSA) -> Myszkowski(PALIMPSEST): PASS
+[M10 Control 8C-2] AMSCO(W=5) -> AZ-Beau(CLOCK): PASS
+  -> Myszkowski (83770 unique repeated-letter patterns x fwd/inv x P=1..14): 0 hits
+  -> AMSCO W=2..8 (184928 permutations x P=1..14): 0 hits
+  -> 2D Grid Routes (396 routes across 16 grids x P=1..14): 0 hits
+  -> Exhaustive Double Columnar W1,W2 in 2..6 (760384 pairs x P=1..10): 0 hits
+

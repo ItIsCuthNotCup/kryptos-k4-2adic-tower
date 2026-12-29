@@ -1,0 +1,56 @@
+=== WAVE 11A: TRANSPOSITIONS x (EXACT 26! Q1/Q2 + INDICATOR-INVARIANT PTAK + 40 DOMAIN Q3 ALPHAS) ===
+  Generated 12156 transpositions (K3 matrices, Rail Fence, Columnar W=2..7, Chunk Reversals)
+[M10 Control 11A] PTAK(L=5, KA, d=9) -> Columnar(W=5): PASS
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=43 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=43 ord=0 P=10 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=105 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=105 ord=0 P=10 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=50 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=50 ord=0 P=10 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=81 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=81 ord=0 P=10 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=11 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=11 ord=0 P=10 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=149 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=149 ord=0 P=10 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=200 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=200 ord=0 P=10 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=201 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=201 ord=0 P=10 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=123 ord=0 P=8 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=123 ord=0 P=8 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=123 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=123 ord=0 P=10 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=124 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=124 ord=0 P=10 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=341 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=341 ord=0 P=10 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=343 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=343 ord=0 P=10 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=345 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=345 ord=0 P=10 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=416 ord=0 P=8 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=416 ord=0 P=8 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=243 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=243 ord=0 P=10 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=451 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=451 ord=0 P=10 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=456 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=456 ord=0 P=10 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=460 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=460 ord=0 P=10 m=1
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=462 ord=0 P=10 m=0
+  [11A 26! TRANSP+Q2 SURVIVOR] pi=462 ord=0 P=10 m=1
+  -> Wave 11A Summary: Exact 26! Transp+Q1/Q2(P<=10) survivors=1156, Transp+PTAK hits=0, Transp+40-Domain-Q3 hits=0
+
+=== WAVE 11B: COMPLETE 27-SLOT TRIFID (ALL 27 POSITIONS FOR 27TH SYMBOL, P=3..25) ===
+[M10 Control 11B] 27-Slot Trifid (KA, slot=13, P=7): PASS (m=0/24, has26=1)
+  -> Complete 27-Slot Trifid (1863000 configs): best=8/24, hits(>=13)=0
+
+=== WAVE 11C: MITM KEYWORD POLYALPHABETIC x AFFINE-HILL 2x2 (C = M*P + b mod 26) ===
+[M10 Control 11C] KA-Vig(ABSCISSA) -> Affine-Hill 2x2 (M*P + [11,19]): PASS
+  -> MITM Poly x Affine-Hill 2x2 (3129672 configs): 0 hits
+
+=== WAVE 11E: BERLIN & CIA HISTORIC SPEECHES RUNNING-KEY SCAN (JFK 1963, REAGAN 1987, ETC.) ===
+  -> Berlin & Historic Speeches Running-Key (fwd+rev, AZ & KA, all 26 shifts): best=8/24, hits=0
+

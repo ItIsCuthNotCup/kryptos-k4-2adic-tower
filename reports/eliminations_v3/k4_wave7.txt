@@ -1,0 +1,21 @@
+Loaded 130403 keywords, OpenMP threads=4
+
+=== WAVE 7A: ARBITRARY NULL-SHIFT MASKING (d2=0..29) + W-DELETED (92) + OBKR-DELETED (93) ===
+[M10 Control 7A] 3-Null-Masked KA-Vig P=7 (SHADOWS): PASS
+  -> Arbitrary Null-Shift d2=0..29 summary: Periodic(P<=15)=0, Arbitrary-26! Q1/Q2(P<=12)=0
+  -> 5-W-removed (92) & OBKR-removed (93) Columnar W=2..8 + Matrix + CTAK hits: 0
+
+=== WAVE 7B: INTERRUPTED-KEY CIPHERS (CT/PT Trigger Reset + W-Segment Progressive) ===
+[M10 Control 7B] CT-W-Interrupted KA-Vig P=10 (PALIMPSEST): PASS
+  -> W-trigger style=0 Exact 26! Q1/Q2(P<=12, S=0..25) survivors: 0
+  -> W-trigger style=1 Exact 26! Q1/Q2(P<=12, S=0..25) survivors: 0
+  -> W-trigger style=2 Exact 26! Q1/Q2(P<=12, S=0..25) survivors: 0
+  -> Interrupted-Key CT-trigger (all 26 letters x 3 styles x S=0..25 x P=2..16) hits: 0, Word-Reset survivors: 0
+
+=== WAVE 7C: PROGRESSIVE-KEY CIPHER (AZ/KA + Exact 26! Q1/Q2) & PHILLIPS 8-SQUARE ===
+[M10 Control 7C-1] Progressive-Key KA-Vig (P=7, B=13, S=3): PASS
+  -> Progressive-Key (2822400 AZ/KA configs): 0 hits (qg > -5.1); Exact 26! Q1/Q2 (P<=12, B=2..30, S=1..25) survivors: 12
+  -> K4 distinct letters = 26/26 -> Any pure 5x5 (25-letter) output cipher (standard Phillips, Playfair, Bifid without 26th-letter escape) is ALGEBRAICALLY IMPOSSIBLE unless 1 letter is an unencrypted pass-through/null!
+[M10 Control 7C-2] Phillips 8-Square (KRYPTOS): PASS
+  -> Phillips 8-Square (1043224 configs, >=14/24 cribs): 0 hits
+

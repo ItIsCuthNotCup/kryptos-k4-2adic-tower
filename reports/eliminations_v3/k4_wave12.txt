@@ -1,0 +1,13 @@
+=== WAVE 12A: NON-REFLECTING 2-ROTOR & 3-ROTOR STEPPING MACHINES (FIXED POINTS ALLOWED!) ===
+[M10 Control 12A] Non-Reflecting 3-Rotor (KRYPTOS-I-II, pos 11/5/19): PASS
+  -> Non-Reflecting 2-Rotor (676000 configs): 0 hits; 3-Rotor (4218240 configs): 0 hits
+
+=== WAVE 12B: TRANSPOSITION (K3 MATRICES, RAIL, COLUMNAR W=2..6) x PROGRESSIVE KEY & CBC ===
+  -> Transp (1932 perms) x Progressive (3864000 configs): 0 hits; x CBC (278208 configs): 0 hits
+
+=== WAVE 12C: MATHEMATICAL, COORDINATE & BERLIN-CLOCK KEYSTREAMS (AZ/KA + ARBITRARY-26!) ===
+  -> Math/Coordinate/Date Streams (Arbitrary-26! bijection across all offsets): 0 hits
+
+=== WAVE 12D: W-DELIMITED GROUP-A (46) & GROUP-B (46) INDEPENDENT-KEY CHECK ===
+  -> W-Split Independent Group-A(P<=7) survivors: 0, Group-B(P<=7) survivors: 0
+

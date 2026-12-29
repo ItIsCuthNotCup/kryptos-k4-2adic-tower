@@ -1,0 +1,38 @@
+Loaded 130407 unique keyed alphabets, OpenMP threads=4
+
+=== WAVE 13A: EXACT SEMI-ARBITRARY 26! QUAGMIRE IV (130407 ALPHAS x 4e26 PARTNER ALPHAS, P=2..14) ===
+[M10 Control 13A] Semi-Arbitrary 26! Quagmire IV (random Ap x KA Ac, P=11): PASS (Q4A_ok=1 fv=1 IC=0.07796, Q4B_ok=1 fv=1)
+  P= 2: Q4-A(fixed Ac x 26! Ap) surv=      0 (IC>0.060=0, maxIC=0.00000) | Q4-B(fixed Ap x 26! Ac) surv=0
+  P= 3: Q4-A(fixed Ac x 26! Ap) surv=      0 (IC>0.060=0, maxIC=0.00000) | Q4-B(fixed Ap x 26! Ac) surv=0
+  P= 4: Q4-A(fixed Ac x 26! Ap) surv=      0 (IC>0.060=0, maxIC=0.00000) | Q4-B(fixed Ap x 26! Ac) surv=0
+  P= 5: Q4-A(fixed Ac x 26! Ap) surv=      0 (IC>0.060=0, maxIC=0.00000) | Q4-B(fixed Ap x 26! Ac) surv=0
+  P= 6: Q4-A(fixed Ac x 26! Ap) surv=      0 (IC>0.060=0, maxIC=0.00000) | Q4-B(fixed Ap x 26! Ac) surv=0
+  P= 7: Q4-A(fixed Ac x 26! Ap) surv=      0 (IC>0.060=0, maxIC=0.00000) | Q4-B(fixed Ap x 26! Ac) surv=0
+    [13A Q4-B P=8 survivor] Ap=MANATOID sign=1 fv=1
+    [13A Q4-B P=8 survivor] Ap=MANATOID sign=-1 fv=1
+  P= 8: Q4-A(fixed Ac x 26! Ap) surv=      0 (IC>0.060=0, maxIC=0.00000) | Q4-B(fixed Ap x 26! Ac) surv=2
+  P= 9: Q4-A(fixed Ac x 26! Ap) surv=      0 (IC>0.060=0, maxIC=0.00000) | Q4-B(fixed Ap x 26! Ac) surv=0
+  P=10: Q4-A(fixed Ac x 26! Ap) surv=      0 (IC>0.060=0, maxIC=0.00000) | Q4-B(fixed Ap x 26! Ac) surv=0
+  P=11: Q4-A(fixed Ac x 26! Ap) surv=      0 (IC>0.060=0, maxIC=0.00000) | Q4-B(fixed Ap x 26! Ac) surv=0
+  P=12: Q4-A(fixed Ac x 26! Ap) surv=      0 (IC>0.060=0, maxIC=0.00000) | Q4-B(fixed Ap x 26! Ac) surv=0
+  P=13: Q4-A(fixed Ac x 26! Ap) surv=  81890 (IC>0.060=0, maxIC=0.04983) | Q4-B(fixed Ap x 26! Ac) surv=31244
+  P=14: Q4-A(fixed Ac x 26! Ap) surv=      0 (IC>0.060=0, maxIC=0.00000) | Q4-B(fixed Ap x 26! Ac) surv=0
+  -> Wave 13A Summary: 3390582 Q4-A + 3390582 Q4-B exact 26! checks (>5.2e31 effective Q4 keys): Q4-A high-IC(>0.060) hits=0 (maxIC=0.04983 IMMENSELY P=13 m=0 fv=1)
+
+=== WAVE 13B: KRYPTOS 4x31 SCULPTURE COPPER-PANEL TRANSPOSITIONS x POLY/26!/AUTOKEY ===
+[M10 Control 13B] 4x31 Copper-Panel Transp -> KA-Vig P=7: PASS
+  -> Wave 13B Summary: 390 unique 4x31 Sculpture Panel + 10x10 Fleissner Grille perms x (AZ/KA Vig/Beau/VarBeau P=1..14 + Exact 26! Q1 P=2..9, both orders): poly_hits=0, exact26!_hits=0
+
+=== WAVE 13C: CHAOCIPHER (BYRNE 1918), AUTHENTIC PORTAX & 2x13 26-LETTER FRACTIONATED BIFID ===
+[M10 Control 13C-1] Authentic Chaocipher (KRYPTOS / PALIMPSEST): PASS (24/24)
+  -> Chaocipher (272896 authentic wheel configs): best=5/24, hits(>=16)=0
+[M10 Control 13C-2] Authentic Portax (KA, P=7, parity=0): PASS
+  -> Authentic Portax (AZ/KA P=1..20 + 52 domain alphas P=1..14, both parities): hits=0
+[M10 Control 13C-3] 2x13 26-Letter Rectangular Bifid (KA, P=7): PASS (24/24)
+  -> 2x13 & 13x2 26-Letter Rectangular Bifid (35209890 configs across 130407 alphas, P=3..17): best=8/24, hits(>=16)=0
+  -> Variable-Length Expansion Gate (Fractionated Morse / Pollux / Morbit / Straddling Checkerboard): ALGEBRAICALLY EXCLUDED under 1:1 97-char crib alignment (positions 21..33 & 63..73 preserve exact 1:1 letter count)
+
+=== WAVE 13D: DOUBLE AUTOKEY (L1,L2=1..12) & 3-STAGE POLY(KW1) -> TRANSP -> POLY(KW2) ===
+[M10 Control 13D-1] Double Autokey PTAK(KA,L=5,d=4) -> CTAK(AZ,L=3,d=11): PASS (hits=1)
+  -> Double Autokey (CTAK->CTAK & PTAK->CTAK, L1,L2=1..12, AZ/KA, all 3 modes, ALL d1,d2=0..25 = 7,012,512 configs): hits=0
+  -> 3-Stage MITM Arbitrary-Poly(P=1..14, AZ/KA) -> Columnar(W=2..6, 872 perms) -> Domain-Poly(35 KWs x 6 modes = 210 layers): 15382080 exact checks (>10^22 effective 3-stage keys): hits=0

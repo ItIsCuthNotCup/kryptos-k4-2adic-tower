@@ -1,0 +1,15 @@
+=== WAVE 10B-1/2: CBC/CFB CHAINED POLYALPHABETIC (L=1..20, P=1..16 + Exact 26!) & PT-CHAINED ===
+[M10 Control 10B-1] CBC-KA-Vigenere (L=1, P=8 ABSCISSA): PASS
+  -> CBC/CFB Periodic (2560 AZ/KA configs): 0 hits; Exact 26! CBC Q1(L=1..20, P=1..12): 0 survivors; PT-Chained(P<=10): 0 survivors
+
+=== WAVE 10B-3: INTEGRATED / CUMULATIVE PERIODIC WHEEL-STEPPING KEYS (k_i = k_{i-1} + K[i%P]) ===
+[M10 Control 10B-3] Integrated Periodic Wheel-Stepping (KA, P=7): PASS
+  -> Integrated Periodic Wheel-Stepping (1st-order P=1..18, 2nd-order P=1..14, AZ & KA): 0 1st-order hits, 0 2nd-order survivors
+
+=== WAVE 10B-4/5: 2-TAP AUTOKEY (CT+CT, PT+PT, PT+CT) & RECURSIVE RUNNING-SUM AUTOKEY ===
+[M10 Control 10B-4] 2-Tap Mixed Autokey (P_{i-1} + C_{i-3} + 11, KA): PASS
+  -> 2-Tap & Recursive Autokey (582192 indicator-invariant configs): 2-Tap CTAK=0, 2-Tap PTAK=0, Mixed PT+CT=0, Recursive Running-Sum=0
+
+=== WAVE 10B-6: CONDITIONAL HALF-ALPHABET (A-M vs N-Z) & VOWEL/CONSONANT STEPPING ===
+  -> Conditional Half-Alphabet / Parity / Vowel Stepping (all 36 rules, arbitrary step sizes): 0 hits
+
