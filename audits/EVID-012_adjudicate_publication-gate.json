@@ -1,0 +1,16 @@
+{
+  "publication_gate": "ELIGIBLE_WITH_MANDATORY_CAVEATS",
+  "eligible": true,
+  "case_id": "KRYPTOS_K4_2ADIC_TOWER_2026_12",
+  "effective_novelty_classification": "NOVELTY_UNVERIFIED",
+  "independent_root_count": 2,
+  "ach_valid": true,
+  "ach_leading_hypothesis": "H1",
+  "ach_unique_root_sources": 2,
+  "prohibited_phrases_found": [],
+  "violation_count": 0,
+  "violations": [],
+  "warnings": [
+    "independent_external_verification=false; automated scripts are not external peer review."
+  ]
+}

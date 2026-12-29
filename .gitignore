@@ -1,0 +1,19 @@
+# Compiled binaries & build artifacts
+k4_2adic_certify_v2
+k4_open_p22_and_m10
+*.o
+*.out
+*.exe
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+
+# Decompressed temporary wordlist (only kw_alphabets.txt.gz is tracked)
+evidence/kw_alphabets.txt
+kw_alphabets.txt
+
+# OS / editor artifacts
+.DS_Store
+*.swp
+*.tmp

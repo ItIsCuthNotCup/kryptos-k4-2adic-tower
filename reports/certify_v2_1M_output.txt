@@ -1,0 +1,58 @@
+============================================================================
+KRYPTOS K4 2-ADIC TOWER v2: M16-REMEDIATED 1,000,000-SHUFFLE CERTIFICATION
+============================================================================
+Invariance self-check (0/1-based x A=0/A=1): PASS (delta < 1e-12 on all stats)
+
+OBSERVED K4 (EXACT 7-PAIR + 2-TRIPLE ANALYTICAL MOMENTS):
+  m= 2 (b= 7): indep=11/11, E_exact=6.000000, sd_exact=1.457738, z_exact=3.429972
+  m= 4 (b= 7): indep= 9/11, E_exact=3.125000, sd_exact=1.411449, z_exact=4.162390
+  m= 8 (b= 7): indep= 8/11, E_exact=1.593750, sd_exact=1.135154, z_exact=5.643508
+  m=16 (b= 7): indep= 6/11, E_exact=0.804688, sd_exact=0.851795, z_exact=6.099249
+  m=32 (b= 7): indep= 4/11, E_exact=0.404297, sd_exact=0.619801, z_exact=5.801383
+  m=64 (b= 7): indep= 3/11, E_exact=0.202637, sd_exact=0.444472, z_exact=6.293676
+  m=32 (b=23, alternate mod-32 lift of b=7 mod 16): indep=4/11, z_exact=5.801383
+  Pre-specified scalar 2-adic tower (m in {2,4,8,16}, b=7):
+    sum_hits_16   = 34 / 44
+    sum_z_exact16 = 19.335119
+  Mod-13 / Mod-26 negative control (b=7): m=13 -> 0/11, m=26 -> 0/11
+  KRYPTOS KA alphabet control (m=2,4,8,16, b=7): 6, 3, 2, 1
+
+BLIND 73-CHAR EXCESS CORRELATIONS (STRICTLY INDEX-INVARIANT):
+  m= 4 (b=3): r=0.943229, t=4.016116
+  m= 8 (b=7): r=0.790674, t=3.163392 | fine_cos=0.768051 (2^4 dot sign-flip p=0.187500)
+  m=16 (b=7): r=0.558557, t=2.519611 | fine_cos=0.447821 (2^8 dot sign-flip p=0.027344)
+  m=32 (b=7): r=0.413315, t=2.486110 | fine_cos=0.064939 (2^16 dot sign-flip p=0.363281)
+
+============================================================================
+A. PRE-SPECIFIED SCALAR 2-ADIC TOWER (1,000,000 SHUFFLES, PHIPSON-SMYTH p)
+============================================================================
+  1. AZ only (16 slopes):  sum_hits>=34                      = 9/1000000 (p_PS=0.0000100)
+  2. AZ+KA  (32 slopes):   sum_hits>=34                      = 14/1000000 (p_PS=0.0000150)
+  3. AZ only (16 slopes):  sum_z_exact>=19.335               = 6/1000000 (p_PS=0.0000070)
+  4. AZ+KA  (32 slopes):   sum_z_exact>=19.335               = 11/1000000 (p_PS=0.0000120)
+  5. AZ only:  sum_z_exact>=19.335 AND blind r16>=0.5586     = 0/1000000 (p_PS=0.0000010)
+  6. AZ+KA:    sum_z_exact>=19.335 AND blind(r8 OR r16)      = 0/1000000 (p_PS=0.0000010)
+
+============================================================================
+B. SINGLE-MODULUS LOOK-ELSEWHERE (EXACT z & SCALE-INVARIANT BLIND t-STAT)
+============================================================================
+  1. m=2..16 (135 AZ):           max_z>=6.099                = 851/1000000 (p_PS=0.0008520)
+     m=2..16 (135 AZ) + t_blind: max_z>=6.099 & t>=t16       = 12/1000000 (p_PS=0.0000130)
+  2. m=2..16 (270 AZ+KA):        max_z>=6.099                = 1719/1000000 (p_PS=0.0017200)
+     m=2..16 (270 AZ+KA) + t:    max_z>=6.099 & t>=t16       = 18/1000000 (p_PS=0.0000190)
+  3. m=2..80 (3,239 AZ, hi>=6):  max_z>=6.099                = 288/100000 (p_PS=0.0028900)
+     m=2..80 (3,239 AZ, hi>=6)+t:max_z>=6.099 & t>=t16       = 4/100000 (p_PS=0.0000500)
+  4. m=2..80 (3,239 AZ, hi>=4):  max_z>=6.099                = 12004/100000 (p_PS=0.1200488)
+     m=2..80 (3,239 AZ, hi>=4)+t:max_z>=6.099 & t>=t16       = 151/100000 (p_PS=0.0015200)
+  5. m=2..80 (3,239 AZ, ANY hi): max_z>=6.099                = 51086/100000 (p_PS=0.5108649)
+     m=2..80 (3,239 AZ, ANY hi)+t:max_z>=6.099 & t>=t16      = 536/100000 (p_PS=0.0053699)
+
+============================================================================
+C. FROZEN-CRIB 73-CHAR BLIND HOLDOUT (1,000,000 NON-CRIB-ONLY SHUFFLES)
+============================================================================
+  1. P(blind r4  >= 0.9432)      = 32523/1000000 (p_PS=0.0325240)
+  2. P(blind r8  >= 0.7907)      = 12555/1000000 (p_PS=0.0125560)
+  3. P(blind r16 >= 0.5586)      = 17313/1000000 (p_PS=0.0173140)
+  4. P(blind r8 OR r16)          = 27650/1000000 (p_PS=0.0276510)
+  5. P(blind r8 AND r16)         = 2218/1000000 (p_PS=0.0022190)
+  6. P(fine16_cos >= 0.447821)   = 114150/1000000 (p_PS=0.1141509) [strictly index-invariant]

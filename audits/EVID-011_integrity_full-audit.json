@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "passed": true,
+  "case_id": "KRYPTOS_K4_2ADIC_TOWER_2026_12",
+  "independent_root_count": 2,
+  "claim_count": 5,
+  "declared_novelty_classification": "NOVELTY_UNVERIFIED",
+  "effective_novelty_classification": "NOVELTY_UNVERIFIED",
+  "has_material_research_gaps": true,
+  "unresolved_or_narrowed_objections": 7,
+  "violation_count": 0,
+  "violations": [],
+  "warnings": [
+    "independent_external_verification=false; automated scripts are not external peer review."
+  ]
+}

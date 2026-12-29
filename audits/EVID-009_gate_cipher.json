@@ -1,0 +1,26 @@
+{
+  "gate_mode": "cipher",
+  "verdict": "PROCEED_TO_CALIBRATED_SOLVER",
+  "rationale": "Length N=97 exceeds unicity U=11.57 (margin=8.38x); proceed to calibrated solver with matched positive & null controls.",
+  "cipher_model": "polyalphabetic",
+  "metrics": {
+    "length_N": 97,
+    "unique_symbols_V": 26,
+    "friedman_ic": 0.03608,
+    "unigram_entropy_bits": 4.5548,
+    "uniformity_chi2": 19.06,
+    "key_entropy_bits": 37.60,
+    "shannon_unicity_distance": 11.57,
+    "unicity_margin_ratio": 8.384
+  },
+  "multi_solution_enumeration": {
+    "ran": false,
+    "wordlist": "",
+    "one_word_bijective_count": 0,
+    "one_word_homophonic_count": 0,
+    "two_word_bijective_count_capped": 0,
+    "two_word_homophonic_count_capped": 0,
+    "sample_bijective_solutions": [],
+    "sample_homophonic_solutions": []
+  }
+}

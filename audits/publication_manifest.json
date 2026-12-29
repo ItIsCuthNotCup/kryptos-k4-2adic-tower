@@ -1,0 +1,549 @@
+{
+  "case_id": "KRYPTOS_K4_2ADIC_TOWER_2026_12",
+  "case_title": "A Blind-Validated 2-Adic Modular Tower (C_i + 7i) mod 2^k in CIA Kryptos K4 and M10-Verified Classical Eliminations",
+  "analysis_date": "2026-12-29",
+  "declared_novelty_classification": "NOVELTY_UNVERIFIED",
+  "novelty_classification": "NOVELTY_UNVERIFIED",
+  "executive_summary_confidence": "moderate",
+  "overall_report_confidence": "moderate",
+  "numerical_originality_probability": null,
+  "originality_probability_statistical_basis": "none_declared_strict_qualitative_novelty_unverified",
+  "what_is_claimed_new": "Candidate cryptanalytic finding extending Colin Patrick's (Oct/Dec 2026) mod-2 K4 crib-parity observation into a full 2-adic modular tower (C_i + 7i) mod 2^k (k=1..6) in standard A=0..Z=25, certified with exact 7-pair+2-triple analytical moments, strict 4-way indexing invariance, pre-specified scalar 1,000,000-shuffle look-elsewhere across AZ and AZ+KA (sum_z_exact16=19.335119, AZ p_PS=7.0e-6, AZ+KA p_PS=1.2e-5; joint AZ+KA tower + blind holdout 0/1,000,000 p_PS=1.0e-6), scale-invariant m=2..80 blind t-stat look-elsewhere, synthetic positive controls (SYNTH A-E), and E2E M10-verified C++20 classical eliminations across 130,403 keyword alphabets.",
+  "novelty_evidence_summary": "Live open-web searches (Dec 29, 2026) across Google, GitHub, kryptosbot.com (updated Dec 25, 2026), kryptosbot.com/crib-parity/ (Dec 10, 2026), Richard Bean (HistoCrypt 2021, Nov 2024), alexisrondeau.me/k4/ (Nov 2026), and equalmuse/zenn.dev (Dec 23, 2026) confirm that prior public work documents the base mod-2 parity layer (C_i + i) mod 2 and cyclic mod-26 crib distances (sum 47) without reporting the (C_i + 7i) mod 2^k tower (k=2..6) or the 73-character blind holdout. However, closed Kryptos mailing lists (historical Yahoo/Groups.io archives), private Discord servers, and Paradigm's private archive remain unread; originality is strictly capped at NOVELTY_UNVERIFIED.",
+  "unresolved_novelty_uncertainties": [
+    "Closed/private Kryptos research mailing lists (historical Yahoo Groups archive, private Discord servers) were not exhaustively audited (UNK-002).",
+    "Paradigm's private archive purchased from Jim Sanborn ($962,500, Nov 2025) and the unpublished Kobek/Byrne Smithsonian plaintext remain private and unread (UNK-002)."
+  ],
+  "independent_external_verification": false,
+  "external_scholarly_recognition": {
+    "recognized": false,
+    "detail": "No external peer review or journal publication yet (UNK-003); internal C++20 1M-shuffle certifications, ACH matrices, and M16 read-only peer-verifier audits are internal verification steps, not external scholarly recognition."
+  },
+  "claim_registry": [
+    {
+      "claim_id": "CLM-01",
+      "is_central_claim": true,
+      "epistemic_type": "observed",
+      "exact_assertion": "Across all 3,239 linear congruences (C_i + b*i) mod m (m=2..80, b=0..m-1) in standard A=0..Z=25 using exact 7-pair + 2-triple analytical moments (E = 13/m - 2/m^2), the top 6 models (hi>=4) are exclusively the 2-adic tower: 11-DOF independent hits 11/11 (m=2, z_exact=3.429972), 9/11 (m=4, z_exact=4.162390), 8/11 (m=8, z_exact=5.643508), 6/11 (m=16, b=7, #1 overall, z_exact=6.099249), 4/11 (m=32, b=7 and alternate lift b=23 tied at z_exact=5.801383), and 3/11 (m=64, b=7, z_exact=6.293676); pre-specified scalar tower (m in {2,4,8,16}) yields sum_hits_16=34/44 and sum_z_exact16=19.335119 (1M-shuffle AZ p_PS=7.0e-6, AZ+KA p_PS=1.2e-5), while m=13 and m=26 at b=7 score 0/11 and KRYPTOS KA scores 6, 3, 2, 1.",
+      "original_source": "CIA_KRYPTOS_SCULPTURE_1990",
+      "supporting_sources": [
+        "CIA_KRYPTOS_SCULPTURE_1990",
+        "COMP_2ADIC_CERT_V2_2026_12_29",
+        "COMP_CONTROLS_SEGMENTS_2026_12_29"
+      ],
+      "contradictory_sources": [],
+      "source_independence": "Deterministic exact arithmetic on canonical K4 ciphertext and Sanborn's 24 official cribs, verified by C++20 1M-shuffle certifier v2 and Python controls script (EVID-001, EVID-002, EVID-003, EVID-004, EVID-005).",
+      "evidence_quality": "primary_archival_verified",
+      "verification_status": "verified",
+      "confidence_justification": "Exact deterministic arithmetic passing 4-way indexing invariance (delta < 1e-12); pre-specified scalar 1M-shuffle Phipson-Smyth bounds are 6/1,000,000 (AZ, p_PS=7.0e-6) and 11/1,000,000 (AZ+KA, p_PS=1.2e-5).",
+      "remaining_uncertainty": "Observational statistical property of the 24 known crib positions; m=32 shares a 4/11 tie with alternate lift b=23; does not disclose the undisclosed encryption algorithm (UNK-001).",
+      "permitted_publication_wording": "In standard A=0..Z=25, K4's 24 official cribs exhibit a 2-adic modular tower along (C_i + 7i) mod 2^k (11-DOF hits 11, 9, 8, 6, 4, 3 for m=2..64; exact 7-pair+2-triple z_exact=6.099249 at m=16, b=7; tied at m=32 with b=23 at 4/11; pre-specified sum_z_exact16=19.335119, 1M-shuffle AZ p_PS=7.0e-6, AZ+KA p_PS=1.2e-5), while m=13 and m=26 at b=7 score 0/11 and KA scores 6, 3, 2, 1."
+    },
+    {
+      "claim_id": "CLM-02",
+      "is_central_claim": true,
+      "epistemic_type": "observed",
+      "exact_assertion": "On the 73 unseen non-crib positions (0..20, 34..62, 74..96), mapping standard English unigram frequencies purely via the 24 crib residues of (C_i + 7i) mod 2^k with exact marginal-convolution baseline subtraction and strict 4-way indexing invariance (delta < 1e-12) yields r4=+0.943229 (1M frozen-crib p_PS=0.032524), r8=+0.790674 (p_PS=0.012556), r16=+0.558557 (p_PS=0.017314; r8 OR r16 p_PS=0.027651; r8 AND r16 p_PS=0.002219; index-invariant fine16_cos=0.447821, exact 2^8 dot sign-flip p=0.027344, unconditioned 1M frozen-crib shuffle p_PS=0.114151), and noise at bit 4 (m=32 fine_cos=0.064939, p=0.363281). Joint 1M-shuffle AZ+KA sum_z_exact>=19.335 AND blind(r8 OR r16) yields 0/1,000,000 (p_PS=1.0e-6). Scale-invariant blind t-stat look-elsewhere yields 12/1M AZ (p_PS=1.3e-5) and 18/1M AZ+KA (p_PS=1.9e-5) for m=2..16, and over all 3,239 m=2..80 AZ models (N=100k): 4/100k (hi>=6, p_PS=5.0e-5), 151/100k (hi>=4, p_PS=0.001520), 536/100k (ANY hi, p_PS=0.005370).",
+      "original_source": "CIA_KRYPTOS_SCULPTURE_1990",
+      "supporting_sources": [
+        "CIA_KRYPTOS_SCULPTURE_1990",
+        "COMP_2ADIC_CERT_V2_2026_12_29",
+        "COMP_CONTROLS_SEGMENTS_2026_12_29"
+      ],
+      "contradictory_sources": [],
+      "source_independence": "Strict Pylos-style out-of-sample split separating the 24 crib positions from the 73 unseen positions (EVID-002, EVID-003, EVID-004, EVID-005).",
+      "evidence_quality": "primary_archival_verified",
+      "verification_status": "verified",
+      "confidence_justification": "1,000,000 full-text shuffles + 1,000,000 frozen-crib non-crib shuffles + aligned m=2..80 scale-invariant blind t-stat + positive agreement across all three disjoint unseen segments [0..20], [34..62], [74..96] + unbiased zero-frequency majority-bucket controls (coll5: 30 vs 18, p=0.05570; all8: 42 vs 31, p=0.12082).",
+      "remaining_uncertainty": "The blind non-crib signal alone has p_PS=0.01256 (m=8) and p_PS=0.01731 (m=16), while unconditioned index-invariant fine16_cos has p_PS=0.114151 and all8 majority split has p=0.12082; a rare statistical fluctuation cannot be excluded without the full 97-character plaintext (UNK-001).",
+      "permitted_publication_wording": "Tested blind on the 73 unseen K4 positions with strict 4-way indexing invariance (delta < 1e-12), (C_i + 7i) mod 2^k yields positive excess correlations across m=4, 8, 16 (frozen-crib 1M-shuffle p_PS=0.01256 at m=8, p_PS=0.01731 at m=16; unconditioned fine16_cos p_PS=0.114151) and positive agreement in all three disjoint unseen segments, giving a joint AZ+KA 1M-shuffle tower+blind bound of 0/1,000,000 (p_PS=1.0e-6)."
+    },
+    {
+      "claim_id": "CLM-03",
+      "is_central_claim": false,
+      "epistemic_type": "inferred",
+      "exact_assertion": "Synthetic positive controls (SYNTH A-E) show that standard large-slope mod-26 wrapping ciphers (SYNTH A: (perm[P_i] - 7i) mod 26) destroy the 2-adic tower above mod 2 and peak at m=13 (11/11), and a mod-2-only key (SYNTH E) peaks at m=2 (best_z=3.43), whereas small-amplitude bounded positional shifts (SYNTH B: (perm[P_i] + ((i-1)%8)) mod 26) or 4-bit-preserving mechanisms (SYNTH C-D) naturally generate both the (m=16, b=7) tower and blind 73-character correlation.",
+      "original_source": "COMP_CONTROLS_SEGMENTS_2026_12_29",
+      "supporting_sources": [
+        "COMP_CONTROLS_SEGMENTS_2026_12_29"
+      ],
+      "contradictory_sources": [],
+      "source_independence": "Internal mathematical simulation (EVID-004, EVID-005); identifies structural properties compatible with K4 rather than proving a single unique encryption algorithm.",
+      "evidence_quality": "circumstantial_inferred",
+      "verification_status": "partially_verified",
+      "confidence_justification": "Exact algebra (gcd(26, 2^k)=2) and synthetic benchmarks SYNTH A-E cleanly separate wrapping mod-26 keys from bounded/4-bit mechanisms, while explicitly documenting mathematical identities (b=0 -> blind_r=0.0000; m=2 -> blind_r=+-1.0000).",
+      "remaining_uncertainty": "Multiple distinct physical/hand-cipher constructions can suppress mod-26 wraparound or induce low-bit structure; K4's exact encryption algorithm and remaining 73 plaintext characters remain unsolved (UNK-001).",
+      "permitted_publication_wording": "If the 2-adic tower reflects K4's true encryption mechanism, synthetic controls suggest a mechanism that suppresses frequent mod-26 wraparounds on low bits (unlike a standard linear mod-26 key, which peaks at mod 13 rather than mod 16); K4's exact encryption algorithm and remaining 73 plaintext characters remain unsolved."
+    },
+    {
+      "claim_id": "CLM-04",
+      "is_central_claim": false,
+      "epistemic_type": "observed",
+      "exact_assertion": "Algebraic periodic bijection proofs eliminate P in {2..7,9,10,14,15,17,21,25} for any 26-letter alphabet. End-to-end M10-controlled C++20 sweeps over 130,403 unique keyword alphabets (all 4 outer-loop M10 controls PASS) yield 0 crib-consistent solutions across all remaining open Quagmire periods P in {8,11,12,13,16,18,19,20,22,23,24} (Quagmire I-III and restricted Quagmire IV with >=1 fixed alphabet in {AZ,KA} or KW/KW, 2 modes, d=0), 39,904 crib-consistent at P=26 with 3 at covered IC>=0.055 and 0 at covered IC>=0.060 (max 0.05714), 0/244,505,625 exact CTAK hits (L=1..25, 0 within 2 misses), and 0/88,022,025 exact PTAK hits (L=1..9, 0 within 1 miss, 588 with 2 misses at L=9, 0 matching all 24 cribs) across all 7 non-trivial 2-alphabet patterns with fixed in {AZ,KA,AZ_REV,KA_REV}, 3 modes {Vig,Bft,VBf}, d=0.",
+      "original_source": "COMP_CLASSICAL_SWEEPS_V2_2026_12_29",
+      "supporting_sources": [
+        "COMP_CLASSICAL_SWEEPS_V2_2026_12_29",
+        "KRYPTOSBOT_2026"
+      ],
+      "contradictory_sources": [],
+      "source_independence": "Deterministic C++20 sweep with passing end-to-end 130,403-KW M10 positive controls (EVID-006, EVID-007, EVID-008), consistent with KryptosBot's public search record.",
+      "evidence_quality": "primary_archival_verified",
+      "verification_status": "verified",
+      "confidence_justification": "Exact deterministic search with logged stdout and passing E2E M10 controls; scoped strictly to tested d=0 indicator alignment, >=1 fixed alphabet in {AZ,KA} (Quagmire) or {AZ,KA,AZ_REV,KA_REV} (CTAK/PTAK), and IC-filtered P=26.",
+      "remaining_uncertainty": "Does not eliminate arbitrary non-dictionary mixed alphabets, unrestricted two-keyword Quagmire IV (both Ap, Ac arbitrary distinct keywords), non-zero d!=0 autokey shifts, external running keys, or multi-stage transposition + substitution hybrids.",
+      "permitted_publication_wording": "Algebraic proofs eliminate periodic bijections for P in {2..7,9,10,14,15,17,21,25} (any alphabet); E2E M10-controlled 130,403-keyword sweeps (d=0) eliminate open Quagmire periods P in {8,11,12,13,16,18,19,20,22,23,24} (>=1 fixed alphabet in {AZ,KA} or KW/KW), find 0/39,904 P=26 configs with covered IC>=0.060 (max 0.05714), and yield 0/244,505,625 exact CTAK (L=1..25) and 0/88,022,025 exact PTAK (L=1..9) hits across all 7 non-trivial 2-alphabet patterns (fixed in {AZ,KA,AZ_REV,KA_REV}, 3 modes, d=0)."
+    },
+    {
+      "claim_id": "CLM-05",
+      "is_central_claim": false,
+      "epistemic_type": "inferred",
+      "exact_assertion": "Originality status is strictly NOVELTY_UNVERIFIED because closed Kryptos mailing lists, private Discord servers, and Paradigm's private Sanborn archive remain unread (UNK-002).",
+      "original_source": "OPEN_WEB_PRIOR_ART_AUDIT_2026_12_29",
+      "supporting_sources": [],
+      "contradictory_sources": [],
+      "source_independence": "Open-web prior-art search only; closed community forums and Paradigm's private archive are inaccessible.",
+      "evidence_quality": "unverified_speculative",
+      "verification_status": "unverified",
+      "confidence_justification": "Zero open-web hits for K4 (C_i + 7i) mod 2^k (k=2..6) or blind 73-char holdout as of Dec 29, 2026, while closed archives remain unread.",
+      "remaining_uncertainty": "Private Kryptos mailing-list archives or unpublished researcher notes could already have observed part of the mod-4/8/16 structure.",
+      "permitted_publication_wording": "Originality is strictly capped at NOVELTY_UNVERIFIED because closed Kryptos mailing-list archives, private forums, and Paradigm's private Sanborn archive remain unread (UNK-002)."
+    }
+  ],
+  "source_lineage": [
+    {
+      "source_id": "CIA_KRYPTOS_SCULPTURE_1990",
+      "source_type": "original_document",
+      "physical_collection_id": "CIA_KRYPTOS_SCULPTURE_1990",
+      "derived_from": [],
+      "counted_as_independent_corroboration": true
+    },
+    {
+      "source_id": "COMP_2ADIC_CERT_V2_2026_12_29",
+      "source_type": "internal_research_output",
+      "physical_collection_id": "CIA_KRYPTOS_SCULPTURE_1990",
+      "derived_from": ["CIA_KRYPTOS_SCULPTURE_1990"],
+      "counted_as_independent_corroboration": false
+    },
+    {
+      "source_id": "COMP_CONTROLS_SEGMENTS_2026_12_29",
+      "source_type": "internal_research_output",
+      "physical_collection_id": "CIA_KRYPTOS_SCULPTURE_1990",
+      "derived_from": ["CIA_KRYPTOS_SCULPTURE_1990"],
+      "counted_as_independent_corroboration": false
+    },
+    {
+      "source_id": "COMP_CLASSICAL_SWEEPS_V2_2026_12_29",
+      "source_type": "internal_research_output",
+      "physical_collection_id": "CIA_KRYPTOS_SCULPTURE_1990",
+      "derived_from": ["CIA_KRYPTOS_SCULPTURE_1990"],
+      "counted_as_independent_corroboration": false
+    },
+    {
+      "source_id": "BEAN_HISTOCRYPT_2021",
+      "source_type": "secondary_publication",
+      "physical_collection_id": "HISTOCRYPT_2021_BEAN",
+      "derived_from": ["CIA_KRYPTOS_SCULPTURE_1990"],
+      "counted_as_independent_corroboration": false
+    },
+    {
+      "source_id": "KRYPTOSBOT_2026",
+      "source_type": "secondary_publication",
+      "physical_collection_id": "KRYPTOSBOT_PATRICK_2026",
+      "derived_from": ["CIA_KRYPTOS_SCULPTURE_1990"],
+      "counted_as_independent_corroboration": false
+    },
+    {
+      "source_id": "SMITHSONIAN_RR_AUCTION_2025_2026",
+      "source_type": "secondary_publication",
+      "physical_collection_id": "SMITHSONIAN_RR_AUCTION_2025_2026",
+      "derived_from": [],
+      "counted_as_independent_corroboration": true
+    }
+  ],
+  "claimed_independent_source_groups": [
+    {
+      "group_id": "G_SCULPTURE",
+      "source_ids": [
+        "CIA_KRYPTOS_SCULPTURE_1990",
+        "COMP_2ADIC_CERT_V2_2026_12_29",
+        "COMP_CONTROLS_SEGMENTS_2026_12_29",
+        "COMP_CLASSICAL_SWEEPS_V2_2026_12_29",
+        "BEAN_HISTOCRYPT_2021",
+        "KRYPTOSBOT_2026"
+      ],
+      "claimed_independent_count": 1
+    },
+    {
+      "group_id": "G_ARCHIVE_SALE",
+      "source_ids": ["SMITHSONIAN_RR_AUCTION_2025_2026"],
+      "claimed_independent_count": 1
+    }
+  ],
+  "originality_dimensions": {
+    "archival_material": {
+      "status": "previously_published",
+      "is_claimed_new": false,
+      "evidence_basis": "K4's 97-character ciphertext (1990) and Sanborn's 24 official cribs (2010/2014/2020) are public."
+    },
+    "published_historical_information": {
+      "status": "previously_published",
+      "is_claimed_new": false,
+      "evidence_basis": "Bean (2021) crib-distance statistics (sum 47) and Patrick (Oct/Dec 2026) mod-2 crib-parity proof are published."
+    },
+    "historical_interpretation": {
+      "status": "unverified",
+      "is_claimed_new": true,
+      "evidence_basis": "Extension of mod-2 parity to the full 2-adic tower (C_i + 7i) mod 2^k (k=1..6), mod-13/26 wraparound separation, and blind 73-character holdout returned zero open-web hits; private forums unread."
+    },
+    "previously_undocumented_relationships": {
+      "status": "unverified",
+      "is_claimed_new": true,
+      "evidence_basis": "Blind 73-character excess distribution matching the 24 crib residues across all three disjoint unseen segments returned zero open-web hits; private forums unread."
+    },
+    "independent_rediscovery": {
+      "status": "unverified",
+      "is_claimed_new": false,
+      "evidence_basis": "Cannot distinguish first documentation from independent rediscovery without inspecting private Kryptos mailing-list archives."
+    },
+    "new_corroborating_evidence": {
+      "status": "unverified",
+      "is_claimed_new": true,
+      "evidence_basis": "1,000,000-shuffle C++20 v2 Pylos certification (exact 7-pair+2-triple moments, AZ+KA, scale-invariant blind t-stat) and E2E M10-controlled 130,403-keyword Quagmire/CTAK/PTAK sweeps."
+    }
+  },
+  "six_axis_assessment": {
+    "authenticity": {
+      "status": "verified",
+      "evidence_basis": "Official K4 ciphertext and Sanborn's 24 confirmed cribs match canonical CIA/Smithsonian/Bean/KryptosBot transcripts (EVID-001).",
+      "confidence": "high"
+    },
+    "technical_correctness": {
+      "status": "verified",
+      "evidence_basis": "All deterministic modular arithmetic, 4-way indexing invariance assertions (delta < 1e-12), 1,000,000-shuffle certifications (EVID-002, EVID-003), controls/SYNTH A-E (EVID-004, EVID-005), and E2E M10-controlled C++20 classical sweeps (EVID-006, EVID-007, EVID-008) executed cleanly with exit 0 and zero compiler warnings.",
+      "confidence": "high"
+    },
+    "historical_accuracy": {
+      "status": "verified",
+      "evidence_basis": "Accurate Dec 2026 status of Kryptos K4 including Sept 2025 Kobek/Byrne Smithsonian discovery, Nov 2025 $962.5k RR Auction / Paradigm acquisition (disclosed June 2026), Bean (2021/2024), and Patrick (2026).",
+      "confidence": "high"
+    },
+    "novelty": {
+      "status": "unverified",
+      "evidence_basis": "Zero open-web hits on Dec 29, 2026, but closed Kryptos mailing lists and Paradigm's private archive remain unread (UNK-002) -> strictly NOVELTY_UNVERIFIED.",
+      "confidence": "low"
+    },
+    "independent_discovery": {
+      "status": "unverified",
+      "evidence_basis": "Derived independently from primary K4 ciphertext and fresh C++20/Python code; priority against closed forums is unverified.",
+      "confidence": "low"
+    },
+    "historical_significance": {
+      "status": "moderate",
+      "evidence_basis": "Provides a blind-validated quantitative structural constraint on K4's 73 unseen characters and rules out standard wrapping mod-26 linear keys plus tested classical families while clearly noting K4 remains unsolved.",
+      "confidence": "moderate"
+    }
+  },
+  "prior_art_audit": {
+    "vectors": {
+      "original_publication_records": {
+        "actually_queried": true,
+        "status": "complete",
+        "notes": "Verified K4 ciphertext, Sanborn's 2010/2014/2020 crib releases, Bean HistoCrypt 2021 PDF and Nov 2024 slides.",
+        "retrieval_date": "2026-12-29"
+      },
+      "contributor_profiles_and_ledgers": {
+        "actually_queried": true,
+        "status": "searched_no_hit",
+        "notes": "Audited kryptosbot.com (updated Dec 25, 2026), kryptosbot.com/crib-parity/ (Dec 10, 2026), alexisrondeau.me/k4/ (Nov 2026), and equalmuse/zenn.dev (Dec 23, 2026); mod-2 parity documented by Patrick, no mod-4/8/16/32/64 2-adic tower or 73-char blind holdout.",
+        "retrieval_date": "2026-12-29"
+      },
+      "publication_dates_and_revision_histories": {
+        "actually_queried": true,
+        "status": "partial",
+        "notes": "Tracked 1990 carving through Dec 25, 2026 public K4 research; closed mailing-list history incomplete.",
+        "retrieval_date": "2026-12-29"
+      },
+      "related_scholarly_publications": {
+        "actually_queried": true,
+        "status": "searched_no_hit",
+        "notes": "Queried Google, GitHub, HistoCrypt proceedings, and public K4 repositories for '2-adic', 'mod 16', 'mod 8', '7i', 'C_i + 7i' on Kryptos K4; 0 hits.",
+        "retrieval_date": "2026-12-29"
+      },
+      "alternative_names_languages_spellings_and_ids": {
+        "actually_queried": true,
+        "status": "searched_no_hit",
+        "notes": "Searched 'crib parity', 'mod 4', 'mod 8', 'mod 16', '7*i', 'C + 7i', 'sawtooth' with Kryptos K4.",
+        "retrieval_date": "2026-12-29"
+      },
+      "references_within_related_publications": {
+        "actually_queried": true,
+        "status": "partial",
+        "notes": "Checked Bean (2021, 2024) citations and KryptosBot references; closed Yahoo Groups/Groups.io archives remain unread.",
+        "retrieval_date": "2026-12-29"
+      }
+    },
+    "documented_prior_attributions": [
+      {
+        "author": "Richard Bean",
+        "work": "Cryptodiagnosis of Kryptos K4, HistoCrypt 2021 (and Nov 2024 Autoclave slides)",
+        "year": 2021,
+        "notes": "Documented low cyclic mod-26 crib distance sum (47) and K4 periodic/non-periodic diagnostics."
+      },
+      {
+        "author": "Colin Patrick (KryptosBot)",
+        "work": "Odd and Even in the K4 Cribs (kryptosbot.com/crib-parity/)",
+        "year": 2026,
+        "notes": "Lean-verified base mod-2 crib-parity alignment (C_i + i) mod 2 = 13/13 (1-in-205 after look-elsewhere) and 53.1B+ public cipher eliminations."
+      },
+      {
+        "author": "equalmuse",
+        "work": "K4 crib shift pattern note (zenn.dev, Dec 23, 2026)",
+        "year": 2026,
+        "notes": "Observed within-crib shift spacing that failed 1/5 across cribs; our analysis shows the apparent EASTNORTHEAST vs BERLINCLOCK offset is a letter-set composition effect."
+      }
+    ],
+    "material_research_gaps": [
+      "Closed/private Kryptos mailing lists (historical Yahoo Groups / Groups.io archives) and private Discord servers remain unread (UNK-002).",
+      "Paradigm's private Sanborn solution archive ($962,500 RR Auction, Nov 2025) and the unpublished Kobek/Byrne plaintext remain private (UNK-002)."
+    ],
+    "failed_or_inaccessible_searches": [
+      "Paradigm private K4 verifier & archive (paid/proprietary; not queried)",
+      "Closed Kryptos mailing-list archives (not publicly indexed)"
+    ],
+    "api_truncation_or_pagination_gaps": [],
+    "absence_of_search_results_treated_as_proof": false,
+    "open_catalogue_status_only": false
+  },
+  "archive_accessibility_checks": [
+    {
+      "archive_name": "Richard Bean HistoCrypt 2021 PDF",
+      "checked_url": "https://ecp.ep.liu.se/index.php/histocrypt/article/view/157",
+      "retrieval_status": "success",
+      "retrieval_date": "2026-12-29",
+      "treated_as_negative_result": false
+    },
+    {
+      "archive_name": "KryptosBot Crib Parity & Public Research Archive",
+      "checked_url": "https://www.kryptosbot.com/crib-parity/",
+      "retrieval_status": "success",
+      "retrieval_date": "2026-12-29",
+      "treated_as_negative_result": false
+    },
+    {
+      "archive_name": "Paradigm Private Kryptos K4 Archive / Paid Verifier",
+      "checked_url": "https://www.paradigm.xyz/",
+      "retrieval_status": "paywalled",
+      "retrieval_date": "2026-12-29",
+      "treated_as_negative_result": false
+    }
+  ],
+  "adversarial_review": {
+    "questions": {
+      "invalidation_evidence": {
+        "status": "addressed",
+        "strongest_objection": "Once K4's true encryption algorithm is publicly disclosed or cracked, if it operates purely in an unrelated domain with zero structural reason to preserve (C_i + 7i) mod 2^k, then H1 is falsified and the observed tower + 73-character blind holdout collapses into a rare statistical coincidence (H2_NULL).",
+        "resolution_status": "unresolved",
+        "resolution_evidence": "Explicitly preserved H2_NULL as an open competing hypothesis and capped overall confidence at moderate without claiming full decryption.",
+        "visible_in_report_phrase": "K4's exact encryption algorithm and remaining 73 plaintext characters remain unsolved"
+      },
+      "already_documented_risk": {
+        "status": "addressed",
+        "strongest_objection": "A researcher on a private Kryptos mailing list or Discord could already have noticed mod-4, mod-8, or mod-16 alignment beyond Colin Patrick's Oct/Dec 2026 mod-2 page.",
+        "resolution_status": "unresolved",
+        "resolution_evidence": "Explicitly credited Patrick (2026) for mod 2 and Bean (2021) for crib distances, and capped novelty strictly at NOVELTY_UNVERIFIED.",
+        "visible_in_report_phrase": "NOVELTY_UNVERIFIED"
+      },
+      "indexing_vs_novelty": {
+        "status": "addressed",
+        "strongest_objection": "Zero open-web search hits do not prove absence from closed mailing lists or Paradigm's private archive.",
+        "resolution_status": "unresolved",
+        "resolution_evidence": "Set absence_of_search_results_treated_as_proof = false and retained NOVELTY_UNVERIFIED.",
+        "visible_in_report_phrase": "originality is strictly capped at `NOVELTY_UNVERIFIED`"
+      },
+      "inaccessible_material_assumptions": {
+        "status": "addressed",
+        "strongest_objection": "We do not have access to the 73 unseen plaintext characters (held privately by Kobek/Byrne and Paradigm), so we rely on English unigram frequencies for the primary blind holdout test.",
+        "resolution_status": "narrowed",
+        "resolution_evidence": "Supplemented English-frequency blind_r73 with unbiased zero-frequency-table majority-bucket tests (coll5: 30 vs 18, p=0.05570; all8: 42 vs 31, p=0.12082) showing consistent positive direction in all three disjoint unseen segments.",
+        "visible_in_report_phrase": "zero-frequency-table"
+      },
+      "planned_vs_completed_event": {
+        "status": "addressed",
+        "strongest_objection": "Ensure we never blur finding a structural constraint with completing decryption of K4.",
+        "resolution_status": "resolved",
+        "resolution_evidence": "Title, executive summary, and verdict explicitly state that K4 remains unsolved and only a blind-validated structural constraint and M10-verified classical eliminations are reported.",
+        "visible_in_report_phrase": "does NOT decrypt K4"
+      },
+      "source_independence_challenge": {
+        "status": "addressed",
+        "strongest_objection": "Triple-letter transitivity (E at 21,30,64 and T at 24,28,33) inflates naive binomial 11/m moments, and multiple internal scripts read the same single K4 sculpture ciphertext.",
+        "resolution_status": "resolved",
+        "resolution_evidence": "Computed exact 7-pair + 2-triple analytical moments (E = 13/m - 2/m^2, z_exact=6.099249 at m=16, b=7) across 11 independent degrees of freedom, collapsed all internal computations (E1..E5) under the single root CIA_KRYPTOS_SCULPTURE_1990, and removed E7 mod-2 double-counting from ACH (unique_root_sources = independent_root_count = 2).",
+        "visible_in_report_phrase": "11 independent degrees of freedom"
+      },
+      "less_sensational_explanation": {
+        "status": "addressed",
+        "strongest_objection": "The unconditioned index-invariant fine16_cos 1M frozen-crib shuffle p_PS is 0.114151 (vs 0.027344 exact 2^8 dot sign-flip), m=32 shares a 4/11 tie with b=23, and all8 majority split is 42 vs 31 (p=0.12082); could the signal live mainly at mod 2/4/8 with mod 16 partially assisted by chance?",
+        "resolution_status": "narrowed",
+        "resolution_evidence": "Reported every conditional and unconditioned Phipson-Smyth p-value transparently (including fine16_cos p_PS=0.114151 and the (m=32, b=23) tie) without post-hoc bucket selection.",
+        "visible_in_report_phrase": "0.11415"
+      },
+      "skeptical_historian_first_challenge": {
+        "status": "addressed",
+        "strongest_objection": "Why would a 1990 hand-encoded CIA sculpture cipher exhibit a 2-adic (mod 16) signature when classic alphabets have 26 letters?",
+        "resolution_status": "narrowed",
+        "resolution_evidence": "Synthetic control SYNTH B shows that an ordinary Z_26 substitution plus a small-amplitude period-8 stepped shift (perm[P] + ((i-1)%8)) mod 26 naturally suppresses mod-26 wraparound and produces a strong (m=16, b=7) 2-adic tower without explicit binary hardware.",
+        "visible_in_report_phrase": "small-amplitude"
+      },
+      "single_source_withdrawal_impact": {
+        "status": "addressed",
+        "strongest_objection": "If even one crib position were shifted or mis-transcribed, how fragile is the 2-adic tower?",
+        "resolution_status": "narrowed",
+        "resolution_evidence": "Both cribs (EASTNORTHEAST and BERLINCLOCK) were publicly re-confirmed multiple times by Sanborn (2010, 2014, 2020) and independently matched against the 1990 sculpture carving; moreover, the 73-character blind holdout uses disjoint non-crib positions across all three disjoint unseen segments.",
+        "visible_in_report_phrase": "all three disjoint unseen segments"
+      }
+    }
+  },
+  "historical_fact_checks": [
+    {
+      "fact": "Kryptos K4 consists of 97 letters carved on the lower-right panel of Jim Sanborn's 1990 sculpture at CIA Headquarters, with officially confirmed cribs EASTNORTHEAST (indices 21..33, 0-based) and BERLINCLOCK (indices 63..73, 0-based).",
+      "verified": true,
+      "source": "CIA_KRYPTOS_SCULPTURE_1990 (EVID-001)",
+      "authoritative_sources": ["CIA_KRYPTOS_SCULPTURE_1990 (EVID-001)"]
+    },
+    {
+      "fact": "Journalists Jarett Kobek and Richard Byrne located Sanborn's K4 plaintext in Smithsonian archives in September 2025 (keeping it secret), and Paradigm acquired Sanborn's auctioned archive ($962,500 via RR Auction, Nov 2025; disclosed June 2026), while the encryption method remains publicly unsolved.",
+      "verified": true,
+      "source": "SMITHSONIAN_RR_AUCTION_2025_2026",
+      "authoritative_sources": ["SMITHSONIAN_RR_AUCTION_2025_2026"]
+    },
+    {
+      "fact": "Richard Bean (HistoCrypt 2021) documented the low cyclic mod-26 crib-pair distance sum of 47 across K4's 13 repeated-letter crib pairs (independently verified in EVID-005).",
+      "verified": true,
+      "source": "BEAN_HISTOCRYPT_2021",
+      "authoritative_sources": ["BEAN_HISTOCRYPT_2021"]
+    },
+    {
+      "fact": "Colin Patrick (kryptosbot.com/crib-parity/, Oct/Dec 2026) formalized the base mod-2 crib-parity alignment (C_i + i) mod 2 = 13/13 in Lean and reported 1-in-205 after look-elsewhere.",
+      "verified": true,
+      "source": "KRYPTOSBOT_2026",
+      "authoritative_sources": ["KRYPTOSBOT_2026"]
+    },
+    {
+      "fact": "In standard A=0..Z=25, K4's 24 official cribs yield 11-DOF independent collisions 11, 9, 8, 6, 4, 3 for (C_i + 7i) mod 2, 4, 8, 16, 32, 64 (exact 7-pair+2-triple z_exact=6.099249 at m=16, b=7; tied at m=32 with b=23 at 4/11), while mod 13 and mod 26 at b=7 score 0/11.",
+      "verified": true,
+      "source": "COMP_2ADIC_CERT_V2_2026_12_29 (EVID-003)",
+      "authoritative_sources": ["COMP_2ADIC_CERT_V2_2026_12_29 (EVID-003)"]
+    }
+  ],
+  "ach_case": {
+    "case_title": "Kryptos K4 2-Adic Modular Tower (C_i + 7i) mod 2^k and M10-Verified Classical Eliminations",
+    "proposition_scope": "technical_correctness",
+    "hypotheses": [
+      {
+        "id": "H1",
+        "label": "Real structural constraint of K4's positional standard-alphabet cipher/key-schedule suppressing mod-26 wraparound on low bits, producing both the (C_i + 7i) mod 2^k crib tower (k=1..6) and the blind 73-character excess distribution",
+        "role": "primary",
+        "axis": "technical_correctness"
+      },
+      {
+        "id": "H2_NULL",
+        "label": "Statistical chance artifact in a 97-character ciphertext generated by an unrelated/high-entropy/external-sheet cipher whose public cribs happen to align along (C_i + 7i) mod 2^k and correlate on the 73 unseen positions",
+        "role": "null",
+        "axis": "technical_correctness"
+      },
+      {
+        "id": "H3_HOAX",
+        "label": "Deliberate non-cipher hoax, arbitrary sculpture gibberish, or fabricated crib/ciphertext transcription",
+        "role": "deception",
+        "axis": "technical_correctness"
+      },
+      {
+        "id": "H4_CLASSICAL_TESTED",
+        "label": "Periodic bijection at closed periods P in {2..7,9,10,14,15,17,21,25} (any 26-letter alphabet), or tested d=0 130,403-keyword families: open-period Quagmire I-III and restricted Quagmire IV (>=1 fixed alphabet in {AZ,KA} or KW/KW, P in {8,11,12,13,16,18,19,20,22,23,24}, plus P=26 with covered IC>=0.060), or 2-alphabet CTAK (L=1..25) / PTAK (L=1..9) across all 7 non-trivial patterns with fixed alphabet in {AZ,KA,AZ_REV,KA_REV} and 3 modes {Vig,Bft,VBf}",
+        "role": "alternative",
+        "axis": "technical_correctness"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "description": "Official 97-character K4 ciphertext carved on CIA Kryptos sculpture (1990) and Jim Sanborn's officially confirmed 24 plaintext crib letters (EASTNORTHEAST at 0-based 21..33, BERLINCLOCK at 63..73; 13 unique letters, 11 independent DOF: 7 pairs + 2 triples E, T). Ingested as EVID-001 (SHA-256 2797de14...) and passed cipher feasibility gate EVID-009 (N=97 > U=11.57, PROCEED_TO_CALIBRATED_SOLVER).",
+        "root_source_id": "CIA_KRYPTOS_SCULPTURE_1990",
+        "credibility": 0.99,
+        "ratings": {
+          "H1": "C",
+          "H2_NULL": "C",
+          "H3_HOAX": "II",
+          "H4_CLASSICAL_TESTED": "N"
+        }
+      },
+      {
+        "id": "E2",
+        "description": "Across all 3,239 linear congruences (C_i + b*i) mod m (m=2..80, b=0..m-1) in standard A=0..Z=25 using exact 7-pair + 2-triple analytical moments (E = 13/m - 2/m^2), the top 6 models (hi>=4) are exclusively the 2-adic tower: 11-DOF independent hits 11/11 (m=2, z_exact=3.430), 9/11 (m=4, z_exact=4.162), 8/11 (m=8, z_exact=5.644), 6/11 (m=16, b=7, #1 overall, z_exact=6.099249), 4/11 (m=32, b=7 and alternate lift b=23 tied at z_exact=5.801383), and 3/11 (m=64, b=7, z_exact=6.293676). Pre-specified scalar tower (m in {2,4,8,16}) gives sum_hits_16=34/44 and sum_z_exact16=19.335119 (1M-shuffle Phipson-Smyth bounds: AZ 6/1,000,000 p_PS=7.0e-6; AZ+KA 11/1,000,000 p_PS=1.2e-5). Mod-13 and mod-26 at b=7 score 0/11; KRYPTOS KA scores 6, 3, 2, 1 [EVID-002, EVID-003, EVID-005].",
+        "root_source_id": "CIA_KRYPTOS_SCULPTURE_1990",
+        "credibility": 0.98,
+        "ratings": {
+          "H1": "CC",
+          "H2_NULL": "II",
+          "H3_HOAX": "II",
+          "H4_CLASSICAL_TESTED": "I"
+        }
+      },
+      {
+        "id": "E3",
+        "description": "Strict 4-way indexing-invariant (0/1-based x A=0/1, delta < 1e-12) Pylos-style blind holdout on the 73 unseen non-crib positions (0..20, 34..62, 74..96) with exact marginal-convolution baseline subtraction: m=4 r=+0.943229 (1M frozen-crib p_PS=0.032524), m=8 r=+0.790674 (p_PS=0.012556), m=16 r=+0.558557 (p_PS=0.017314; r8 OR r16 p_PS=0.027651; r8 AND r16 p_PS=0.002219; index-invariant fine16_cos=0.447821, exact 2^8 dot sign-flip p=0.027344, unconditioned 1M frozen-crib shuffle p_PS=0.114151), m=32 fine_cos=0.064939 (p=0.363281, noise floor). Joint 1M-shuffle AZ+KA sum_z_exact>=19.335 AND blind(r8 OR r16) yields 0/1,000,000 (p_PS=1.0e-6). Scale-invariant blind t-stat look-elsewhere yields 12/1M AZ (p_PS=1.3e-5) and 18/1M AZ+KA (p_PS=1.9e-5) over m=2..16, and over all 3,239 m=2..80 AZ models (N=100k): 4/100k (hi>=6, p_PS=5.0e-5), 151/100k (hi>=4, p_PS=0.001520), 536/100k (ANY hi, p_PS=0.005370) [EVID-002, EVID-003].",
+        "root_source_id": "CIA_KRYPTOS_SCULPTURE_1990",
+        "credibility": 0.96,
+        "ratings": {
+          "H1": "CC",
+          "H2_NULL": "II",
+          "H3_HOAX": "II",
+          "H4_CLASSICAL_TESTED": "I"
+        }
+      },
+      {
+        "id": "E4",
+        "description": "Three-segment consistency, unbiased zero-frequency majority-bucket controls, negative controls, and synthetic controls (SYNTH A-E): all three disjoint unseen K4 segments ([0..20], [34..62], [74..96]) show positive blind excess correlations at m=4, 8, 16 (Seg 1: +0.7199/+0.7704/+0.6151; Seg 2: +0.5295/+0.5744/+0.4268; Seg 3: +0.4141/+0.2783/+0.1309) and positive majority-bucket ratios (unbiased coll5: 30 vs 18, 1-sided Binom p=0.05570; all8: 42 vs 31, p=0.12082). Signal vanishes in KA (1/11, r=-0.1474), wrong sign (C+i)%8 (3/11, r=+0.2379), K1 (best_z=2.28, r=-0.4287), and K3 (best_z=2.54, r=-0.2474), while noting exact mathematical identities b=0 -> blind_r=0.0000 (RAW C, K2) and m=2 -> blind_r=+-1.0000 (KA mod 2, SYNTH E). Bean (2021) cyclic mod-26 crib distance sum independently verified as 47 [EVID-004, EVID-005].",
+        "root_source_id": "CIA_KRYPTOS_SCULPTURE_1990",
+        "credibility": 0.95,
+        "ratings": {
+          "H1": "C",
+          "H2_NULL": "I",
+          "H3_HOAX": "I",
+          "H4_CLASSICAL_TESTED": "N"
+        }
+      },
+      {
+        "id": "E5",
+        "description": "Consolidated C++20 E2E M10-verified classical sweeps over 130,403 unique keyword alphabets (all 4 outer-loop M10 positive controls PASS: Quagmire P=22, CTAK L=7 Vig, PTAK L=7 Vig, CTAK/PTAK L=7 VBf): algebraic bijection proof eliminates P in {2..7,9,10,14,15,17,21,25} for any 26-letter alphabet; open Quagmire periods P in {8,11,12,13,16,18,19,20,22,23,24} yield 0 crib-consistent hits (5 pairings >=1 alphabet in {AZ,KA} or KW/KW x 2 modes, d=0); P=26 yields 39,904 crib-consistent configs with 3 at covered IC>=0.055 and 0 at covered IC>=0.060 (max 0.05714); 2-alphabet CTAK (L=1..25) yields 0/244,505,625 exact hits (0 within 2 misses) and PTAK (L=1..9) yields 0/88,022,025 exact hits (0 within 1 miss, 588 with 2 misses at L=9, 0 matching all 24 cribs) across all 7 non-trivial patterns with fixed in {AZ,KA,AZ_REV,KA_REV}, 3 modes {Vig,Bft,VBf}, d=0 [EVID-006, EVID-007, EVID-008].",
+        "root_source_id": "CIA_KRYPTOS_SCULPTURE_1990",
+        "credibility": 0.99,
+        "ratings": {
+          "H1": "N",
+          "H2_NULL": "C",
+          "H3_HOAX": "N",
+          "H4_CLASSICAL_TESTED": "II"
+        }
+      },
+      {
+        "id": "E6",
+        "description": "Independent historical and forensic confirmation that a real K4 plaintext exists: Smithsonian archive discovery by journalists Jarett Kobek & Richard Byrne (Sept 2025, unpublished) and RR Auction sale of Sanborn's solution archive to Paradigm ($962,500, Nov 2025; disclosed June 2026), while Sanborn and Paradigm confirm the encryption method remains publicly uncracked.",
+        "root_source_id": "SMITHSONIAN_RR_AUCTION_2025_2026",
+        "credibility": 0.95,
+        "ratings": {
+          "H1": "C",
+          "H2_NULL": "C",
+          "H3_HOAX": "II",
+          "H4_CLASSICAL_TESTED": "N"
+        }
+      }
+    ],
+    "key_assumptions": [
+      "Jim Sanborn's 97-character K4 carving and 24 publicly confirmed crib letters (EASTNORTHEAST, BERLINCLOCK) are transcription-accurate without unannounced character insertions or omissions.",
+      "Standard English unigram frequencies approximate the letter distribution of the 73 unseen K4 plaintext characters (supplemented by zero-frequency-table majority-bucket controls coll5 and all8).",
+      "Statistical detection of the (C_i + 7i) mod 2^k tower and 73-character blind holdout establishes a mathematical constraint on K4's encryption behavior but does NOT decrypt K4 or identify its exact undisclosed encryption algorithm (UNK-001).",
+      "Originality against closed/private Kryptos mailing lists and Paradigm's private archive cannot be verified from open-web searches alone and is strictly capped at NOVELTY_UNVERIFIED (UNK-002)."
+    ]
+  }
+}

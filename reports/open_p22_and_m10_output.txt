@@ -1,0 +1,68 @@
+Loaded 130403 unique keyword alphabets (BERLIN idx=10898, SHADOW idx=104601).
+
+=== 1. EXACT PERIODIC BIJECTION FEASIBILITY ON K4 CRIBS (P=2..26) ===
+  Algebraically IMPOSSIBLE for ANY periodic bijection (any 26-letter alphabet): 2 3 4 5 6 7 9 10 14 15 17 21 25 
+  Algebraically OPEN periods: 8 11 12 13 16 18 19 20 22 23 24 26 
+
+=== 2. END-TO-END M10 POSITIVE CONTROLS (FULL 130,403-KEYWORD LOOP) ===
+  M10-A Quagmire P=22 (KA / BERLIN): recovered=1 (covered IC=0.07076) -> PASS
+  M10-B CTAK L=7 (KA / BERLIN / KA, Vig): recovered=1 (dec IC=0.06717) -> PASS
+  M10-C PTAK L=7 (KA / BERLIN / KA, Vig): recovered=1 (dec IC=0.07109, full24=1) -> PASS
+  M10-D CTAK/PTAK L=7 (KA / BERLIN / KA, VBf mode=2): ctak=1, ptak=1 (full24=1) -> PASS
+
+=== 3. OPEN QUAGMIRE PERIODS (130,403 KWs x 5 PAIRINGS x 2 MODES, d=0) ===
+  (Note: Tests Quagmire I/II/III + restricted Quagmire IV with >=1 alphabet in {AZ,KA}.)
+  P= 8: crib_consistent=      0, covered_IC>=0.055:     0, covered_IC>=0.060:    0, max_covered_IC=0.00000 (none)
+  P=11: crib_consistent=      0, covered_IC>=0.055:     0, covered_IC>=0.060:    0, max_covered_IC=0.00000 (none)
+  P=12: crib_consistent=      0, covered_IC>=0.055:     0, covered_IC>=0.060:    0, max_covered_IC=0.00000 (none)
+  P=13: crib_consistent=      0, covered_IC>=0.055:     0, covered_IC>=0.060:    0, max_covered_IC=0.00000 (none)
+  P=16: crib_consistent=      0, covered_IC>=0.055:     0, covered_IC>=0.060:    0, max_covered_IC=0.00000 (none)
+  P=18: crib_consistent=      0, covered_IC>=0.055:     0, covered_IC>=0.060:    0, max_covered_IC=0.00000 (none)
+  P=19: crib_consistent=      0, covered_IC>=0.055:     0, covered_IC>=0.060:    0, max_covered_IC=0.00000 (none)
+  P=20: crib_consistent=      0, covered_IC>=0.055:     0, covered_IC>=0.060:    0, max_covered_IC=0.00000 (none)
+  P=22: crib_consistent=      0, covered_IC>=0.055:     0, covered_IC>=0.060:    0, max_covered_IC=0.00000 (none)
+  P=23: crib_consistent=      0, covered_IC>=0.055:     0, covered_IC>=0.060:    0, max_covered_IC=0.00000 (none)
+  P=24: crib_consistent=      0, covered_IC>=0.055:     0, covered_IC>=0.060:    0, max_covered_IC=0.00000 (none)
+  P=26: crib_consistent=  39904, covered_IC>=0.055:     3, covered_IC>=0.060:    0, max_covered_IC=0.05714 (OVERAGGRESSIVE [KW/KA m=1])
+
+=== 4A. K4 2-ALPHABET CTAK SWEEP (L=1..25, 130,403 KWs x 25 PATTERNS x 3 MODES, d=0) ===
+  (Scope: >=1 alphabet in {AZ, KA, AZ_REV, KA_REV} or (KW,KW,KW); all 7 non-trivial patterns; d=0.)
+  CTAK L= 1 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L= 2 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L= 3 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L= 4 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L= 5 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L= 6 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L= 7 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L= 8 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L= 9 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L=10 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L=11 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L=12 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L=13 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L=14 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L=15 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L=16 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L=17 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L=18 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L=19 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L=20 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L=21 (tot=24): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L=22 (tot=23): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L=23 (tot=22): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L=24 (tot=21): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK L=25 (tot=20): configs=9780225, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+  CTAK TOTAL (L=1..25): configs=244505625, crib_exact(ok==tot)=0, ok>=tot-1=0, ok>=tot-2=0
+
+=== 4B. K4 2-ALPHABET PTAK SWEEP (L=1..9, 130,403 KWs x 25 PATTERNS x 3 MODES, d=0) ===
+  (Scope: >=1 alphabet in {AZ, KA, AZ_REV, KA_REV} or (KW,KW,KW); all 7 non-trivial patterns; d=0.)
+  PTAK L= 1 (tot=22): configs=9780225, crib_exact(ok==tot)=0 (full24=0), ok>=tot-1=0, ok>=tot-2=0
+  PTAK L= 2 (tot=20): configs=9780225, crib_exact(ok==tot)=0 (full24=0), ok>=tot-1=0, ok>=tot-2=0
+  PTAK L= 3 (tot=18): configs=9780225, crib_exact(ok==tot)=0 (full24=0), ok>=tot-1=0, ok>=tot-2=0
+  PTAK L= 4 (tot=16): configs=9780225, crib_exact(ok==tot)=0 (full24=0), ok>=tot-1=0, ok>=tot-2=0
+  PTAK L= 5 (tot=14): configs=9780225, crib_exact(ok==tot)=0 (full24=0), ok>=tot-1=0, ok>=tot-2=0
+  PTAK L= 6 (tot=12): configs=9780225, crib_exact(ok==tot)=0 (full24=0), ok>=tot-1=0, ok>=tot-2=0
+  PTAK L= 7 (tot=10): configs=9780225, crib_exact(ok==tot)=0 (full24=0), ok>=tot-1=0, ok>=tot-2=0
+  PTAK L= 8 (tot= 8): configs=9780225, crib_exact(ok==tot)=0 (full24=0), ok>=tot-1=0, ok>=tot-2=0
+  PTAK L= 9 (tot= 6): configs=9780225, crib_exact(ok==tot)=0 (full24=0), ok>=tot-1=0, ok>=tot-2=588
+  PTAK TOTAL (L=1..9): configs=88022025, crib_exact(ok==tot)=0 (full_24_cribs_match=0), ok>=tot-1=0, ok>=tot-2=588

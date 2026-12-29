@@ -1,0 +1,18 @@
+{
+  "verdict": "PASS_REPORT_PREFLIGHT",
+  "report": "/home/antigravity/cases/kryptos_k4/uncover_case/report_draft.md",
+  "cited_evidence_ids": [
+    "EVID-001",
+    "EVID-009",
+    "EVID-002",
+    "EVID-003",
+    "EVID-004",
+    "EVID-005",
+    "EVID-006",
+    "EVID-007",
+    "EVID-008"
+  ],
+  "ledger_evidence_count": 12,
+  "blocking_issues": [],
+  "warnings": []
+}

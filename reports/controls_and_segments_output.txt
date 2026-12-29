@@ -1,0 +1,59 @@
+=== 1. ZERO-FREQUENCY-TABLE UNBIASED MAJORITY-BUCKET CONTROLS (NO POST-HOC CHERRY-PICKING) ===
+
+-- coll5 (exact crib-collision buckets): pos=[2, 3, 6, 8, 15] vs opp=[0, 7, 10, 11, 14] --
+  Seg 1 [0..20]    (n=21): pos=10 vs opp= 5 (1-sided Binom p=0.15088)
+  Seg 2 [34..62]   (n=29): pos=13 vs opp= 8 (1-sided Binom p=0.19166)
+  Seg 3 [74..96]   (n=23): pos= 7 vs opp= 5 (1-sided Binom p=0.38721)
+  ALL 73 non-crib  (n=73): pos=30 vs opp=18 (1-sided Binom p=0.05570)
+
+-- all8  (all 8 crib-majority halves) : pos=[2, 3, 5, 6, 8, 9, 12, 15] vs opp=[0, 1, 4, 7, 10, 11, 13, 14] --
+  Seg 1 [0..20]    (n=21): pos=12 vs opp= 9 (1-sided Binom p=0.33181)
+  Seg 2 [34..62]   (n=29): pos=17 vs opp=12 (1-sided Binom p=0.22913)
+  Seg 3 [74..96]   (n=23): pos=13 vs opp=10 (1-sided Binom p=0.33882)
+  ALL 73 non-crib  (n=73): pos=42 vs opp=31 (1-sided Binom p=0.12082)
+
+=== 2. THREE-SEGMENT BLIND EXCESS CORRELATIONS (m=4, 8, 16) ===
+  Seg 1 [0..20]    (n=21): r4=+0.7199, r8=+0.7704, r16=+0.6151
+  Seg 2 [34..62]   (n=29): r4=+0.5295, r8=+0.5744, r16=+0.4268
+  Seg 3 [74..96]   (n=23): r4=+0.4141, r8=+0.2783, r16=+0.1309
+  ALL 73 non-crib  (n=73): r4=+0.9432, r8=+0.7907, r16=+0.5586
+
+=== 3. NEGATIVE CONTROLS ON K4 (WRONG ALPHABET / WRONG SIGN / RAW C) ===
+  K4 AZ (C + 7i) mod 16 [TARGET]      : indep= 6/11, blind_r73=+0.5586
+  K4 AZ (C + 7i) mod  8 [TARGET]      : indep= 8/11, blind_r73=+0.7907
+  K4 KA (C + 7i) mod 16 [CTRL]        : indep= 1/11, blind_r73=-0.1474
+  K4 KA (C + 7i) mod  8 [CTRL]        : indep= 2/11, blind_r73=+0.2623
+  K4 KA (C +  i) mod  2 [CTRL]        : indep= 6/11, blind_r73=+1.0000
+  K4 AZ (C +  i) mod  8 [WRONG SIGN]  : indep= 3/11, blind_r73=+0.2379
+  K4 AZ (C + 0i) mod  8 [RAW C]       : indep= 1/11, blind_r73=+0.0000
+
+=== 4. K1-K3 CONTROLS AND SYNTHETIC POSITIVE CONTROLS (SYNTH A-E) ===
+  K4 REAL                               : best_z= 6.10 at (m=16,b= 7) [6/11], blind_r=+0.5586 | best_tower=(11, 9, 8, 6) (b=7)
+  K1 REAL (63 chars, crib 21..33)       : best_z= 2.28 at (m= 7,b= 5) [2/3], blind_r=-0.4287 | best_tower=(2, 2, 1, 1) (b=9)
+  K2 REAL (first 97, K4 crib idx)       : best_z= 7.10 at (m=16,b= 0) [7/10], blind_r=+0.0000 | best_tower=(8, 8, 8, 7) (b=0)
+  K3 REAL (first 97, K4 crib idx)       : best_z= 2.54 at (m=16,b= 2) [3/9], blind_r=-0.2474 | best_tower=(6, 4, 3, 3) (b=2)
+  SYNTH A: (perm[P] - 7i) mod 26        : best_z=10.74 at (m=13,b= 7) [11/11], blind_r=+0.7755 | best_tower=(11, 6, 3, 3) (b=3)
+  SYNTH B: (perm[P] + (i-1)%8) mod 26   : best_z= 8.45 at (m=16,b= 7) [8/11], blind_r=+0.8105 | best_tower=(11, 10, 10, 8) (b=7)
+  SYNTH C: exact 4-bit (f(P)-7i) mod 16 : best_z=11.97 at (m=16,b= 7) [11/11], blind_r=+0.9052 | best_tower=(11, 11, 11, 11) (b=7)
+  SYNTH D: noisy 4-bit (72% mod 16)     : best_z= 9.62 at (m=16,b= 7) [9/11], blind_r=+0.6334 | best_tower=(11, 10, 9, 9) (b=7)
+  SYNTH E: mod-2 only (even key - i)    : best_z= 3.43 at (m= 2,b= 1) [11/11], blind_r=+1.0000 | best_tower=(11, 5, 4, 2) (b=5)
+
+=== 5. TOP 15 MODELS OVER ALL 3,239 (m=2..80, b) USING EXACT 7-PAIR+2-TRIPLE z (hi >= 4) ===
+  m=16, b= 7: indep= 6/11, z_exact= 6.099, blind_r73=+0.5586
+  m=32, b=23: indep= 4/11, z_exact= 5.801, blind_r73=+0.3911
+  m=32, b= 7: indep= 4/11, z_exact= 5.801, blind_r73=+0.4133
+  m= 8, b= 7: indep= 8/11, z_exact= 5.644, blind_r73=+0.7907
+  m= 4, b= 3: indep= 9/11, z_exact= 4.162, blind_r73=+0.9432
+  m= 2, b= 1: indep=11/11, z_exact= 3.430, blind_r73=+1.0000
+  m=14, b=11: indep= 4/11, z_exact= 3.412, blind_r73=-0.0625
+  m=12, b=11: indep= 4/11, z_exact= 3.038, blind_r73=+0.2319
+  m=12, b= 3: indep= 4/11, z_exact= 3.038, blind_r73=+0.1311
+  m=10, b= 9: indep= 4/11, z_exact= 2.615, blind_r73=+0.2739
+  m= 6, b= 3: indep= 5/11, z_exact= 2.297, blind_r73=+0.2419
+  m= 8, b= 3: indep= 4/11, z_exact= 2.120, blind_r73=+0.0659
+  m= 7, b= 4: indep= 4/11, z_exact= 1.831, blind_r73=+0.3860
+  m= 6, b= 5: indep= 4/11, z_exact= 1.502, blind_r73=-0.0854
+  m= 5, b= 4: indep= 4/11, z_exact= 1.112, blind_r73=+0.3660
+
+=== 6. BEAN (2021) CYCLIC MOD-26 CRIB PAIR DISTANCE SUM ===
+  Cyclic mod-26 sum across 13 crib pairs = 47
