@@ -1,0 +1,13 @@
+=== WAVE 23A: TYPO-TOLERANT (<=2 ERRORS, >=22/24) 2-LAYER TRANSP x POLY (W=2..8 + K3 MATRICES) ===
+  M10 Control 23A (Sub->Col8 & Col8->Sub + 2 Typos): PASS (ord0=22/24 qg=-4.571, ord1=22/24 qg=-4.693)
+  23A Complete: unique_perms=46509 (all Col W=2..8 + K3 single/double matrices) x all 3 orders (Sub->T, T->Sub, T^-1->Sub) x P=2..12 (>=22/24): 22+hits=0, English(qg>-5.5)=0, best_qg=-99.000
+
+=== WAVE 23B: TYPO-TOLERANT (<=2 ERRORS, >=22/24) 2-LAYER NON-COMM POLY (130K KWs x P=2..11) ===
+  M10 Control 23B (Keyed Quagmire II + 2 Crib Typos -> 22/24): PASS
+  23B Complete: tested=4694508 (130k keyed alphas x AZ/KA x Vig/Beau x P=2..10, >=22/24): 22+hits=0, English(qg>-5.5)=0, best_qg=-99.000
+
+=== WAVE 23C: 1 OMITTED CHAR (98->97) INSIDE 2-LAYER SUB -> TRANSP (7x14, 14x7 & COL W=2..6) ===
+  M10 Control 23C (98-char KA-Vig P=7 -> 7x14 90CW with 1 Omitted Copper Char): PASS
+  23C Complete: perms98=888 (7x14, 14x7, Col W=2..6) x 98 drop slots x 2 shifts: tested=7658112, crib_consistent=0, English(qg>-5.5)=0
+
+=== WAVE 23 COMPLETE ===

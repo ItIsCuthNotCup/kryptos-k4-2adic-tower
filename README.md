@@ -55,9 +55,9 @@ Following the 2-adic tower discovery, we executed a 6-wave, M10-controlled C++20
 
 ---
 
-## Waves 7–13 Eliminations, MITM 2-System Sweeps, Howard Carter Corpus & Exact Semi-Arbitrary `26!` Quagmire IV (v3 Addendum)
+## Waves 7–23 Eliminations, MITM 2-System Sweeps, 12.01M Running-Key Corpus, Sculpture Masks & Priority Candidates #1–#6 (v3 Addendum)
 
-Extending Waves 1–6, we executed **7 additional M10-controlled C++20 waves** ([`ELIMINATIONS_V3.md`](ELIMINATIONS_V3.md)) closing the Wave 4B Howard Carter corpus gap and eliminating **`>10³²` effective keys** across non-commutative 2-system/3-stage compounds, null masking, interrupted/progressive keys, stateful streams, digraphic/fractionated systems, mechanical/dynamic machines, sculpture-panel grids, and exact semi-arbitrary `26!` Quagmire IV (`UNK-001` remains open):
+Extending Waves 1–6, we executed **17 additional M10-controlled C++20 waves** ([`ELIMINATIONS_V3.md`](ELIMINATIONS_V3.md)) closing the Wave 4B Howard Carter corpus gap, scanning **`12.01M` running-key letters**, and eliminating **`>10³⁸` effective keys** across non-commutative 2-system/3-stage compounds, unrestricted `W=7` double columnar & VIC disrupted transpositions, exhaustive non-crib null subsets, alternating-parity/2-adic streams, typo-tolerant 2-layer systems, mechanical/dynamic machines, sculpture-panel grids, and exact semi-arbitrary `26!` Quagmire IV (`UNK-001` remains open):
 
 | Wave | Scope Permanently Crossed Off | Result |
 | :--- | :--- | :--- |
@@ -69,6 +69,7 @@ Extending Waves 1–6, we executed **7 additional M10-controlled C++20 waves** (
 | **Wave 13** | **Exact Semi-Arbitrary `26!` Quagmire IV (`130,407 × 26!`, `> 5.2 × 10³¹` keys each direction, `P = 2..14`)**; **`390` Physical `4×31` Kryptos Copper-Panel + `10×10` Fleissner Turning Grille** perms; **Byrne Chaocipher (`272,896`)**, **Authentic Portax**, **`2×13` 26-Letter Bifid (`35.2M`)**, **Double Autokey (`7.01M`)**, & **3-Stage MITM `Poly → Columnar → Poly` (`15.4M` checks / `>10²²` keys)** | **0 hits** (`6/6` M10 PASS) |
 | **Waves 14–16** | **Non-Standard Physical & Sculpture Masks:** **`Mengenlehreuhr` (all `2,880` states, `154k`)** & **`Weltzeituhr` (Alexanderplatz 24-facet World Clock, `72.5k`)**; **`28×31` Copper-Plate Coordinate Planes (`2,700` exact `26!`)**; **Compass/Lodestone/Langley/Berlin/Egypt Bearings**; **K0 Morse Dot/Dash Masks (`12.9k` exact `26!`)**; **Linear-Stateful `a*C_{i-1}+b*i+c` (`675 × 26!`)**; **ALL `9,312` Prime-97 Affine Decimations**; **2-Adic Slope `(C_i - b*i)` × `888` Perms + K1–K3 `26!` Cross-Panel (`139.9k`)**; **Expanded Egypt/Berlin/Espionage Running-Key Corpus (`5.23M` letters / `2.18B` checks)** | **0 genuine hits** (`5/5` M10 PASS; 1 random `12/24` Maspero v3 outlier, `qg=-7.840`) |
 | **Waves 17–18** | **Creator-Anchored Sanborn & Scheidt Systems ([`CREATOR_HYPOTHESES.md`](CREATOR_HYPOTHESES.md)):** Flipped/mirrored/extra-`L` carved copper tableau (`8` `D4` orientations + compass walks); Exact `26!` `S(P) ± K_{i%P} + d*i (+ e*i^2)` (`26,728`); Exact `GF(2)×GF(13)` two-key additive poly (incl. `(3,7)=21` `YAR×KRYPTOS`, `5.09M` families / `>10³¹` keys); **`24,217` single+double+triple K3-style matrix rotations** (ragged + padded `98..105` + `IMG_1531` 98-char `?→A..Z`, `2.31M`); K2-style phase-slip `Δ∈[-4..+4]` & `<=2` typo rescue (`3.0M`); Junction-buoy even/odd bifurcation & `2,036` binary-mask alternating tableaux (`146k`); `3,156` paper folds, accordions & *Cyrillic Projector* cylindrical helices; CRT `Z_2×Z_13` (`61.0M`); **`9.12M × 26!` general multi-tap Gromark (`B∈{5,7,8,10,12,13,16,26}`)**; Sanborn archive `26!` running keys (`20k`) | **0 hits** (`10/10` M10 PASS) |
+| **Waves 19–23** | **Priority-Order Execution of Candidates #1–#6 ([`CREATOR_HYPOTHESES.md`](CREATOR_HYPOTHESES.md)):** **W19** **`34.19M`** unrestricted `W=7` double columnar + `38.8k` domain `W=5..20` + `11,990` VIC disrupted + **`705.6k`** authentic Double-VIC (all 3 orders); **W20** ALL **`4,095`** non-crib shading-letter null subsets (`{A,B,C,D,E,H,I,J,O,U,W,X}`), `1,332` periodic Cardan grilles (`M<=31`), & **`264M × 26!`** Gromark + `660` inter-crib nulls; **W21** `23` open 1986–89 Berlin/CIA/`KUBARK`/Webster/*Shadow*/Egypt texts (**`4.10M` letters**, **`1.70B`** std checks + **`131.1M × 26!`** exact Q1/Q2 running keys); **W22** Autokey+drift, **`>10³⁸`** exact `26!` integrated wheels, **`5.2M × 26!`** odd-step Gromark, **`3.2M × 26!`** 2-adic low-bit perturbation, `634k × 26!` checkerboard walks, & `88k × 26!` cubics; **W23** Typo-tolerant (`<=2` errors, `>=22/24`) `46.5k` perms (Col `W=2..8` + K3 matrices, all 3 orders), `4.69M` 130k keyed Q2, & **`7.66M`** 98→97 omit-1 `Sub→Transp` | **0 hits** (`15/15` M10 PASS) |
 
 ---
 
@@ -85,7 +86,7 @@ Requires `g++` (C++20 with OpenMP), `python3`, `gzip`, `sha256sum`, and `diff` (
 ./scripts/reproduce_eliminations_v2.sh --fast
 ./scripts/reproduce_eliminations_v2.sh
 
-# v3 Waves 7-18 Eliminations, MITM, Machines, Sculpture Masks & Creator Systems (~20s --fast; ~70s full):
+# v3 Waves 7-23 Eliminations, MITM, Machines, Sculpture Masks & Priority Candidates #1-#6 (~25s --fast; ~100-120s full):
 ./scripts/reproduce_eliminations_v3.sh --fast
 ./scripts/reproduce_eliminations_v3.sh
 ```
@@ -103,18 +104,18 @@ uv run --offline --with matplotlib --with numpy --with pillow python3 src/genera
 ## Repository Contents
 
 - [`DOSSIER.md`](DOSSIER.md) — Authoritative M16-audited forensic dossier & full 10-mystery triage table
-- [`CREATOR_HYPOTHESES.md`](CREATOR_HYPOTHESES.md) — Primary-source study of Jim Sanborn & Ed Scheidt's archival papers, companion artworks (*Cyrillic Projector*, *Antipodes*, *Secret Past*, *Copper Veil*), and the 6 realistic open paths that could still crack K4
+- [`CREATOR_HYPOTHESES.md`](CREATOR_HYPOTHESES.md) — Primary-source study of Jim Sanborn & Ed Scheidt's archival papers, companion artworks (*Cyrillic Projector*, *Antipodes*, *Secret Past*, *Copper Veil*), and the priority-order execution & audit of Candidates #1–#6 (Waves 19–23)
 - [`ELIMINATIONS_V2.md`](ELIMINATIONS_V2.md) — Complete v2 Waves 1–6 elimination matrix, exact `26!` proofs & surviving open space
-- [`ELIMINATIONS_V3.md`](ELIMINATIONS_V3.md) — Complete v3 Waves 7–18 elimination matrix, MITM/machine/Carter corpus/sculpture/creator sweeps & exact semi-arbitrary `26!` proofs
+- [`ELIMINATIONS_V3.md`](ELIMINATIONS_V3.md) — Complete v3 Waves 7–23 elimination matrix, MITM/machine/12.01M RK corpus/sculpture/creator/priority sweeps & exact semi-arbitrary `26!` proofs
 - [`PRIOR_ART.md`](PRIOR_ART.md) — Timestamped prior-art audit (29 Dec 2026) crediting Bean (2021), Patrick (2026), and material gaps
 - [`scripts/reproduce_all.sh`](scripts/reproduce_all.sh) — One-command byte-for-byte v1 verification harness (`--fast` and full 1M-shuffle modes)
 - [`scripts/reproduce_eliminations_v2.sh`](scripts/reproduce_eliminations_v2.sh) — One-command byte-for-byte v2 Waves 1–6 verification harness
-- [`scripts/reproduce_eliminations_v3.sh`](scripts/reproduce_eliminations_v3.sh) — One-command v3 Waves 7–18 verification harness
+- [`scripts/reproduce_eliminations_v3.sh`](scripts/reproduce_eliminations_v3.sh) — One-command v3 Waves 7–23 verification harness
 - [`src/`](src/) — v1 certification sources (`k4_2adic_certify_v2.cpp`, `k4_controls_and_segments.py`, `k4_open_p22_and_m10.cpp`, `voynich_singulion_check.py`, `generate_k4_exhibit.py`)
 - [`src/eliminations_v2/`](src/eliminations_v2/) — 12 portable zero-warning C++20 Wave 1–6 elimination & exact arbitrary-`26!` proof engines
-- [`src/eliminations_v3/`](src/eliminations_v3/) — 12 portable zero-warning C++20/OpenMP Wave 7–18 elimination, MITM, machine, sculpture-geometry & creator-anchored engines
+- [`src/eliminations_v3/`](src/eliminations_v3/) — 17 portable zero-warning C++20/OpenMP Wave 7–23 elimination, MITM, machine, sculpture-geometry, creator-anchored & priority-candidate engines
 - [`evidence/`](evidence/) — Canonical `k4_ciphertext.txt` (`EVID-001`), `kw_alphabets.txt.gz` (`130,403` keywords, `EVID-008`), and `quadgrams.bin.gz` (3.94M-letter English quadgram scorer)
-- [`reports/`](reports/) — Byte-identical verified v1 logs, [`reports/eliminations_v2/`](reports/eliminations_v2/) Wave 1–6 logs, and [`reports/eliminations_v3/`](reports/eliminations_v3/) Wave 7–18 logs
+- [`reports/`](reports/) — Byte-identical verified v1 logs, [`reports/eliminations_v2/`](reports/eliminations_v2/) Wave 1–6 logs, and [`reports/eliminations_v3/`](reports/eliminations_v3/) Wave 7–23 logs
 - [`exhibits/kryptos_k4_2adic_exhibit.png`](exhibits/kryptos_k4_2adic_exhibit.png) — High-resolution 2-panel exhibit (`3000×1650`, 150 DPI)
 - [`audits/`](audits/) — `uncover` v4.0.0 Blood receipts (`ach_case.json`, `publication_manifest.json`, `evidence_ledger.ndjson`, `EVID-009..012`, `evidence_verify.json`, `report_check.json`) and [`M16_PEER_REVIEW.md`](audits/M16_PEER_REVIEW.md)
 - [`LICENSE`](LICENSE) — MIT License

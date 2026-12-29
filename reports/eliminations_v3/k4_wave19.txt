@@ -1,0 +1,15 @@
+=== WAVE 19A: EXHAUSTIVE UNRESTRICTED DOUBLE COLUMNAR (7x7 = 25.4M + 7x[2..6] = 8.8M) ===
+  M10 Control 19A (Sub->Col7->Col7 & Col7->Col7->Sub): PASS
+  19A [W7xW7]: pairs=25401600, ord0_English=0, ord1_fwd_English=0, ord1_inv_English=0
+  19A [W7xW2..6]: pairs=4394880, ord0_English=0, ord1_fwd_English=0, ord1_inv_English=0
+  19A [W2..6xW7]: pairs=4394880, ord0_English=0, ord1_fwd_English=0, ord1_inv_English=0
+
+=== WAVE 19B: DOMAIN-KEYWORD DOUBLE COLUMNAR (W=7..20) x AZ/KA/AUTOKEY/EXACT-26! ===
+  19B Domain Double Columnar (197 unique keys -> 38809 pairs x 3 orders x AZ/KA P<=14, Autokey L<=14, Exact 26! P<=10): eng=0, autokey=0, exact26!_hiIC=0
+
+=== WAVE 19C: VIC-STYLE DISRUPTED (TRIANGULAR) TRANSPOSITION & DOUBLE-VIC ===
+  M10 Control 19C (Sub->VIC & VIC->Sub Triangular W=7 SCHEIDT): PASS
+  19C-1 Single VIC Disrupted (11990 unique perms x 3 orders: exhaustive W=5..7 x 2 vars + domain W=8..20): eng=0, autokey=0, exact26!_hiIC=0
+  19C-2 Authentic Double-VIC (StdCol W=5..6 -> Disrupted VIC W=5..6 = 705600 pairs x BOTH orders x AZ/KA P<=12): ord0_eng=0, ord1_eng=0
+
+=== WAVE 19 COMPLETE ===

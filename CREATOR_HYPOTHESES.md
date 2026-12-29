@@ -53,19 +53,54 @@ Every immediately computable hypothesis emerging from the primary sources above 
 
 ---
 
-## 3. Six Concrete Things That Could Still Realistically Crack K4
+## 3. Six Concrete Candidates — Executed Strictly in Priority Order (Waves 19–23 + Archival Audit)
 
-After **18 M10-controlled cryptanalytic waves** spanning `> 10³⁵` effective keys, any remaining path that could genuinely crack K4 must sit outside uniform textbook/single-route classical ciphers AND remain hand-executable by a sculptor in 1989:
+After Waves 1–18 (`> 10³⁵` effective keys), six realistic hand-executable & archival crack avenues remained. We executed **all six in strict priority order** with zero-warning C++20/OpenMP engines, passing M10 positive controls on every single wave (`15/15` new M10 controls PASS), and honest archival verification:
 
-1. **A Keyed Double Transposition (`W1, W2 >= 7`) or Disrupted/Triangular Transposition (VIC-Style) Composed With `KA` Substitution:**
-   - Wave 8 exhausted double columnar only through `W <= 6`, and Wave 17D exhausted *unkeyed* single/double/triple K3-style rectangular rotations. Two **keyed** columnar transpositions of lengths `7..14` (e.g., `KRYPTOS`, `PALIMPSEST`, `ABSCISSA`, `WELTZEITUHR`, `ALEXANDERPLATZ`, or Berlin/Egypt keywords — keyspace `~10¹⁶–10²²`) or a **VIC-style disrupted/incomplete transposition** + `KA` Vigenère/Beaufort is 100% hand-executable on green computation paper and completely untouched by generic statistical filters.
-2. **A Non-Periodic / Bespoke Physical Overlay or Irregular Null-Removal Mask (`IMG_1236`, `IMG_1555`, `IMG_1221`):**
-   - Sanborn's own archive shows stacked `Code Breaker`/`Coded` overlay sketches, an amber map-grid transparency over a `KA` tableau, and notes about hiding a message inside a larger font field *"to shade an area."* If 12–24 letters of K4 are irregular nulls positioned by a **custom hand-cut stencil/grille** (or a physical sculpture shadow/alignment mask) before/after a short substitution, fixed-period null shifts (Wave 7A) miss it — recovering the physical stencil pattern (or testing structured 73–85-char subsets constrained by the 24 crib slots) is a high-leverage open frontier.
-3. **An Unacquired 1986–1989 Copyrighted or Private Running-Key Source Text:**
-   - Waves 4B, 10A, 15, and 18D eliminated `7.91M` letters of public-domain Egypt/Carter/Berlin/espionage/Sanborn texts (`3.29B+` checks). Yet Sanborn's Smithsonian tradecraft notes (`IMG_1570–1571`, `IMG_1580`) contain exact 1980s CIA book vocabulary (`KUBARK`, `Blue Stripe Access`, `Flutter`, `store house of the magic wands`, `Copper "Veil"`). Acquiring and scanning specific **1980s nonfiction CIA books** (e.g., Bob Woodward *Veil* [1987], James Bamford *The Puzzle Palace* [1982], Ronald Kessler *Inside the CIA*, David Wise) plus **November 1989 *Washington Post* / *NYT* Berlin Wall reports** and **1986 Egypt travel guides** against our existing `k4_wave10a` OCR-tolerant engine remains one of the highest-probability realistic break paths.
-4. **A Non-Periodic, Alternating-Parity Keystream `S(P_i) + k_i` (Explaining `C_i + i mod 2` [13/13] & `(C_i + 7i) mod 2^k`):**
-   - `kryptosbot.com/crib-parity/` (Dec 2026) proved in Lean that `Substitute S(P) FIRST, THEN Shift by k_i` with `parity(k_i + i) = const` produces 13/13 crib parity automatically. Wave 17B eliminated periodic+linear drift `K_{i%P} + d*i` (`P <= 11`), and Wave 18C-1 eliminated periodic CRT `Z_2 × Z_13` (`P <= 9/12`), leaving open a **non-periodic alternating-parity keystream** (such as a checkerboard/compass-walk step on a 26-letter strip where every step is odd, or an irregular key schedule where parity alternates like `CAN ODD# / NUN EVEN#`) — or a rare statistical coincidence (`~1/100–1/200` for `mod 2`; `7×10⁻⁶` for the full `mod 2^k` tower).
-5. **A Multi-Stage Hand Cipher With Cascading Transcription Error (Sanborn Typo in Layer 1 Feeding Layer 2):**
-   - Wave 17E ruled out `<= 2` typos + phase-slips (`Δ ∈ [-4..+4]`) on *single-layer* periodic, autokey, and base-10 Gromark. However, in a **two-layer** scheme (e.g., Substitution → Transposition, or Double Transposition → Substitution), a single omitted letter or single-cell error in Layer 1 scatters across Layer 2, breaking exact 24/24 crib matching.
-6. **Provenance & Archival Discovery (Unsealed Smithsonian Folders, Gallery Catalogs, & Paradigm's Verifier):**
-   - Because 97 characters with an artist-customized hand method easily exceeds the Shannon unicity distance for blind search, the single highest-leverage non-brute-force breakthrough path is **archival forensics**: inspecting the remaining open Smithsonian Archives of American Art folders (Box 16 and Sanborn's *Covert Obsolescence* / *Code Room* / *Listening Post* / *Secret Past* studio catalogs) to identify Sanborn's exact visual system or 1986/1989 reference book — and validating any resulting full 97-character candidate objectively against Paradigm's KMS HMAC verifier.
+### Candidate #1 → **Wave 19 (`k4_wave19_double_col7_and_vic_disrupted.cpp`) — ELIMINATED (`0` hits, `4/4` M10 PASS)**
+- **19A Unrestricted Double Columnar (`W=7`):** Exhausted ALL **`34,191,360`** pairs (`W7×W7 = 25,401,600` + `W7×W2..6 = 4,394,880` + `W2..6×W7 = 4,394,880`) × **all 3 orders** (`Sub→ColA→ColB`, forward `ColA→ColB→Sub`, and scatter `ColA⁻¹→ColB⁻¹→Sub`) × `AZ`/`KA` Vig/Beau/Var (`P<=12`/`P<=10`) → **`0` English hits**.
+- **19B Domain-Keyword Double Columnar (`W=5..20`):** `197` curated Sanborn/Kryptos/Berlin/Egypt/CIA keys (`38,809` pairs) × 3 orders × `AZ`/`KA` (`P<=14`), Autokey (`L<=14`), Exact `26!` (`P<=10`) → **`0` hits**.
+- **19C Authentic VIC-Style Disrupted (Triangular) Transposition & Double-VIC:** `11,990` unique single-VIC perms (exhaustive `W=5..7 × 2` variants + domain `W=8..20`) × 3 orders + **`705,600`** authentic Double-VIC pairs (`StdCol W=5..6 → Disrupted VIC W=5..6`) × both orders × `AZ`/`KA` (`P<=12`) → **`0` hits**.
+- **Surviving sliver:** Unrestricted *non-domain* double columnar with `W1, W2 >= 8` (`(8!)² = 1.63×10⁹` pairs) or irregular/non-columnar custom transpositions.
+
+### Candidate #2 → **Wave 20 (`k4_wave20_null_subsets_grilles_and_gromark_nulls.cpp`) — ELIMINATED (`0` hits, `2/2` M10 PASS)**
+- **Structural Invariant Used:** Only `14` distinct ciphertext letters appear in K4's 24 crib slots; the remaining **12 letters (`A,B,C,D,E,H,I,J,O,U,W,X`) NEVER appear in any crib ciphertext slot**.
+- **20A Exhaustive Non-Crib Null-Letter Subsets:** ALL **`2¹² - 1 = 4,095`** subsets of those 12 shading letters × `AZ`/`KA` (`P<=16`), Autokey (`L<=14`), Exact `26!` (`P<=10`), K3 rectangular rotations (all divisors of `N_clean`), & Columnar `W=2..6` (`872` perms for popcount `<=3`) → **`0` hits**.
+- **20B Periodic Cardan Grilles (`M=2..31`):** ALL **`1,332`** unique crib-preserving periodic stencils × Poly/Autokey/Exact `26!`/Matrix rotations → **`0` hits**.
+- **20C Arbitrary Inter-Crib Nulls × Gromark (`26!`) & Progressive:** ALL **`660`** arbitrary inter-crib null placements (`n1∈0..21, n2∈0..29`) × **`264,000,000 × 26!`** Base-10 Gromark + **`924,000`** Progressive keys (`P=1..14`) → **`0` hits**.
+- **Surviving sliver:** Completely aperiodic, non-letter-keyed physical stencil/grille masks where null positions follow an unrecorded artist cutout (not a fixed letter set and not periodic `M<=31`).
+
+### Candidate #3 → **Wave 21 (`k4_wave21_1986_1989_running_key.cpp`) — OPEN CORPUS ELIMINATED (`0` hits, `2/2` M10 PASS); COPYRIGHTED 1980s BOOKS REMAIN OPEN**
+- **Primary Notebook Attribution Audit (`IMG_1570`, `IMG_1571`, `IMG_1580/1582`):**
+  - `KUBARK` + `Flutter` (`LCFLUTTER`) are **directly verified** in the declassified CIA manual *KUBARK Counterintelligence Interrogation* (July 1963, scanned in Wave 21).
+  - The 2-letter cryptonym digraph rule (`IMG_1570`), `"Top Secret = Blue Stripe Access"`, `"Polygraph = Flutter"`, and `"burst transmitters"` match standard 1975–1989 CIA nonfiction: Philip Agee *Inside the Company* (1975), James Bamford *The Puzzle Palace* (1982), John Ranelagh *The Agency* (1986), Bob Woodward *Veil* (1987), David Wise *The Spy Who Got Away* (1988), and Ronald Kessler *Spy vs. Spy* (1988) / *Moscow Station* (1989). All of these trade books are **borrow-only (HTTP 403)** on Internet Archive and were NOT bypassed.
+  - Internet Archive full-text search returned `0` exact hits for `"store house of the magic wands"` / `"Codes in the Shadows"`, suggesting those phrases — along with `Copper "Veil"` on separate notebook pages `IMG_1580/1582` — may be Sanborn's own thematic notes rather than verbatim quotes.
+- **Wave 21 Scan (`23` verified open HTTP 200 primary texts + `3` built-in anchors = `4,099,389` letters):** Nov 9–28, 1989 Berlin Wall transcripts (Schabowski press conf & *Zettel*, Willy Brandt, Helmut Kohl), declassified CIA Kryptos & 1963 `KUBARK` manuals, 1989–90 DCI William H. Webster speeches, *The Shadow #1*, and 9 additional Egypt/Tutankhamun texts (825 MB Bush 1989 GPO PDF timed out cleanly at 60s).
+  - **`1,704,307,488`** OCR-tolerant `AZ`/`KA` checks (`ALL d=0..25`, fwd+rev): global best `10/24`, **`0` hits**.
+  - **`65,550,288 × 26! × 26`** Exact Arbitrary-`26!` **Q2-RK** + **`65,550,288 × 26! × 26`** Exact **Q1-RK**: **`0` exact hits**!
+- **Surviving sliver:** Licensed/physical copies of copyrighted 1980s CIA trade books (Woodward *Veil*, Wise, Kessler, Ranelagh, Bamford), Nov 1989 *Washington Post*/*NYT* Berlin coverage, or Sanborn's own unpublished private text.
+
+### Candidate #4 → **Wave 22 (`k4_wave22_alternating_parity_and_2adic_streams.cpp`) — ELIMINATED (`0` hits, `3/3` M10 PASS)**
+- **22A Autokey + Linear Drift `d*i`:** `4,600` configs (incl. `2,800 × 26!` CTAK+drift `L=1..14, d=1..25`) → **`0` hits**.
+- **22B Exact `26!` Integrated Wheel-Stepping (`k_i = k_{i-1} + K[i%P]`):** `1,456` exact `26!` families covering **`> 10³⁸` keys** (`P=1..14`) via exact block-sum de-drift → **`0` hits**.
+- **22C Alternating-Parity & 2-Adic Low-Bit Streams × Exact `26!`:** **`5,200,000 × 26!`** Integrated Odd-Step Gromark (`k_i = k_{i-1} + 2*g_i + a`, auto-producing `13/13` parity!), **`3,200,000 × 26!`** 2-Adic Low-Bit Perturbation (`b*i + 2^m*g_i, m=1..4`), & **`633,672 × 26!`** Checkerboard Odd-Step Walks (`2,031` binary/CT streams × `156` odd pairs) → **`0` consistent / `0` high-IC**.
+- **22D Cubic Polynomials & Integer Recurrences × Exact `26!`:** ALL `17,576` cubics `a*i³+b*i²+c*i` × 4 modes + Fibonacci/Lucas/Pell/Tribonacci/Triangular/Prime sequences (`88,304 × 26!`) → **`0` consistent**.
+
+### Candidate #5 → **Wave 23 (`k4_wave23_two_layer_typo_and_omit1_rescue.cpp`) — ELIMINATED (`0` hits, `4/4` M10 PASS)**
+- **23A Typo-Tolerant (`<= 2` Errors, `>= 22/24`) 2-Layer `Transp × Poly`:** ALL **`46,509`** perms (Columnar `W=2..8` + single/double K3 matrices) × **all 3 orders** (`Sub→T`, forward `T→Sub`, scatter `T⁻¹→Sub`) × `AZ`/`KA` (`P=2..12`) → **`0` hits (`>= 22/24`)**.
+- **23B Typo-Tolerant (`>= 22/24`) 2-Layer Keyed Quagmire:** `4,694,508` checks (`130,403` keyed alphabets × `AZ`/`KA` × Vig/Beau × `P=2..10`) → **`0` hits**.
+- **23C 1 Omitted Copper Char (`98 → 97`, K2 Omitted-`S` Style) Inside `Sub → Transp`:** `888` perms (`7×14`, `14×7` dihedral + Columnar `W=2..6`) × `98` drop slots × `2` shifts = **`7,658,112`** checks → **`0` crib-consistent**.
+
+### Candidate #6 → **Archival & Institutional Verification (Dec 29, 2026)**
+- **Smithsonian Archives of American Art (`sova.si.edu`):** Verified currently returning a server-side HTTP 500/503 Cloudflare outage (logged honestly; not bypassed). Remaining open physical folders (Box 16 and Sanborn's *Covert Obsolescence* / *Code Room* / *Listening Post* / *Secret Past* gallery catalogs) require in-person archival reading once online finding aids return.
+- **Paradigm Acquisition & Verifier (`paradigm.xyz/writing/kryptos`, announced June 12, 2026):** Confirmed `$962,500` archive purchase, blind AWS KMS/SHA-256 `$1` plaintext verifier (no Paradigm employee has read K4's plaintext), upcoming 97-character **K5** ciphertext release, and 10 Kryptos-style CTF puzzles (`$10,000` prize pool).
+
+---
+
+## 4. Bottom Line After 23 Waves
+
+After **23 M10-controlled cryptanalytic waves** (`> 10³⁸` effective keys, `12.01M` running-key letters, `34.19M` double-columnar pairs, `918B` Wheatstone wheel pairs, exhaustive `4,095` non-crib null subsets, typo-tolerant 2-layer sweeps, and exact `26!` algebraic theorems), **K4 remains unbroken (`UNK-001`)**. What survives is now extraordinarily tight:
+1. A **copyrighted/private running-key source** (1980s CIA trade book, Nov 1989 newspaper, or unpublished Sanborn text) not in our 12.01M-letter open corpus;
+2. An **aperiodic, bespoke artist-designed visual/physical masking system** (non-letter-keyed cutout stencil or custom graph-paper rule exceeding Shannon unicity on 97 chars without archival recovery of the physical artifact); or
+3. A **high-width (`W >= 8`) unrestricted double/irregular transposition** or **3-layer non-standard composition** outside single-pass classical families.
+

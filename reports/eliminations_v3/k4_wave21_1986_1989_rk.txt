@@ -1,0 +1,35 @@
+=== WAVE 21: CANDIDATE #3 TARGETED 1986-1989 RUNNING-KEY CORPUS (STD OCR-TOL + EXACT 26! Q1/Q2-RK) ===
+  M10 Control 21A (KA-Vig RK d=11 + 2 OCR errors -> 22/24): PASS
+  M10 Control 21B (Exact 26! Q2-RK & Q1-RK with non-keyword S_RAND): PASS
+  Scanned 01_schabowski_1989_press_conf.html           letters=9912      std_checks=4083456      std_hits=0 exact26!_hits=0
+  Scanned 02_schabowski_zettel_1989.html               letters=5336      std_checks=2179840      std_hits=0 exact26!_hits=0
+  Scanned 03_brandt_1989_schoeneberg.html              letters=12856     std_checks=5308160      std_hits=0 exact26!_hits=0
+  Scanned 04_kohl_1989_10point_chronik.html            letters=44753     std_checks=18577312     std_hits=0 exact26!_hits=0
+  Scanned 05_kohl_1989_10point_bundestag.html          letters=19079     std_checks=7896928      std_hits=0 exact26!_hits=0
+  Scanned 06_cia_1988_sanborn_selection_memo.txt       letters=6583      std_checks=2698592      std_hits=0 exact26!_hits=0
+  Scanned 07_cia_stein_courtyard_crypto.txt            letters=31351     std_checks=13002080     std_hits=0 exact26!_hits=0
+  Scanned 08_cia_intellipedia_kryptos.txt              letters=12040     std_checks=4968704      std_hits=0 exact26!_hits=0
+  Scanned 09_cia_kubark_1963_manual.txt                letters=91502     std_checks=38024896     std_hits=0 exact26!_hits=0
+  Scanned 10_webster_1990_cia_exhibit_hall.txt         letters=4085      std_checks=1659424      std_hits=0 exact26!_hits=0
+  Scanned 11_webster_1989_apr05_steering.txt           letters=3465      std_checks=1401504      std_hits=0 exact26!_hits=0
+  Scanned 12_webster_1989_mar30_townhall.txt           letters=18160     std_checks=7514624      std_hits=0 exact26!_hits=0
+  Scanned 13_webster_1989_apr26_boland.txt             letters=2632      std_checks=1054976      std_hits=0 exact26!_hits=0
+  Scanned 14_shadow_01_living_shadow_1931.txt          letters=284018    std_checks=118111552    std_hits=0 exact26!_hits=0
+  Scanned 15_elliot_smith_1923_tutankhamen.txt         letters=117616    std_checks=48888320     std_hits=0 exact26!_hits=0
+  Scanned 16_baikie_1924_century_excavation.txt        letters=317575    std_checks=132071264    std_hits=0 exact26!_hits=0
+  Scanned 17_edwards_thousand_miles_nile.txt           letters=864962    std_checks=359784256    std_hits=0 exact26!_hits=0
+  Scanned 18_weigall_glory_pharaohs.txt                letters=460959    std_checks=191719008    std_hits=0 exact26!_hits=0
+  Scanned 19_weigall_treasury_ancient_egypt.txt        letters=362974    std_checks=150957248    std_hits=0 exact26!_hits=0
+  Scanned 20_weigall_akhnaton.txt                      letters=275544    std_checks=114586368    std_hits=0 exact26!_hits=0
+  Scanned 21_king_hall_history_egypt.txt               letters=543178    std_checks=225922112    std_hits=0 exact26!_hits=0
+  Scanned 22_kybalion_hermetic_egypt.txt               letters=174538    std_checks=72567872     std_hits=0 exact26!_hits=0
+  Scanned 23_boothby_pharos_egyptian.txt               letters=434908    std_checks=180881792    std_hits=0 exact26!_hits=0
+
+=== WAVE 21 SUMMARY ===
+  External files scanned : 23 (+ 3 built-in 1989 Berlin/tradecraft anchors)
+  Total letters scanned  : 4099389
+  Std AZ/KA checks (fwd+rev, ALL d=0..25) : 1704307488, global_best=10/24, hits(>=14 or qg>-5.5)=0
+  Exact 26! Q2-RK alignments (x 26! x 26) : 65550288, exact_hits=0
+  Exact 26! Q1-RK alignments (x 26! x 26) : 65550288, exact_hits=0
+
+=== WAVE 21 COMPLETE ===

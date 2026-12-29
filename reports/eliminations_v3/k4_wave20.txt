@@ -1,0 +1,14 @@
+=== WAVE 20A: ALL 4,095 NON-CRIB NULL-LETTER SUBSETS (12 SHADING LETTERS) ===
+  Non-crib K4 ciphertext letters (12): ABCDEHIJOUWX
+  M10 Control 20A (13 'W' Nulls Removed -> 84-char KA-Vig P=7): PASS
+  20A Complete: null_subsets_tested=4095 (out of 4,095), poly_English=0, autokey=0, exact26!_hiIC=0, rect_English=0, col(W<=6,pop<=3)_English=0
+
+=== WAVE 20B: CRIB-PRESERVING PERIODIC CARDAN GRILLE / STENCIL MASKS (M=2..31) ===
+  20B Complete: unique_periodic_grilles=1332 (M=2..31), poly_English=0, autokey=0, exact26!_hiIC=0, rect_English=0
+
+=== WAVE 20C: ARBITRARY INTER-CRIB NULLS (660 PLACEMENTS) x GROMARK (26!) & PROGRESSIVE ===
+  M10 Control 20C (Exact 26! Base-10 Gromark + 5 pre-nulls + 7 inter-crib nulls): PASS
+  20C-1 Base-10 Gromark x 660 Arbitrary Null Placements x EXACT 26!: tested=264000000 x 26!, survivors_26!=0, std_AZ/KA=0
+  20C-2 Progressive Keys (P=1..14, step=1..25) x 660 Arbitrary Null Placements: tested=924000, hits=0
+
+=== WAVE 20 COMPLETE ===

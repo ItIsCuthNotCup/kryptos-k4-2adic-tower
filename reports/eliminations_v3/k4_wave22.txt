@@ -1,0 +1,18 @@
+=== WAVE 22A: AUTOKEY + LINEAR DRIFT d*i (AZ/KA & EXACT 26!) ===
+  M10 Control 22A (Exact 26! CTAK L=5 + Drift -7i): PASS
+  Wave 22A complete: tested=4600 (incl. 2,800 exact-26! CTAK+drift), hits=0
+
+=== WAVE 22B: EXACT 26! INTEGRATED WHEEL-STEPPING (k_i = k_{i-1} + K[i%P]) ===
+  M10 Control 22B (Exact 26! Integrated Odd-Step Wheel P=5, avg -7): PASS
+  Wave 22B complete: tested=1456 exact-26! integrated wheel families (>10^38 keys), P<=11_hits=0, P12..14_hiIC(>0.055)=0
+
+=== WAVE 22C: ALTERNATING-PARITY & 2-ADIC LOW-BIT-PRESERVING STREAMS x EXACT 26! ===
+  M10 Control 22C (Exact 26! Integrated Odd-Step Gromark -> auto 13/13 parity): PASS
+  22C-1 Integrated Odd-Step Gromark x EXACT 26!: tested=5200000 x 26!, consistent=0, hi-IC(>0.058)=0
+  22C-2 2-Adic Low-Bit-Preserving Perturbation (b*i + 2^m*g_i) x EXACT 26!: tested=3200000 x 26!, consistent=0, hi-IC(>0.058)=0
+  22C-3 Checkerboard Odd-Step Walk (2031 binary/CT streams x 156 odd pairs x 2 modes) x EXACT 26!: tested=633672 x 26!, consistent=0, hi-IC(>0.058)=0
+
+=== WAVE 22D: CUBIC POLYNOMIALS & INTEGER RECURRENCES x EXACT 26! ===
+  Wave 22D complete: tested=88304 x 26! (all 17,576 cubics x 4 + classic seqs), consistent=0, hi-IC(>0.058)=0
+
+=== WAVE 22 COMPLETE ===
