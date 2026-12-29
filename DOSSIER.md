@@ -115,8 +115,8 @@ verified to `< 10⁻¹⁴` against brute-force rational enumeration over all $m^
 | **`32`** | `7` | `AZ` | **`4 / 11`** | `5 / 13` | `0.404297` | `0.619801` | `5.801383` | `4.94×10⁻⁴` | Tied with alternate lift `b=23` |
 | **`32`** | `23` | `AZ` | **`4 / 11`** | `4 / 13` | `0.404297` | `0.619801` | `5.801383` | — | Alternate mod-32 lift of `b=7 mod 16` |
 | **`64`** | `7` | `AZ` | **`3 / 11`** | `4 / 13` | `0.202637` | `0.444472` | `6.293676`† | `1.37×10⁻³` | †See finite-alphabet calibration note below |
-| **`13`** | `7` | `AZ` | **`0 / 11`** | `0 / 13` | `0.988166` | `0.960233` | `-1.029089` | — | Negative control (mod-26 odd factor) |
-| **`26`** | `7` | `AZ` | **`0 / 11`** | `0 / 13` | `0.497041` | `0.692978` | `-0.717254` | — | Negative control (full mod-26) |
+| **`13`** | `7` | `AZ` | **`0 / 11`** | `0 / 13` | `0.988166` | `0.932361` | `-1.059853` | — | Negative control (mod-26 odd factor) |
+| **`26`** | `7` | `AZ` | **`0 / 11`** | `0 / 13` | `0.497041` | `0.683121` | `-0.727603` | — | Negative control (full mod-26) |
 | **`2..16`** | `7` | `KA` | **`6, 3, 2, 1`** | — | `6.00, 3.13, 1.59, 0.80` | — | Null | — | `KRYPTOS` keyed alphabet control |
 
 - **Pre-Specified Scalar 2-Adic Tower (`m ∈ {2, 4, 8, 16}`, `b = 7`):** `sum_hits_16 = 34 / 44`, `sum_z_exact16 = 19.335119`.
@@ -159,7 +159,7 @@ Holding the 24 crib positions strictly separate as the sole training map (`pred[
 $$\text{exp}[r] = \frac{1}{|S|} \sum_{k=0}^{m-1} \#\{i \in S : C_i \equiv r-k \pmod m\}\cdot \#\{i \in S : b\cdot i \equiv k \pmod m\}$$
 Subtracting $\text{exp}[r]$ removes all artifactual bias from K4's non-uniform ciphertext letter counts and index coverage.
 
-- **Strict 4-Way Indexing Invariance Self-Check (`0/1-based` × `A=0/A=1`):** **`PASS` (`delta < 10⁻¹²` across all statistics; challenger verified `<= 3.33×10⁻¹⁶` across all 4 conventions and `<= 1.67×10⁻¹⁶` across all 256 cyclic shifts at `m = 16`).**
+- **Strict 4-Way Indexing Invariance Self-Check (`0/1-based` × `A=0/A=1`):** **`PASS` (`delta < 10⁻¹²` across all statistics; challenger verified `3.331×10⁻¹⁶` across all 4 conventions and `<= 1.67×10⁻¹⁶` across all 256 cyclic shifts at `m = 16`).**
 
 | Level (Slope `b`) | Observed Blind Stat | Scale-Invariant $t$ | Frozen-Crib 1M-Shuffle Count | Frozen-Crib $p_{\text{PS}}$ | Exact Fine-Bit Test / Notes |
 | :--- | :---: | :---: | :---: | :---: | :--- |
