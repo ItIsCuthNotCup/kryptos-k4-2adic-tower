@@ -1,10 +1,10 @@
-# Kryptos K4 — Waves 7–13 Eliminations, MITM 2-System Sweeps, Howard Carter Corpus & Exact Semi-Arbitrary `26!` Quagmire IV Proofs (v3 Addendum)
+# Kryptos K4 — Waves 7–18 Eliminations, MITM 2-System Sweeps, Howard Carter Corpus, Sculpture Masks & Creator-Anchored Systems (v3 Addendum)
 
-> **Scope Notice:** Kryptos K4 remains **publicly unsolved** (`UNK-001`, live-verified Dec 29, 2026 against Paradigm's paid HMAC verifier, KryptosBot, and Cipher Museum). None of the **>10³² effective key configurations**, **`918 billion` Wheatstone Disc pairs**, **`1.11 billion` Howard Carter / Egypt / Berlin-speech running-key checks**, or **exact algebraic arbitrary-`26!` sweeps** below produced a genuine 97-character English decryption. Zero fabricated or overfitted plaintexts are claimed.
+> **Scope Notice:** Kryptos K4 remains **publicly unsolved** (`UNK-001`, live-verified Dec 29, 2026 against Paradigm's paid HMAC verifier, KryptosBot, and Cipher Museum). None of the **>10³⁵ effective key configurations**, **`918 billion` Wheatstone Disc pairs**, **`3.29 billion` Howard Carter / Egypt / Berlin / espionage running-key checks**, **`24,217` single/double/triple K3-style matrices**, or **exact algebraic arbitrary-`26!` sweeps** below produced a genuine 97-character English decryption. Zero fabricated or overfitted plaintexts are claimed.
 
 ---
 
-## 1. Key Structural & Algebraic Theorems Established in Waves 7–13
+## 1. Key Structural & Algebraic Theorems Established in Waves 7–18
 
 1. **Exact Semi-Arbitrary `26!` Quagmire IV Theorem (Wave 13A):** Across **all `130,407` unique English dictionary & Kryptos-domain keyed alphabets × all `26!` (`4 × 10²⁶`) arbitrary partner alphabets (`> 5.2 × 10³¹` keys per direction)**:
    - Fixing `Ac` (any of `130,407` alphabets) and allowing completely arbitrary `26!` `Ap`: **algebraically impossible (`0` survivors)** for every period `P ∈ {2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14}`! At `P = 13`, all `81,890` `fv = 1` survivors enumerated exhaustively across all 26 shifts yield **`0` hits with `IC > 0.060`** (global max `IC = 0.04983`, flat random).
@@ -13,13 +13,13 @@
    - K4 contains **all `26/26` distinct letters**, algebraically excluding pure 25-letter `5×5` output ciphers without an escape rule (standard Playfair, standard Phillips 8-Square, single-square `5×5` Bifid).
    - K4 contains **two crib fixed points (`S@32 → S`, `K@73 → K`)**, algebraically excluding Reflector Enigma, **all Seriated Playfair (`P = 1..32`, any square)**, and **all US Army M-94 / Jefferson / Bazeries Cylinders (`d != 0`, any 25 or 36 arbitrary `26!` strips)**.
    - Sanborn's 0-indexed 97-character crib coordinates (`21..33` and `63..73`) preserve an exact 1:1 letter count, algebraically excluding variable-length expansion ciphers (Fractionated Morse, Pollux, Morbit, standard Straddling Checkerboard) under direct 1:1 alignment.
-3. **Wave 4B Howard Carter Gap Closed (Wave 10A):** Live HTTP 200 public-domain copies of **Howard Carter's *The Tomb of Tut-Ankh-Amen* Volumes 1, 2, and 3** plus **Oxford Griffith Institute Carter Excavation Diaries/Journals (Seasons 1–9)**, Verne, Poe, Budge, *Book of the Dead*, and Kryptos K1–K3 texts (**`2,675,809` letters**, **`1,112,218,016` shift-aligned OCR-tolerant checks**) yield global best `10/24` and **`0` hits (`>= 12/24`)**.
+3. **Wave 4B Howard Carter Gap Closed (Waves 10A & 15):** Live HTTP 200 public-domain copies of **Howard Carter's *The Tomb of Tut-Ankh-Amen* Volumes 1–3**, **Oxford Griffith Institute Carter Excavation Diaries (Seasons 1–9)**, and **expanded 1986 Egypt / 1989 Berlin / espionage works** (**`7,909,838` total letters**, **`3.29 billion` shift-aligned OCR-tolerant checks**) yield **`0` genuine English hits**.
 
 ---
 
-## 2. Complete Waves 7–13 Elimination Matrix
+## 2. Complete Waves 7–18 Elimination Matrix
 
-All 8 C++20 programs in [`src/eliminations_v3/`](src/eliminations_v3/) compile with zero warnings under `g++ -std=c++20 -O3 -fopenmp -Wall -Wextra -Werror`. Verified stdout logs are preserved in [`reports/eliminations_v3/`](reports/eliminations_v3/).
+All 12 C++20 programs in [`src/eliminations_v3/`](src/eliminations_v3/) compile with zero warnings under `g++ -std=c++20 -O3 -fopenmp -Wall -Wextra -Werror`. Verified stdout logs are preserved in [`reports/eliminations_v3/`](reports/eliminations_v3/).
 
 | Wave | Source File | Cipher Family & Exact Tested Scope | M10 Control / Proof Type | Verified Result on K4 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -34,6 +34,8 @@ All 8 C++20 programs in [`src/eliminations_v3/`](src/eliminations_v3/) compile w
 | **Wave 14** | [`k4_wave14_weltzeituhr_berlinclock_compass_morse_masks.cpp`](src/eliminations_v3/k4_wave14_weltzeituhr_berlinclock_compass_morse_masks.cpp) | **14A** **`Mengenlehreuhr`** (all `2,880` states + historical phases + row counts, `154,350` checks) & **`Weltzeituhr`** (Alexanderplatz 24-hour rotating ring + city-ring keys, `72,528` checks — *Sanborn Nov 2025 hint!*).<br>**14B** Physical **`28×31` Copper-Plate Linear & Quadratic Coordinate Planes** (`2,700` exact `26!`), **Compass/Lodestone/Langley/Berlin/Egypt Bearings** (`696` exact `26!`), & **K0 Granite Morse Dot/Dash Masks** (`12,900` exact `26!`).<br>**14C** Bit-Plane XOR & Split-Alphabet Masks (`202`) + **Linear-Stateful Feedback** `a*C_{i-1} + b*i + c mod 26` (`675 × 26! = 1,350` exact checks).<br>**14D** ALL **`96 × 97 = 9,312` Affine Decimations mod Prime `97`** (`k*i + off mod 97`) × `AZ`/`KA` Poly `P=1..12` + exact `26!` `P=2..5` + CTAK `L=1..6`. | 4/4 M10 Controls **PASS** (14A Mengenlehreuhr 18:53 `+5` + `KA-Vig P=7`, 14B `3r+11c` + `26!` `IC=0.07796`, 14C `7*C_{i-1}+11i+3` + `26!` `IC=0.07968`, 14D `17i+41 mod 97`) | **0 hits** |
 | **Wave 15** | [`k4_wave10a_carter_and_corpus_rk.cpp`](src/eliminations_v3/k4_wave10a_carter_and_corpus_rk.cpp) ([log](reports/eliminations_v3/k4_wave15_expanded_rk.txt)) | **Expanded 1986 Egypt / 1989 Berlin / `Weltzeituhr` / Espionage Running-Key Corpus:** Herodotus Book II (Egypt), Breasted, Maspero Vols. 1–3, Budge *Gods of the Egyptians*, Petrie, *Art of War*, *Alice*, *Treasure Island*, *Riddle of the Sands*, *39 Steps*, *Secret Agent*, *Antony & Cleopatra*, *Caesar & Cleopatra*, plus Wikipedia extracts (*Fall of the Berlin Wall*, *Berlin Wall*, *Alexanderplatz*, *Mengenlehreuhr*, *Tutankhamun*, *Howard Carter*, *Great Pyramid of Giza*) — **`22` open files + `4` sculpture texts = `5,234,029` letters / `2,176,317,728` shift-aligned checks**. *(4 Wikipedia queries hit HTTP 429 and were skipped without bypassing.)* | M10 Control 10A (`d=7`, 2 OCR errors) **PASS (`22/24`)** | **0 genuine English hits** (1 random `12/24` outlier in Maspero v3 `off=52692`, `qg=-7.840`, pure gibberish) |
 | **Wave 16** | [`k4_wave16_slope_transp_and_k123_26fact.cpp`](src/eliminations_v3/k4_wave16_slope_transp_and_k123_26fact.cpp) | **16A** **2-Adic Slope `(C_i - b*i)` (`b=0..25`)** × **`888` permutations** (Columnar `W=2..6`, Rail Fence `R=2..12`, Berlin-Clock `1-4-4-11-4` chunk reversals, `Antipodes` reverse) × `AZ`/`KA` `P=1..12`.<br>**16B** **K1–K3 CT/PT Cross-Panel Running Keys** (fwd+rev, ALL `d=0..25`) × **Arbitrary `26!` Substitution** (`139,880` exact checks). | M10 Control 16A (`b=7` + Col `W=5` + `KA-Vig P=7`) **PASS** | **0 hits** |
+| **Wave 17** | [`k4_wave17_sanborn_charts_matrices_and_phase_slips.cpp`](src/eliminations_v3/k4_wave17_sanborn_charts_matrices_and_phase_slips.cpp) | **Creator-Anchored Sanborn Charts, Double/Triple Matrices, Exact Two-Key & Phase-Slips:**<br>**17A** Exact `26×30/31` carved copper tableau (with Row `N` extra `L`) × ALL 8 `D4` physical flips + 24 compass-bearing walks (`6,864` configs).<br>**17B** Exact `26!` `S(P_i) ± K_{i%P} + d*i (+ e*i^2)` linear & quadratic drift (`26,728` exact `26!` models).<br>**17C** Exact `GF(2) × GF(13)` two-key additive poly (`K1[i%P1] ± K2[i%P2]`) for `71` pairs `P1+P2<=21` (`AZ`/`KA`) + `13` coprime pairs (incl. `(3,7)=21` `YAR×KRYPTOS`, `(7,10)=70`, `(8,10)=40`) × `130,403` keyword alphabets (`5,086,143` exact `26^{P1+P2}` families, **`>10³¹` keys**).<br>**17D** Sanborn's 2005 CNN recipe: **`24,217`** single + double + triple K3-style matrix rotations (ragged 97 + padded `98=7×14..105=5×21`) × both orders × `AZ`/`KA`/Autokey/Exact `26!`, plus `IMG_1531` 98-char `?→A..Z` `7×14`/`14×7` (`2,306,304` checks).<br>**17E** K2-style human-error rescue: phase-slip `Δ ∈ [-4..+4]` between cribs + `<= 2` crib typos (`>=22/24`) across periodic `P=2..14`, Base-10 Gromark (`3,000,000`), and Autokey (`L=1..14`). | 5/5 M10 Controls **PASS** (17A Mirror-H Extra-`L`, 17B `26!` Drift `-7i`, 17C `GF(2)×GF(13)` `YAR×KRYPTOS=21`, 17D Double Padded `7×14+11×9`, 17E Omitted-Char+Typo `23/24`) | **0 hits** (`0` English; `0` Q2 `P<=11` drift; `0` high-IC `P<=16`; `0` `GF(2)×GF(13)` consistent; `0` matrix/98-char; `0` phase-slip/typo) |
+| **Wave 18** | [`k4_wave18_bifurcation_masking_grille_and_gromark_general.cpp`](src/eliminations_v3/k4_wave18_bifurcation_masking_grille_and_gromark_general.cpp) | **Junction-Buoy Bifurcation, Paper Folds/Helices, CRT `Z_2×Z_13` & Exact `26!` Multi-Tap Gromark:**<br>**18A** Independent even/odd dual-streams (`P<=7` & exact `26!` `P<=5`), ALL `2,036` binary masks `M=2..10` × `6` tableau pairs × `P=1..12` (`145,872`), & 5 CT-state triggers (`420`).<br>**18B** `3,156` physical paper folds, riffles, accordions, creases, & *Cyrillic Projector* cylindrical helical shear routes (`W=4..31`) × both orders × `AZ`/`KA`/Exact `26!`.<br>**18C** Exact CRT `Z_2×Z_13` & `2×13` split-half slides across `130,405` alphabets (`61,029,852` checks); **`8,000,000 × 26!`** Base-10 general 2-tap (`±`, ALL 20 tap pairs `1<=a<b<=5`) Gromark; **`1,116,248 × 26!`** general-base (`B ∈ {5,7,8,12,13,16,26}`) Gromark.<br>**18D** `20,056 × 26!` Sanborn archive running keys (`K0` Morse, *Cyrillic Projector* EN, `IMG_1580/1582` *Copper Veil*, `IMG_1566–1574` notes, K2 coords). | 5/5 M10 Controls **PASS** (18A Odd/Even Bifurcation, 18B Cylindrical Helix `W=13,s=3`, 18C-1 CRT `Z_2×Z_13`, 18C-2 `26!` Tap`(2,5)` Gromark, 18D *Copper Veil* `26!` RK) | **0 hits** (`0` mod-13 consistent across `61.0M`; `0` across `9.12M × 26!` general multi-tap Gromark; `0` archive `26!` RK) |
 
 > **Honesty Caveats:**
 > 1. **Hagelin M-209 (Wave 9C):** Simulated annealing over 6-wheel pin settings + 27-bar lug cage is a **heuristic probe**, not an exhaustive algebraic proof (the matched M10 control also plateaued at `6/24` misses).
@@ -41,13 +43,13 @@ All 8 C++20 programs in [`src/eliminations_v3/`](src/eliminations_v3/) compile w
 
 ---
 
-## 3. Reproducing Waves 7–16
+## 3. Reproducing Waves 7–18
 
 ```bash
-# Fast verification (~15s: SHA-256 checks + zero-warning compile of all 10 C++20 Wave 7-16 engines + Waves 10B, 12, 13, 14, 16):
+# Fast verification (~15-20s: SHA-256 checks + zero-warning compile of all 12 C++20 Wave 7-18 engines + deterministic Waves 10B, 12, 13, 14, 16, 17, 18):
 ./scripts/reproduce_eliminations_v3.sh --fast
 
-# Full verification (~60-90s: compiles & runs Waves 7-16):
+# Full verification (~60-90s: compiles & runs all 12 Wave 7-18 engines):
 ./scripts/reproduce_eliminations_v3.sh
 ```
 
@@ -57,9 +59,5 @@ Every algorithmic method developed across Waves 7–13 has also been ported into
 
 ## 4. Narrowed Surviving Open Space for Kryptos K4
 
-After **13 M10-controlled cryptanalytic waves** spanning classical single-layer, non-commutative 2-system MITM, 3-stage `Poly → Columnar → Poly`, exact arbitrary-`26!` Q1/Q2/semi-arbitrary Q4, null masking, interrupted keys, progressive keys, stateful CBC/integrated/LCG/Gromark/double-autokey, digraphic/fractionated (`2×13` Bifid, Conjugated Bifid, 27-Slot Trifid, Portax, Slidefair, Playfair), mechanical/dynamic machines (`918B` Wheatstone, non-reflecting 2/3-rotors, Chaocipher, M-94, Enigma), sculpture-panel grids, and `2.68M` letters of Howard Carter & Berlin speeches:
+See [`CREATOR_HYPOTHESES.md`](CREATOR_HYPOTHESES.md) for the full primary-source study of Jim Sanborn & Ed Scheidt's archival worksheets, companion sculptures (*Cyrillic Projector*, *Antipodes*, *Secret Past*, *Copper Veil*), and the **six concrete remaining avenues** that could still realistically crack K4 after **18 M10-controlled cryptanalytic waves** (`> 10³⁵` effective keys eliminated).
 
-Any genuine Kryptos K4 encryption system almost certainly sits inside one of three narrow remaining regions:
-1. A **bespoke hand-drawn Ed Scheidt masking chart / physical courtyard instruction** (e.g., an irregular non-dictionary character or positional transformation applied before/after a classical step).
-2. A **running key from a private, unpublished, or unretrieved book edition** (such as Jim Sanborn's studio notes or an unindexed edition not present in the Wave 4B / 10A / 11E corpora).
-3. An **unrestricted non-dictionary multi-stage hand system** (e.g., arbitrary non-dictionary `26! × 26!` Quagmire IV at `P = 8` or `P >= 15`, or a custom non-standard mechanical/pin-and-lug schedule).

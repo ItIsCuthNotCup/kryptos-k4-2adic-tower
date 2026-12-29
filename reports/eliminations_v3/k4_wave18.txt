@@ -1,0 +1,22 @@
+=== WAVE 18A: JUNCTION-BUOY BIFURCATION & ALTERNATING DUAL-TABLEAUX ===
+  M10 Control 18A (Even=KA Vig P=4 + Odd=AZ Beau P=3 Bifurcation): PASS
+  18A-1 Even/Odd Dual-Stream (P<=7): even_sols=0, odd_sols=0, combined_English=0; exact26!_hiIC(P<=5): ev=0, od=0
+  18A-2 Binary-Mask Alternating Tableaux (2036 masks M=2..10 x 6 pairs x P=1..12): tested=145872, consistent=0, English=0
+  18A-3 CT-State-Switched Tableaux (5 triggers x 6 pairs x P=1..14): tested=420, hits=0
+
+=== WAVE 18B: PAPER FOLDS, ACCORDION SCROLLS, RIFFLES, & CYLINDRICAL HELICES ===
+  M10 Control 18B (KA Vig P=6 SHADOW -> Cylindrical Helix W=13, s=3): PASS
+  Wave 18B complete: unique_fold_helix_perms=3156 (riffles, accordions, creases, cylindrical helices W=4..31), poly_English=0, exact26!_hiIC=0
+
+=== WAVE 18C: CRT Z_2 x Z_13 CHANNELS, 2x13 SLIDE, & EXACT 26! MULTI-TAP GROMARK ===
+  M10 Control 18C-1 (CRT Z_2 x Z_13 Split Channel: d2=1, P13=7, d13=6): PASS
+  18C-1 CRT Z_2xZ_13 & 2x13 Slide (130405 alphabets x 2 reprs x d13=0..12 x P13<=9/12): tested=61029852, mod13_consistent=0, full_English=0
+  M10 Control 18C-2 (Exact 26! Arbitrary Alphabet + Base-10 Tap(2,5) Gromark): PASS
+  18C-2a Base-10 General 2-Tap Gromark x EXACT 26! (10^5 x 20 taps x 4 modes): tested=8000000 x 26!, consistent=0, hi-IC(>0.058)=0
+  18C-2b General-Base Gromark x EXACT 26! (B in {5,7,8,12,13,16} L=4 + B=26 L=3): tested=1116248 x 26!, consistent=0, hi-IC(>0.058)=0
+
+=== WAVE 18D: SANBORN ARCHIVE & COMPANION-ARTWORK RUNNING KEYS x EXACT 26! ===
+  M10 Control 18D (Exact 26! Running Key from Copper Veil IMG_1580): PASS
+  Wave 18D complete: tested=20056 x 26! archive running-key alignments (fwd+rev), hits=0
+
+=== WAVE 18 COMPLETE ===

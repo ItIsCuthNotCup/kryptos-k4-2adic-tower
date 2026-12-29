@@ -1,0 +1,32 @@
+=== WAVE 17A: FLIPPED / MIRRORED / EXTRA-L COPPER TABLEAU & COMPASS WALKS ===
+  M10 Control 17A (Mirror-H Extra-L Copper Tableau P=7): PASS
+  Wave 17A complete: tested=6864 configs (8 D4 copper flips x extra-L x compass bearings x P=1..20 & autokey L=1..14), poly(P<=15)=0, poly_English(qg>-5.5)=0, autokey(>=6 checks)=0, compass(P<=15)=0
+
+=== WAVE 17B: EXACT 26! ARBITRARY S(P_i) + PERIODIC K + LINEAR/QUADRATIC DRIFT ===
+  M10 Control 17B (Exact 26! S(P) + K[i%5] - 7i): PASS
+  [17B P<=11 CONSISTENT] alpha=AZ d=18 P=11 mode=0 q1=1 IC=0.0000
+  [17B P<=11 CONSISTENT] alpha=AZ d=18 P=11 mode=1 q1=1 IC=0.0000
+  [17B P<=11 CONSISTENT] alpha=KA d=9 P=10 mode=0 q1=1 IC=0.0000
+  [17B P<=11 CONSISTENT] alpha=KA d=9 P=10 mode=1 q1=1 IC=0.0000
+  [17B P<=11 CONSISTENT] alpha=KA d=11 P=11 mode=0 q1=1 IC=0.0000
+  [17B P<=11 CONSISTENT] alpha=KA d=11 P=11 mode=1 q1=1 IC=0.0000
+  [17B P<=11 CONSISTENT] alpha=KA d=22 P=11 mode=0 q1=1 IC=0.0000
+  [17B P<=11 CONSISTENT] alpha=KA d=22 P=11 mode=1 q1=1 IC=0.0000
+  Wave 17B complete: tested=26728 exact-26! drift models, linear(P<=11)=8, linear(P=12..16 underdet)=224 (min_P=10, IC>0.055: 0), quad(P<=9)=0 (IC>0.058: 0)
+
+=== WAVE 17C: EXACT GF(2)xGF(13) TWO-KEY ADDITIVE POLY (ALL 26^{P1+P2} PAIRS) ===
+  M10 Control 17C (GF(2)xGF(13) Exact Two-Key P1=3 YAR + P2=7 KRYPTOS = Period 21): PASS
+  17C-Base (AZ/KA, 71 pairs p1+p2<=21, 3 modes): tested=426 exact-26^{p1+p2} families, consistent=0, English(qg>-5.5)=0
+  17C-KW (13 coprime pairs incl. 3x7=21, 7x10=70, 8x10=40 x 130403 keyword alphabets x 3 modes): tested=5085717, consistent=0, English(qg>-5.5)=0
+
+=== WAVE 17D: SINGLE / DOUBLE / TRIPLE K3-STYLE MATRICES x AZ/KA/EXACT-26! ===
+  M10 Control 17D (KA Vig P=7 -> Double Padded K3-Matrix 7x14 + 11x9): PASS
+  Wave 17D complete: unique_97_matrix_perms=24217 (single+double+triple K3-style ragged & padded), poly_English_hits=0, autokey_survivors(>=8)=0, exact26!_hiIC=0; IMG_1531 98-char (?->A..Z incl. J) 7x14/14x7 tested=2306304, English_hits=0
+
+=== WAVE 17E: SANBORN K2-STYLE PHASE-SLIP (Delta in [-4..+4]) & <=2 TYPO RESCUE ===
+  M10 Control 17E (K2-style Omitted Char + 1 Typo, KA ABSCISSA): PASS (23/24, qg=-4.398)
+  17E-1 Periodic Phase-Slip+Typo (P=2..14, Delta=-4..+4, >=22/24): tested=702, >=22/24=0, English(qg>-5.5)=0, best_qg=-99.000
+  17E-2 Base-10 Gromark Phase-Slip+Typo (10^5 x 5 slips x 6 modes, >=22/24): tested=3000000, >=22/24=0, English(qg>-5.5)=0
+  17E-3 Autokey Typo-Tolerant (L=1..14, <=2 errors, >=6 checks): tested=168, hits=0
+
+=== WAVE 17 COMPLETE ===

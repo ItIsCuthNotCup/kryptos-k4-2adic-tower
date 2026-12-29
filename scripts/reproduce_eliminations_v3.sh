@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Reproducibility verification harness for Waves 7-13 Eliminations (v3 Addendum):
+# Reproducibility verification harness for Waves 7-18 Eliminations (v3 Addendum):
 #   ItIsCuthNotCup/kryptos-k4-2adic-tower
 #
 # Usage:
-#   ./scripts/reproduce_eliminations_v3.sh --fast                  # SHA-256 + zero-warning compile of all 8 C++20 sources + Waves 10B, 12, 13 (~15s)
-#   ./scripts/reproduce_eliminations_v3.sh [--corpus-dir DIR]      # Full run of all 8 Wave 7-13 binaries (~60-90s)
+#   ./scripts/reproduce_eliminations_v3.sh --fast                  # SHA-256 + zero-warning compile of all 12 C++20 sources + Waves 10B, 12, 13, 14, 16, 17, 18 (~20s)
+#   ./scripts/reproduce_eliminations_v3.sh [--corpus-dir DIR]      # Full run of all 12 Wave 7-18 binaries (~70-90s)
 
 set -euo pipefail
 
@@ -32,9 +32,9 @@ TMPDIR_WORK="$(mktemp -d)"
 trap 'rm -rf "$TMPDIR_WORK"' EXIT
 
 echo "============================================================================"
-echo "KRYPTOS K4 WAVES 7-13 ELIMINATIONS (v3): VERIFICATION HARNESS"
+echo "KRYPTOS K4 WAVES 7-18 ELIMINATIONS (v3): VERIFICATION HARNESS"
 echo "Repo root : $REPO_ROOT"
-echo "Mode      : $([ "$FAST_MODE" -eq 1 ] && echo "FAST (compile all 8 + deterministic Waves 10B, 12, 13)" || echo "FULL (all 8 Wave 7-13 engines)")"
+echo "Mode      : $([ "$FAST_MODE" -eq 1 ] && echo "FAST (compile all 12 + deterministic Waves 10B, 12, 13, 14, 16, 17, 18)" || echo "FULL (all 12 Wave 7-18 engines)")"
 echo "============================================================================"
 
 echo "[1/3] Decompressing and verifying bundled quadgrams.bin & kw_alphabets.txt..."
@@ -56,12 +56,12 @@ check_sha "1bb6d62bd5905cb83f3ab1c3ee06debb70c8c65987f2fc75036d231243ef20a6" "$T
 check_sha "35722b0c69fe7417335d1ae75d050798dac380275098cd9d239f666f3a8f0202" "$TMPDIR_WORK/kw_alphabets.txt"
 echo "  PASS: Decompressed quadgrams.bin and kw_alphabets.txt SHA-256 digests verified."
 
-echo "[2/3] Compiling all 8 v3 C++20 sources with -std=c++20 -O3 -fopenmp -Wall -Wextra -Werror..."
+echo "[2/3] Compiling all 12 v3 C++20 sources with -std=c++20 -O3 -fopenmp -Wall -Wextra -Werror..."
 for f in "$REPO_ROOT"/src/eliminations_v3/*.cpp; do
   name="$(basename "$f" .cpp)"
   g++ -std=c++20 -O3 -fopenmp -Wall -Wextra -Werror "$f" -o "$TMPDIR_WORK/$name"
 done
-echo "  PASS: All 8 C++20 Wave 7-13 sources compiled cleanly with zero warnings."
+echo "  PASS: All 12 C++20 Wave 7-18 sources compiled cleanly with zero warnings."
 
 echo "[3/3] Executing deterministic verification checks (M10 positive controls + K4 eliminations)..."
 "$TMPDIR_WORK/k4_wave10b_cbc_autokey_integrated_stateful" "$TMPDIR_WORK/quadgrams.bin" > "$TMPDIR_WORK/k4_wave10b.txt"
@@ -86,6 +86,14 @@ echo "  PASS: k4_wave14.txt (Mengenlehreuhr, Weltzeituhr, 28x31 planes, compass,
 "$TMPDIR_WORK/k4_wave16_slope_transp_and_k123_26fact" > "$TMPDIR_WORK/k4_wave16.txt"
 diff -u "$REPO_ROOT/reports/eliminations_v3/k4_wave16.txt" "$TMPDIR_WORK/k4_wave16.txt"
 echo "  PASS: k4_wave16.txt (2-adic slope x transp, Berlin-Clock chunk reversals, K1-K3 26! cross-panel) reproduced byte-for-byte."
+
+"$TMPDIR_WORK/k4_wave17_sanborn_charts_matrices_and_phase_slips" "$TMPDIR_WORK/quadgrams.bin" "$TMPDIR_WORK/kw_alphabets.txt" > "$TMPDIR_WORK/k4_wave17.txt"
+diff -u "$REPO_ROOT/reports/eliminations_v3/k4_wave17.txt" "$TMPDIR_WORK/k4_wave17.txt"
+echo "  PASS: k4_wave17.txt (Sanborn flipped/extra-L charts, exact 26! drift, GF(2)xGF(13) two-key, 24k K3 matrices, phase-slips) reproduced byte-for-byte."
+
+"$TMPDIR_WORK/k4_wave18_bifurcation_masking_grille_and_gromark_general" "$TMPDIR_WORK/quadgrams.bin" "$TMPDIR_WORK/kw_alphabets.txt" > "$TMPDIR_WORK/k4_wave18.txt"
+diff -u "$REPO_ROOT/reports/eliminations_v3/k4_wave18.txt" "$TMPDIR_WORK/k4_wave18.txt"
+echo "  PASS: k4_wave18.txt (Junction-buoy bifurcation, paper folds/helices, CRT Z2xZ13, 9.12M x 26! multi-tap Gromark, archive RK) reproduced byte-for-byte."
 
 if [[ "$FAST_MODE" -eq 0 ]]; then
   "$TMPDIR_WORK/k4_wave7_nulls_interrupted_progressive" "$TMPDIR_WORK/quadgrams.bin" "$TMPDIR_WORK/kw_alphabets.txt" > "$TMPDIR_WORK/k4_wave7.txt"
@@ -113,5 +121,5 @@ if [[ "$FAST_MODE" -eq 0 ]]; then
 fi
 
 echo "============================================================================"
-echo "ALL WAVES 7-13 (v3) CHECKS PASSED!"
+echo "ALL WAVES 7-18 (v3) CHECKS PASSED!"
 echo "============================================================================"
